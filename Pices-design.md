@@ -39,6 +39,11 @@ Module sizes:
   * 2x vs 4x this makes large connector size 4 compatible with 2 connectors of medium size
 
  * May be instead of corridors, power and rail connection poits, we define dead edges - solid surfaces that can not be crossed. Like obstructed by heavy machinery?
+ * Or even better type of edge:
+  * Dead
+  * Power only
+  * Power and corridors
+  * Power, corridors and rails
 
 Module connectors:
  * Power
