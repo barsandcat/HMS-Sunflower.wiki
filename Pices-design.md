@@ -55,5 +55,6 @@ Options:
  * Rails are next to doors
    * Visually challenging - when rotating module they will not align
  * Rails separate, doors separate
-   * May be unnecessary difficult to work with
+   * May be unnecessary difficult to work with.
+   * Just have move connections? 
 	
