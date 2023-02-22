@@ -36,14 +36,8 @@ Module sizes:
  * Since we want technical modules for power cables, rails and corridors - they have to be the smallest unit - single square
  * Power, rails and corridors all have own layers, i.e. can go on top of each other
  * Big modules vs medium modules
-  * 2x vs 4x this makes large connector size 4 compatible with 2 connectors of medium size
+   * 2x vs 4x this makes large connector size 4 compatible with 2 connectors of medium size
 
- * May be instead of corridors, power and rail connection poits, we define dead edges - solid surfaces that can not be crossed. Like obstructed by heavy machinery?
- * Or even better type of edge:
-  * Dead
-  * Power only
-  * Power and corridors
-  * Power, corridors and rails
 
 Module connectors:
  * Power
@@ -51,6 +45,16 @@ Module connectors:
  * Corridors
  * Weld connection
  * Bolt connection
+
+May be instead of corridors, power and rail connection points, we define type of edge:
+ * Dead
+ * Power only
+ * Power and corridors
+ * Power, corridors and rails
+
+Weld vs Bolt connections can be defined by modules type:
+ * Weld is only for large modules, and you need 3 points of contact minimum. 
+
 All connectors can occupy same single square edge?
  * Large connection have to be large... Other wise you will be able to shift large modules and connect them by lip... Which is bad?
 Weld is just a shiny polished edge.
