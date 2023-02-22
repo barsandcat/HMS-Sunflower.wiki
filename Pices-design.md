@@ -1,4 +1,4 @@
-First by function:
+# First by function:
 * Gun
 	* Missile
 		* Small
@@ -30,16 +30,16 @@ First by function:
 * Ammo storage
 * Regular storage
 
-Prototype using images.
+# Prototype using images.
 
-Module sizes:
+# Module sizes:
  * Since we want technical modules for power cables, rails and corridors - they have to be the smallest unit - single square
  * Power, rails and corridors all have own layers, i.e. can go on top of each other
  * Big modules vs medium modules
    * 2x vs 4x this makes large connector size 4 compatible with 2 connectors of medium size
 
 
-Module connectors:
+# Module connectors:
  * Power
  * Rails/pneumatic tube/monorail?
  * Corridors
