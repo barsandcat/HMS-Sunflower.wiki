@@ -38,6 +38,10 @@
  * Big modules vs medium modules
    * 2x vs 4x this makes large connector size 4 compatible with 2 connectors of medium size
 
+# Z Dimensions of module
+ * 0
+ * 1
+ * 2 Max
 
 # Module connectors:
  * Power
@@ -53,7 +57,12 @@ May be instead of corridors, power and rail connection points, we define type of
  * Power, corridors and rails
 
 Weld vs Bolt connections can be defined by modules type:
- * Weld is only for large modules, and you need 3 points of contact minimum. 
+ * Weld is only for large modules, and you need 3 points of contact minimum.
+ * Just like with functional connections:
+   * Dead
+   * Bolt-able edge
+   * Weldable edge, bolt-able edge.
+ 
 
 All connectors can occupy same single square edge?
  * Large connection have to be large... Other wise you will be able to shift large modules and connect them by lip... Which is bad?
