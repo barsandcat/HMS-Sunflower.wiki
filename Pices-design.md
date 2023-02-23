@@ -42,6 +42,7 @@
  * 0
  * 1
  * 2 Max
+Actually, we can have one module with multiple levels!
 
 # Module connectors:
  * Power
