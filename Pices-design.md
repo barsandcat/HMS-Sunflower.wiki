@@ -94,4 +94,12 @@ Connect generators to consumer modules.
 Lack of power in consumer modules does not prevent them from function, instead causes them to be manually manned.
 They do not have to form one network.
 Power has no buffers.
-Power generators do not match 1 to 1 with consumers.	
+Power generators do not match 1 to 1 with consumers.
+
+# Fuel pipes
+If we have power and rail connections, it's wired that we do not have fuel pipe connections.
+We really do not want to force one network rule.
+And "supply vs consumption" rate will not work as balancing rule.
+We can simply ignore fact that fuel form different networks...
+Or we can track how much fuel is available in each network.
+Can you move fuel between networks? Only on fuel stations? Only when landed.
