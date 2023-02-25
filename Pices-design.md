@@ -82,4 +82,16 @@ Options:
  * Rails separate, doors separate
    * May be unnecessary difficult to work with.
    * Just have move connections? 
-	
+
+# Rail function:
+Connecting guns to ammo depots.
+They do not have to form one network.
+Ammo depots have supply rate and guns have consumption rate and buffer, they basically never match 1 to 1.
+More like 2 to 3 or 3 to 5.
+
+# Power function
+Connect generators to consumer modules.
+Lack of power in consumer modules does not prevent them from function, instead causes them to be manually manned.
+They do not have to form one network.
+Power has no buffers.
+Power generators do not match 1 to 1 with consumers.	
