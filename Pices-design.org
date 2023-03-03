@@ -45,53 +45,42 @@
 Actually, we can have one module with multiple levels!
 
 * Module connectors:
- - Power
- - Fuel
- - Rails
- - Corridors
- - Weld connection
- - Bolt connection
-
-May be instead of corridors, power and rail connection points, we define type of edge:
+System connections:
  - Dead
  - Utilities (power, ammo, fuel)
  - Utilities and corridors
 
-Weld vs Bolt connections can be defined by modules type:
- - Weld is only for large modules, and you need 3 points of contact minimum.
- - Just like with functional connections:
+Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
+Utilities form its own networks. Modules not connected to any utility network have no light.
+
+Module connections:
    - Dead
-   - Bolt-able edge
-   - Weldable edge, bolt-able edge.
+   - Regular edge
+   - Load bearing
+
+Modules with load bearing have to connect to other load bearing modules, except for bridge.
 
 |          | Dead | Bolt-able        | Weldable         |
 | Dead     | Dead | Inconvenient     | Inconvenient     |
 | Utilities| Dead | How do I get in? | How do I get in? |
 | Corridor | Dead | Common           | Best             |
 
-All connectors can occupy same single square edge?
-Large connection have to be large... Other wise you will be able to shift large modules and connect them by lip... Which is bad?
-Weld is just a shiny polished edge.
-Bolting is easy - bolts sticking out
-Corridors - just ad door.
-Power - two connectors.
-Modules with no access are not hermetic!
 
-* Rail function:
+
+** Rail function:
 Connecting guns to ammo depots.
 They do not have to form one network.
 Ammo depots have supply rate and guns have consumption rate and buffer, they basically never match 1 to 1.
 More like 2 to 3 or 3 to 5.
 
-* Power function
+** Power function
 Connect generators to consumer modules.
 Lack of power in consumer modules does not prevent them from function, instead causes them to be manually manned.
 They do not have to form one network.
 Power has no buffers.
 Power generators do not match 1 to 1 with consumers.
-Modules with no power connection have no lightning!
 
-* Fuel pipes
+** Fuel pipes
 If we have power and rail connections, it's wired that we do not have fuel pipe connections.
 We really do not want to force one network rule.
 And "supply vs consumption" rate will not work as balancing rule.
@@ -118,7 +107,7 @@ We do not need player to design around size of cargo hold. Like at all.
 May be as Salvage module? Well if salvage module is necessary to get repairs and upgrades, the it is a must have module, that has to be one - i.e. putting more than one does nothing... Which is bad.
 
 * Entrance?
-You can have one on the birdge.
+You can have one on the bridge.
 Ship brake through points?
 Entrance on the edge, if you planning out on boarding operations.
 Salvage operations as boarding operations is actually entertaining, and works well for our player movement in ship considerations.
