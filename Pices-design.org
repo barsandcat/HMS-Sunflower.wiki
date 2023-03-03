@@ -64,10 +64,10 @@ Weld vs Bolt connections can be defined by modules type:
    - Bolt-able edge
    - Weldable edge, bolt-able edge.
 
-|          | Dead | Bolt-able | Weldable |
-| Dead     | Dead |           |          |
-| Utilities|      |           |          |
-| Corridor |      |           | Universal|
+|          | Dead | Bolt-able        | Weldable         |
+| Dead     | Dead | Inconvenient     | Inconvenient     |
+| Utilities| Dead | How do I get in? | How do I get in? |
+| Corridor | Dead | Common           | Best             |
 
 All connectors can occupy same single square edge?
 Large connection have to be large... Other wise you will be able to shift large modules and connect them by lip... Which is bad?
@@ -75,6 +75,7 @@ Weld is just a shiny polished edge.
 Bolting is easy - bolts sticking out
 Corridors - just ad door.
 Power - two connectors.
+Modules with no access are not hermetic!
 
 * Rail function:
 Connecting guns to ammo depots.
@@ -88,6 +89,7 @@ Lack of power in consumer modules does not prevent them from function, instead c
 They do not have to form one network.
 Power has no buffers.
 Power generators do not match 1 to 1 with consumers.
+Modules with no power connection have no lightning!
 
 * Fuel pipes
 If we have power and rail connections, it's wired that we do not have fuel pipe connections.
