@@ -60,12 +60,11 @@ Module connections:
 
 Modules with load bearing have to connect to other load bearing modules, except for bridge.
 
-|          | Dead | Bolt-able        | Weldable         |
-| Dead     | Dead | Inconvenient     | Inconvenient     |
-| Utilities| Dead | How do I get in? | How do I get in? |
-| Corridor | Dead | Common           | Best             |
-
-
+Edge "types" from user point of view:
+ - Dead - no connection
+ - Inconvenient - can connect modules but no utilities
+ - Not for people - can connect utilities
+ - Great - can connect all
 
 ** Rail function:
 Connecting guns to ammo depots.
