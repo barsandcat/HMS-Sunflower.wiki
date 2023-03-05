@@ -31,6 +31,22 @@
 - Regular storage
 
 * Prototype using images.
+Square grid.
+- Dead edge - Double line with Crossed out insides
+- Connectable edge with no utilities - Double line
+- Connectable edge with utilities - Thin line
+- Connectable edge with passage - no edge
+
+Utilities wise - type of edge:
+ - Solid line - dead
+ - Thin line - utilities only
+ - Dashed line - full access
+
+Connection wise - type of inside background:
+ - Nothing - dead
+ - Bolts - bolt able
+ - Beam - weldable
+
 
 * Module sizes:
  - Since we want technical modules for power cables, rails and corridors - they have to be the smallest unit - single square
