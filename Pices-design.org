@@ -74,7 +74,8 @@ Module connections:
    - Regular edge
    - Load bearing
 
-Modules with load bearing have to connect to other load bearing modules, except for bridge.
+Modules with load bearing have to connect to other load bearing modules, they all should form one network.
+Engines and landing gear are always load bearing. Large guns and large fuel tanks too some times.
 
 Edge "types" from user point of view:
  - Dead - no connection
