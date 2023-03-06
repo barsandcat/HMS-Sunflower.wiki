@@ -79,7 +79,9 @@ Engines and landing gear are always load bearing. Large guns and large fuel tank
 Load bearing problems:
  - Load bearing is a tree with bridge at root, some modules require it. Essentialy you have 2 types of ships: with it and without it. Problem is: there is no penality if you ignore it. For what ships do you have to use it? For big? But you can build giant ship ignoring this tree!
  - Same, but you can not put more than 2 light modules to each other. Now you can not build giant ships. Is it fun? Is it clear?
- - Instead: load bearing is a separate graph in ship that is required to be only one. Separating this graph in battle will result in ship splitting. Engines, landing gear and heavy modules are required in this graph. Problem is: what do you put between the engines? Well we can have function less load bearing modules: pure structural one - 1x5, and with utilities, T shaped one 
+ - Instead: load bearing is a separate graph in ship that is required to be only one. Separating this graph in battle will result in ship splitting. Engines, landing gear and heavy modules are required in this graph. Problem is: what do you put between the engines? 
+  - Well we can have function less load bearing modules: pure structural one - 1x5, and with utilities, T shaped one
+  - Instead all\most modules have them, and they just a another placement restriction
 
 Edge "types" from user point of view:
  - Dead - no connection
