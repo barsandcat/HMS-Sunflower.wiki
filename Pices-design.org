@@ -82,6 +82,7 @@ Load bearing problems:
  - Instead: load bearing is a separate graph in ship that is required to be only one. Separating this graph in battle will result in ship splitting. Engines, landing gear and heavy modules are required in this graph. Problem is: what do you put between the engines? 
   - Well we can have function less load bearing modules: pure structural one - 1x5, and with utilities, T shaped one
   - Instead all\most modules have them, and they just a another placement restriction
+  - Most modules have load bearing Beam connections. They form a tree with bridge as root. You can have only one tree, if damage splits it - ship splits. You do not have to connect modules via welding - but then this module becomes a leaf. Nothing else can be connected to leaf module. Destroyed leaf modules can be restored when landed. Destroyed load bearing modules can be restored at ports.
 
 Edge "types" from user point of view:
  - Dead - no connection
