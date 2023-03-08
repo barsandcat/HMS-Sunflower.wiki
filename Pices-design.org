@@ -1,34 +1,33 @@
-# First by function:
+* Module function:
 - Gun
-	- Missile
-		- Small
-			- Turret
-			- Static
-		- Large
-			- Turret
-			- Static
-	- 140
-		- Static heavy armored
-		- Static medium armored
-		- Turret light armored
-	- 30
-		- Turret heavy armored
-		- Turret medium armored
-		- Turret light armored
+  - 140
+    - Static
+    - Turret
+  - 30
+    - Turret
+- Missile
+  - Small
+    - Turret
+    - Static
+  - Large
+   - Turret
+   - Static
 - Engine
-	- Jet
-	- Turboprop
-	- Static
-	- Dynamic
+  - Jet
+  - Turboprop
+    - Static
+    - Dynamic
+- Utilities
+  - Power generator
+  - Fuel tank
+  - Ammo storage
+  - Radiator
+- Crew
+  - Quarters
+  - Bridge
+  - Hatch
 - Search lights
-- Power generator
-- Radiator
-- Hatch
 - Landing gear
-- Fuel tank
-- Quarters
-- Ammo storage
-- Regular storage
 
 * Prototype using images.
 Square grid.
@@ -47,12 +46,10 @@ Connection wise - type of inside background:
  - Bolts - bolt able
  - Beam - weldable
 
-
 * Module sizes:
- - Since we want technical modules for power cables, rails and corridors - they have to be the smallest unit - single square
- - Power, rails and corridors all have own layers, i.e. can go on top of each other
- - Big modules vs medium modules
-   - 2x vs 4x this makes large connector size 4 compatible with 2 connectors of medium size
+ - Multiples of 2
+ - Multiples of 3
+ - Basic tetris shapes: square/parallelogram, L shape, T shape, Z shape, X shape
 
 * Z Dimensions of module
  - 0
@@ -66,51 +63,42 @@ System connections:
  - Utilities (power, ammo, fuel)
  - Utilities and corridors
 
-Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
-Utilities form its own networks. Modules not connected to any utility network have no light.
-
 Module connections:
    - Dead
    - Regular edge
    - Load bearing
 
-Modules with load bearing have to connect to other load bearing modules, they all should form one network.
-Engines and landing gear are always load bearing. Large guns and large fuel tanks too some times.
-Load bearing problems:
- - Load bearing is a tree with bridge at root, some modules require it. Essentialy you have 2 types of ships: with it and without it. Problem is: there is no penality if you ignore it. For what ships do you have to use it? For big? But you can build giant ship ignoring this tree!
- - Same, but you can not put more than 2 light modules to each other. Now you can not build giant ships. Is it fun? Is it clear?
- - Instead: load bearing is a separate graph in ship that is required to be only one. Separating this graph in battle will result in ship splitting. Engines, landing gear and heavy modules are required in this graph. Problem is: what do you put between the engines? 
-  - Well we can have function less load bearing modules: pure structural one - 1x5, and with utilities, T shaped one
-  - Instead all\most modules have them, and they just a another placement restriction
-  - Most modules have load bearing Beam connections. They form a tree with bridge as root. You can have only one tree, if damage splits it - ship splits. You do not have to connect modules via welding - but then this module becomes a leaf. Nothing else can be connected to leaf module. Destroyed leaf modules can be restored when landed. Destroyed load bearing modules can be restored at ports.
+** Corridor function
+Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
+Corridors are battle space and repair space.
 
-Edge "types" from user point of view:
- - Dead - no connection
- - Inconvenient - can connect modules but no utilities
- - Not for people - can connect utilities
- - Great - can connect all
+** Utilities function
+Utilities form its own networks. Modules not connected to any utility network have no light.
 
-** Rail function:
+*** Rail transport:
 Connecting guns to ammo depots.
 They do not have to form one network.
 Ammo depots have supply rate and guns have consumption rate and buffer, they basically never match 1 to 1.
 More like 2 to 3 or 3 to 5.
 
-** Power function
+*** Power:
 Connect generators to consumer modules.
 Lack of power in consumer modules does not prevent them from function, instead causes them to be manually manned.
 They do not have to form one network.
 Power has no buffers.
 Power generators do not match 1 to 1 with consumers.
 
-** Fuel pipes
-If we have power and rail connections, it's wired that we do not have fuel pipe connections.
-We really do not want to force one network rule.
-And "supply vs consumption" rate will not work as balancing rule.
-We can simply ignore fact that fuel form different networks...
-Or we can track how much fuel is available in each network.
-
+*** Fuel pipes:
+Each network has its own fuel capacity and fuel level.
 Can you move fuel between networks? Only on fuel stations? Only when landed.
+
+** Load bearing function
+Most modules have load bearing Beam connections. They form a tree with bridge as root.
+You can have only one tree, if damage splits it - ship splits. 
+You do not have to connect modules via welding - but then this module becomes a leaf. 
+Nothing else can be connected to leaf module. 
+Destroyed leaf modules can be restored when landed. Destroyed load bearing modules can be restored at ports.
+
 
 * Cargo hold?
 
@@ -128,10 +116,4 @@ Power growth is common in rogue likes. On other hand, ship modification did not 
 
 We do not need player to design around size of cargo hold. Like at all.
 May be as Salvage module? Well if salvage module is necessary to get repairs and upgrades, the it is a must have module, that has to be one - i.e. putting more than one does nothing... Which is bad.
-
-* Entrance?
-You can have one on the bridge.
-Ship brake through points?
-Entrance on the edge, if you planning out on boarding operations.
-Salvage operations as boarding operations is actually entertaining, and works well for our player movement in ship considerations.
 
