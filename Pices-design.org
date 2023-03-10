@@ -38,7 +38,7 @@ Square grid.
 
 Utilities wise - type of edge:
  - Solid line - dead
- - Thin line - utilities only
+ - Thin line - corridors only
  - Dashed line - full access
 
 Connection wise - type of inside background:
@@ -58,10 +58,14 @@ Connection wise - type of inside background:
 Actually, we can have one module with multiple levels!
 
 * Module connectors:
+
+Having edges incremental in quality simplifies understanding of them. I.e instead of having permutaions like connect this, connect than, connect both, we have bad edge - connects nothing, better edge - connects some, the best edge - connects everything!
+
+Since corridors have to be one tree, they have to be more common connection type.
 System connections:
  - Dead
- - Utilities (power, ammo, fuel)
- - Utilities and corridors
+ - Corridors
+ - Corridors and Utilities (power, ammo, fuel)
 
 Module connections:
    - Dead
