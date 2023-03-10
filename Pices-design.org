@@ -46,6 +46,17 @@ Connection wise - type of inside background:
  - Bolts - bolt able
  - Beam - weldable
 
+Network wise, image by the edge:
+ - Beams
+ - Power lines
+ - None
+ - Both
+
+Connection wise, edge:
+ - Non connectable, non passable - Thick line
+ - Connectable, non passable - Solid line
+ - Connectable, passable - Dotted line
+
 * Module sizes:
  - Multiples of 2
  - Multiples of 3
