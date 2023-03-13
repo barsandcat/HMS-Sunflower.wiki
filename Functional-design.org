@@ -1,8 +1,11 @@
-Problems
+* Problems
 
 
 
-* How do you select from user created challenges to include in leader boards?
+- How do you select from user created challenges to include in leader boards?
+    - pay to submit
+    - tip to vote up
+
 * How do you do salvage?
     * Salvage is the same as boarding - same tools.
     * Salvage process drops crates to foreplane, that can be picked up by ship
@@ -48,7 +51,3 @@ Battle features
 7. Boarding tools - plasma cutter - to cut through locked doors, and to damage equipment. Repair tools - to fix damaged equipment and to salvage it
 8. Fixed stages health system -  \
 clean -> dirty -> damaged -> unfixable -> destroyed
-    1. Fire, Sabotage: new, used -> damaged
-    2. Repair: damaged -> dirty
-    3. Workshop: unfixable -> dirty
-    4. Workshop + new part: destroyed -> new
