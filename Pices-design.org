@@ -31,31 +31,6 @@
 
 * Prototype using images.
 Square grid.
-- Dead edge - Double line with Crossed out insides
-- Connectable edge with no utilities - Double line
-- Connectable edge with utilities - Thin line
-- Connectable edge with passage - no edge
-
-Utilities wise - type of edge:
- - Solid line - dead
- - Thin line - corridors only
- - Dashed line - full access
-
-Connection wise - type of inside background:
- - Nothing - dead
- - Bolts - bolt able
- - Beam - weldable
-
-Network wise, image by the edge:
- - Beams
- - Power lines
- - None
- - Both
-
-Connection wise, edge:
- - Non connectable, non passable - Thick line
- - Connectable, non passable - Solid line
- - Connectable, passable - Dotted line
 
 * Module sizes:
  - Multiples of 2
@@ -68,20 +43,22 @@ Connection wise, edge:
  - 2 Max
 Actually, we can have one module with multiple levels!
 
-* Module connectors:
+* Module structure
 
-Having edges incremental in quality simplifies understanding of them. I.e instead of having permutaions like connect this, connect than, connect both, we have bad edge - connects nothing, better edge - connects some, the best edge - connects everything!
-
+Having properties incremental in quality simplifies understanding of them. 
 Since corridors have to be one tree, they have to be more common connection type.
-System connections:
- - Dead
- - Corridors
- - Corridors and Utilities (power, ammo, fuel)
 
-Module connections:
-   - Dead
-   - Regular edge
-   - Load bearing
+Module is constructed of submodules: this is easy to grasp and helps with rotation of module.
+This may mean that we can drop edge as a concept:
+Instead of edge connection type we can have submodule type:
+- By content:
+ - Impassable
+ - Corridor
+ - Corridor with utilities
+- By structure:
+ - Non connectable
+ - Connectable
+ - Connectable and load bearing
 
 ** Corridor function
 Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
@@ -89,6 +66,7 @@ Corridors are battle space and repair space.
 
 ** Utilities function
 Utilities form its own networks. Modules not connected to any utility network have no light.
+They connect power, fuel and ammo sources and users.
 
 *** Rail transport:
 Connecting guns to ammo depots.
@@ -113,7 +91,6 @@ You can have only one tree, if damage splits it - ship splits.
 You do not have to connect modules via welding - but then this module becomes a leaf. 
 Nothing else can be connected to leaf module. 
 Destroyed leaf modules can be restored when landed. Destroyed load bearing modules can be restored at ports.
-
 
 * Cargo hold?
 
