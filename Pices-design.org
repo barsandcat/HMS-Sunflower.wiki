@@ -79,6 +79,7 @@ If we look at it from edge point of view, each sub-module can have:
  - Connectable edge
  - Dead edge
 - Internal edge
+ - Nothing
  - Floor/wall, with or without door
  - Load bearing floor/wall, with or without door
 And sub-modules:
