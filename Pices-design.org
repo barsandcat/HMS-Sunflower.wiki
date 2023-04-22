@@ -72,6 +72,19 @@ Another problem is side view: since you need floors and ladder to be present. If
 
 Well we can return edge as concept - but now its an edge between submodules. Load bearing edge makes sense, floors now make sense, non connectable still do not make sense.
 
+Non connectable is a primary necessary function.
+If we look at it from edge point of view, each submodule can have:
+- External edge
+ - Connectable edge
+ - Dead edge
+- Internal edge
+ - Floor/wall, with or without door
+ - Load bearing floor/wall, with or without door
+And submodules:
+- Impassable
+- Room with or without ladder
+- Tech corridor with or without ladder
+
 ** Corridor function
 Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
 Corridors are battle space and repair space.
