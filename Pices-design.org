@@ -37,6 +37,14 @@ Square grid.
  - Multiples of 3
  - Basic tetris shapes: square/parallelogram, L shape, T shape, Z shape, X shape
 
+ - 2x2
+ - 2x3
+ - 2x4
+ - 3x3
+ - 3x5
+
+No x1.
+
 * Z Dimensions of module
  - 0
  - 1
