@@ -45,6 +45,8 @@ Square grid.
 
 No x1.
 
+Large size combined with vulnerable module may be not good idea.
+
 * Z Dimensions of module
  - 0
  - 1
