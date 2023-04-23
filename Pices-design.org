@@ -47,6 +47,20 @@ No x1.
 
 Large size combined with vulnerable module may be not good idea.
 
+Minimal list:
+
+- Landing gear 2x2
+- Bridge 3x3
+- Static missile 2x4
+- Dynamic gun 4x4
+- Static engine 2x3
+- Dynamic engine 3x3
+- Quarters 3x4
+- Fueltank 3x9
+- Generator 3x4
+- Magazine 2x3
+
+
 * Z Dimensions of module
  - 0
  - 1
