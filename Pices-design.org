@@ -113,6 +113,7 @@ And sub-modules:
 
 In this arrangement no overlays needed.
 
+How do you define point of connection to utilities grid?
 
 ** Corridor function
 Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
