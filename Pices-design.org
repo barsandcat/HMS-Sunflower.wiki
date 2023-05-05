@@ -113,7 +113,15 @@ And sub-modules:
 
 In this arrangement no overlays needed.
 
-How do you define point of connection to utilities grid?
+How do you define point of connection to utilities grid? Thats only problem if we have unconnected utility corridors in module - do not think that it is necessary.
+
+Module rotation vs point of interaction problem.
+If you rotate module, point of interaction my end up in air.
+We either:
+- automatically generate floors
+- require interaction points to be in a box
+- top down view?
+- automatically place interaction points
 
 ** Corridor function
 Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
