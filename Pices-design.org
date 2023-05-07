@@ -118,10 +118,12 @@ How do you define point of connection to utilities grid? Thats only problem if w
 Module rotation vs point of interaction problem.
 If you rotate module, point of interaction my end up in air.
 We either:
-- automatically generate floors
+- automatically generate floors - no, floors\walls seems to better way to shape module
 - require interaction points to be in a box
-- top down view?
+- top down view? - just no. We want gravity
 - automatically place interaction points
+  - Place interaction points in multiple places, literally for each orientation separately
+  - Dedicate a room for a function of the module - place interaction point automatically on the floor of the room, closer to center. I like this more. You can point room in prototype. But! It will be intersecting with technical corridors! Or, if module does always have one set of techical corridors, then we can paint room for function as separate color.
 
 ** Corridor function
 Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
