@@ -125,6 +125,12 @@ We either:
   - Place interaction points in multiple places, literally for each orientation separately
   - Dedicate a room for a function of the module - place interaction point automatically on the floor of the room, closer to center. I like this more. You can point room in prototype. But! It will be intersecting with technical corridors! Or, if module does always have one set of techical corridors, then we can paint room for function as separate color.
 
+Door and edge problem
+Outside if outside edges are open by default, then room my not have a floor. If they a closed by default, then there is no connections between modules!
+ - Edges a closed by default, but place doors automatically? Like one door per edge per module, if possible. If multiple variants a possible? Center it.
+ - Only bottom of the modlue is automatically closed? That makes sens, but does not help with prototyping...
+ - Explicit door placement?
+
 ** Corridor function
 Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
 Corridors are battle space and repair space.
