@@ -75,61 +75,42 @@ Since corridors have to be one tree, they have to be more common connection type
 
 Module is constructed of submodules: this is easy to grasp and helps with rotation of module.
 
-This may mean that we can drop edge as a concept:
-Instead of edge connection type we can have submodule type:
-- By content:
+Submodules that form network of corridors and utilities, as well as rooms for interaction are way to go.
+Edges now are boundaries of rooms, and coincidentally new connection type: load bearing walls.
+
+Submodule type:
  - Impassable
  - Corridor
  - Corridor with utilities
-- By structure:
- - Non connectable
- - Connectable
- - Connectable and load bearing
+ - Functional room
+Edge type:
+ - Wall
+ - None
+ - Load bearing wall
+ - External wall
 
-This means that now illegal submodule placement is possible:
- * Non connectable submodule that does not touches edge
- * Impassable submodule that divides module in two parts
+Walls:
+ - Same submodules can be open connected by default - i think this will be better.
 
-On other hand, player interaction submodules now can be clearly defined, i.e. places to man, places to repair.
+Interaction points:
+ - Doors
+ - Ladders
+ - Equipment
 
-Another problem is side view: since you need floors and ladder to be present. If we drop edges, that means that module has to have impassable sub-module as floor. No edges variant is actually just new sub-modules instead of edges.
+Interaction points vs rotation problem:
+Placing stuff manually is simply and clear.
+But since module can be rotated, may leave it in the air, same with doors. 
+If module rotated side ways - ladders will not make sense.
+
+Solutions:
+ - Placing stuff automatically with proper preview for the user
+ - 2 modules plans
+ - Just do not allow to rotate, only flips
 
 
-Well we can return edge as concept - but now its an edge between sub-modules. Load bearing edge makes sense, floors now make sense, non connectable still do not make sense.
+- place interaction point automatically on the floor of the room, closer to center.
+- Between different submodules doors can be placed automatically: Like one door per edge per module, if possible. If multiple variants a - center it. 
 
-Non connectable is a primary necessary function.
-If we look at it from edge point of view, each sub-module can have:
-- External edge
- - Connectable edge
- - Dead edge
-- Internal edge
- - Nothing
- - Floor/wall, with or without door
- - Load bearing floor/wall, with or without door
-And sub-modules:
-- Impassable
-- Room with or without ladder
-- Tech corridor with or without ladder
-
-In this arrangement no overlays needed.
-
-How do you define point of connection to utilities grid? Thats only problem if we have unconnected utility corridors in module - do not think that it is necessary.
-
-Module rotation vs point of interaction problem.
-If you rotate module, point of interaction my end up in air.
-We either:
-- automatically generate floors - no, floors\walls seems to better way to shape module
-- require interaction points to be in a box
-- top down view? - just no. We want gravity
-- automatically place interaction points
-  - Place interaction points in multiple places, literally for each orientation separately
-  - Dedicate a room for a function of the module - place interaction point automatically on the floor of the room, closer to center. I like this more. You can point room in prototype. But! It will be intersecting with technical corridors! Or, if module does always have one set of techical corridors, then we can paint room for function as separate color.
-
-Door and edge problem
-Outside if outside edges are open by default, then room my not have a floor. If they a closed by default, then there is no connections between modules!
- - Edges a closed by default, but place doors automatically? Like one door per edge per module, if possible. If multiple variants a possible? Center it.
- - Only bottom of the modlue is automatically closed? That makes sens, but does not help with prototyping...
- - Explicit door placement?
 
 ** Corridor function
 Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
