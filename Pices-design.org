@@ -106,13 +106,22 @@ But since module can be rotated, may leave it in the air, same with doors.
 If module rotated side ways - ladders will not make sense.
 
 Solutions:
- - Placing stuff automatically with proper preview for the user
+ - Placing stuff automatically with proper preview for the user. Center and cast it down
  - 2 modules plans
  - Just do not allow to rotate, only flips
 
-
-- place interaction point automatically on the floor of the room, closer to center.
 - Between different submodules doors can be placed automatically: Like one door per edge per module, if possible. If multiple variants a - center it.
+
+Interaction point vs ladders problem:
+- There is no way to guarantee that there will be no door above interaction point. Well thats just how it is.
+
+In general - vertical mobility problem. Since it is a side view, we need some how to go up in a room to get to room above.
+Side door vs floor problem:
+- There is no way to guarantee that there will be floor next to side door. If wee need to add floor automatically here than we do not need to move interaction point. We can add floor under it too.
+- What if we always have floors? With background ladder that connects all floors? I.e. ladders are internal to the module. We can automatically drop empty floors, ea. If so, how do we go up between the modules? Via back ground ladders to? Can background ladders go through impassable\absent blocks? No. But if they can go through entire ship, how to select where to place them?
+- We can have special, room internal floors, that can be passed through via simple ladders. And more solid floors can be passed through hatches. If so, the we need different ladders? 
+
+
 
 Sample rooms:
  - Square
