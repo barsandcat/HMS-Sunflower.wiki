@@ -112,7 +112,12 @@ Solutions:
 
 
 - place interaction point automatically on the floor of the room, closer to center.
-- Between different submodules doors can be placed automatically: Like one door per edge per module, if possible. If multiple variants a - center it. 
+- Between different submodules doors can be placed automatically: Like one door per edge per module, if possible. If multiple variants a - center it.
+
+Sample rooms:
+ - Square
+ - C shape
+ - L shape 
 
 
 ** Corridor function
