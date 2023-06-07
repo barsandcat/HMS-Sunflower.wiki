@@ -98,8 +98,11 @@ Interaction points:
  - Equipment
 
 Interaction points vs rotation problem:
+
 Placing stuff manually is simply and clear.
+
 But since module can be rotated, may leave it in the air, same with doors. 
+
 If module rotated side ways - ladders will not make sense.
 
 Solutions:
