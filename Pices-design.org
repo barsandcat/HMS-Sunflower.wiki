@@ -128,7 +128,14 @@ If all ship is just giant mess of exactly same floors...
 
 But. We can have some variability, actually. We can have groups of submodules in certain shapes (and types) that can automatically replaced with special modules that span large volume. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
 
+No matter what we have to place doors - they can not be in predefined positions since we connect modules. If we need to place one navigation feature, why not work on it harder.
 
+Objectives for construction of navigation
+- All submodules of same type, separated by non structural wall should be joined together into rooms.
+- We should make sure that all rooms are accessible
+- We should make sure that all action points are accessible
+- We should make sure that "direct" path is available between all action points 
+- Have as less floors inside room as possible
 
 Sample rooms:
  - Square
