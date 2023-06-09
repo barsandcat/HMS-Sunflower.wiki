@@ -116,10 +116,17 @@ Interaction point vs ladders problem:
 - There is no way to guarantee that there will be no door above interaction point. Well thats just how it is.
 
 In general - vertical mobility problem. Since it is a side view, we need some how to go up in a room to get to room above.
+
 Side door vs floor problem:
 - There is no way to guarantee that there will be floor next to side door. If wee need to add floor automatically here than we do not need to move interaction point. We can add floor under it too.
-- What if we always have floors? With background ladder that connects all floors? I.e. ladders are internal to the module. We can automatically drop empty floors, ea. If so, how do we go up between the modules? Via back ground ladders to? Can background ladders go through impassable\absent blocks? No. But if they can go through entire ship, how to select where to place them?
-- We can have special, room internal floors, that can be passed through via simple ladders. And more solid floors can be passed through hatches. If so, the we need different ladders? 
+
+What if we always have floors? With background ladder that connects all floors? 
+ - Plus: It is simple. You can place interaction points and ladders manually (for vertical and horizontal orientations)
+ - Minus: It is boring
+
+If all ship is just giant mess of exactly same floors...
+
+But. We can have some variability, actually. We can have groups of submodules in certain shapes (and types) that can automatically replaced with special modules that span large volume. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
 
 
 
