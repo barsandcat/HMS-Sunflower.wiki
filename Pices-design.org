@@ -132,10 +132,10 @@ No matter what we have to place doors - they can not be in predefined positions 
 
 Objectives for construction of navigation
 - All submodules of same type, separated by non structural wall should be joined together into rooms.
-- We should make sure that all rooms are accessible
-- We should make sure that all action points are accessible
-- We should make sure that "direct" path is available between all action points 
-- Have as less floors inside room as possible
+- We should make sure that all neighbor rooms are connected
+- We should make sure that all action points are on the bottom of room 
+- Add ladders and floors inside room so all doors and actio points are connected with shortest path
+- We can have ramps 
 
 Sample rooms:
  - Square
