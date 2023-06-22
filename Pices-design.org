@@ -108,22 +108,14 @@ But. We can have some variability, actually. We can have groups of submodules in
 No matter what we have to place doors - they can not be in predefined positions since we connect modules. If we need to place one navigation feature, why not work on it harder.
 
 Algorithm for post processing connection of modules.
- 1. Remove unconnected load bearing walls
- 2. Walls are placed only between different room types
- 3. Each room (not modules) has to have 1 connection with each neigbuoring room
-
-Objectives for construction of navigation
-- All submodules of same type, separated by non structural wall should be joined together into rooms.
-- We should make sure that all neighbor rooms are connected
-- We should make sure that all action points are on the bottom of room 
-- Add ladders and floors inside room so all doors and actio points are connected with shortest path
-- We can have ramps 
-
-Sample rooms:
- - Square
- - C shape
- - L shape 
-
+ - Remove unconnected load bearing walls. May be even add some kind of "root" point in each module
+ - Walls are placed only between different room types
+ - Each room (not modules) has to have 1 door connection with each neighboring room
+ - Build navigation in each room
+  - Connect all doors and action points with shortest path
+  - Glue together path that run closely
+ - Add multi-submodule spanning sections for beautification
+ 
 
 ** Corridor function
 Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
