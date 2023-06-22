@@ -76,6 +76,8 @@ Module is constructed of submodules: this is easy to grasp and helps with rotati
 Submodules that form network of corridors and utilities, as well as rooms for interaction are way to go.
 Edges now are boundaries of rooms, and coincidentally new connection type: load bearing walls.
 
+Module that has no load bearing walls can not have other modules attached to it.
+
 Submodule type:
  - Impassable
  - Corridor
