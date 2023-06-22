@@ -69,8 +69,6 @@ Actually, we can have one module with multiple levels!
 
 * Module structure
 
-Having properties incremental in quality simplifies understanding of them.
-
 Since corridors have to be one tree, they have to be more common connection type.
 
 Module is constructed of submodules: this is easy to grasp and helps with rotation of module.
@@ -89,9 +87,6 @@ Edge type:
  - Load bearing wall
  - External wall
 
-Walls:
- - Same submodules can be open connected by default - i think this will be better.
-
 Interaction points:
  - Doors
  - Ladders
@@ -105,30 +100,17 @@ But since module can be rotated, may leave it in the air, same with doors.
 
 If module rotated side ways - ladders will not make sense.
 
-Solutions:
- - Placing stuff automatically with proper preview for the user. Center and cast it down
- - 2 modules plans
- - Just do not allow to rotate, only flips
+Interaction points are placed manually.
 
-- Between different submodules doors can be placed automatically: Like one door per edge per module, if possible. If multiple variants a - center it.
-
-Interaction point vs ladders problem:
-- There is no way to guarantee that there will be no door above interaction point. Well thats just how it is.
-
-In general - vertical mobility problem. Since it is a side view, we need some how to go up in a room to get to room above.
-
-Side door vs floor problem:
-- There is no way to guarantee that there will be floor next to side door. If wee need to add floor automatically here than we do not need to move interaction point. We can add floor under it too.
-
-What if we always have floors? With background ladder that connects all floors? 
- - Plus: It is simple. You can place interaction points and ladders manually (for vertical and horizontal orientations)
- - Minus: It is boring
-
-If all ship is just giant mess of exactly same floors...
 
 But. We can have some variability, actually. We can have groups of submodules in certain shapes (and types) that can automatically replaced with special modules that span large volume. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
 
 No matter what we have to place doors - they can not be in predefined positions since we connect modules. If we need to place one navigation feature, why not work on it harder.
+
+Algorithm for post processing connection of modules.
+ 1. Remove unconnected load bearing walls
+ 2. Walls are placed only between different room types
+ 3. Each room (not modules) has to have 1 connection with each neigbuoring room
 
 Objectives for construction of navigation
 - All submodules of same type, separated by non structural wall should be joined together into rooms.
