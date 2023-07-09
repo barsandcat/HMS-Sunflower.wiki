@@ -4,6 +4,7 @@ What we have:
    - Figting
    - Interacting with objects
    - Interacting with NPC
+   - Healing NPC
  - Landing zones
  - Death
  - Field Repair
