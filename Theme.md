@@ -1,17 +1,19 @@
 Wish fulfillment. 
 
-One ship fleet makes impossible: defeats many times stronger enemy that takes what it can just because it can.
- 
-When against far more numerous and dangerous military that is invading your country, this one ship tries to change turn of fate by attempting impossible mission.
-
 HMS Sunflower.
 
+One ship fleet makes impossible: defeats many times stronger enemy that takes what it can just because it can.
+
+Most important part is that this aggression is not fair.
+
+- We did not do anything wrong, situation was out of our control.
+- Enemy voluntarily decided to take advantage of us, just because he can.
+- Other countries give up on you - i.e. every body knows that it is unfair, but nobody does any thing.
+- Quin stands its ground and people resist, despite knowing that resistance is futile
+
+ 
 Royal theme, kingdoms in a futuristic setting.
 
-Large old empire attacks its neighbor to enslave it.
-
-Other countries do not bother to help.
-
-Quin refuses to escape and stays with its people.
-
 You are nobility, your officers are nobility. Inspired by Quin actions you embark on mission to disable critical part of enemy infrastructure that gives him very strong advantage. 
+
+OR, Quin may be captured by the enemy and your objective is to save her - a bit cliche, but it can be an alternative story line.
