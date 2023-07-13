@@ -17,3 +17,5 @@ Royal theme, kingdoms in a futuristic setting.
 You are nobility, your officers are nobility. Inspired by Quin actions you embark on mission to disable critical part of enemy infrastructure that gives him very strong advantage. 
 
 OR, Quin may be captured by the enemy and your objective is to save her - a bit cliche, but it can be an alternative story line.
+
+Colonel Bagshot - Six Days War: Tomorrow never comes until it's too late.
