@@ -1,4 +1,8 @@
-Wish fulfillment. On ship fleet, when against far more numerous and dangerous military that is invading your country, this one ship tries to change turn of fate by attempting impossible mission.
+Wish fulfillment. 
+
+One ship fleet makes impossible: defeats many times stronger enemy that takes what it can just because it can.
+ 
+When against far more numerous and dangerous military that is invading your country, this one ship tries to change turn of fate by attempting impossible mission.
 
 HMS Sunflower.
 
