@@ -22,4 +22,4 @@ What randomisation can we use?
 Rewards - they all "knowledge"
 - New choices - like Stories, when reaching certain branches
 - New modules?
-- New NPC? Do you select number of NPCs? If so, why would you not take max number available?
+- New NPC? Do you select number of NPCs? If so, why would you not take max number available? Well ship does have limit. Crew is limited by ship.
