@@ -19,3 +19,7 @@ You are nobility, your officers are nobility. Inspired by Quin actions you embar
 OR, Quin may be captured by the enemy and your objective is to save her - a bit cliche, but it can be an alternative story line.
 
 Colonel Bagshot - Six Days War: Tomorrow never comes until it's too late.
+
+Fighting though enemies with stops in between works well: we go through garrisons and locals help us.
+
+How does boarding works with theme?
