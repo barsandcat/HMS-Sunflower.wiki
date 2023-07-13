@@ -23,3 +23,8 @@ Rewards - they all "knowledge"
 - New choices - like Stories, when reaching certain branches
 - New modules?
 - New NPC? Do you select number of NPCs? If so, why would you not take max number available? Well ship does have limit. Crew is limited by ship.
+
+- Rewards can be determined - do x get reward.
+  - Transparent - literally message "do x get y"
+  - Hidden. Reach here, perform above certain level ? No performance rewards are dumb.
+- Rewards can be random - beat the game - have a new module.
