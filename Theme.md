@@ -23,3 +23,12 @@ Colonel Bagshot - Six Days War: Tomorrow never comes until it's too late.
 Fighting though enemies with stops in between works well: we go through garrisons and locals help us.
 
 How does boarding works with theme?
+
+Flying as side scroller through level does not help anything. 
+Having just battle and landing like in highfleet is minimal. 
+
+Instead of map view like in highfleet we can cruising mode - where you can not switch to outside view.
+
+Battle encounters can be random during cruising mode.
+
+Landed -> |Choose destination| -> Cruising -> |Go to sleep| -> Battle + landing
