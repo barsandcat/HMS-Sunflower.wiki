@@ -32,3 +32,5 @@ Instead of map view like in highfleet we can cruising mode - where you can not s
 Battle encounters can be random during cruising mode.
 
 Landed -> |Choose destination| -> Cruising -> |Go to sleep| -> Battle + landing
+
+Protagonist: He is NOT thinking that situation is unwinnable. Thats player need to think so. Protagonist may doubt, but even then - if his mission is suicidal entire war is not. War is lost when you give up, not when you die.
