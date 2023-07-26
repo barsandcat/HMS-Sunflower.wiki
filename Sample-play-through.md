@@ -1,4 +1,4 @@
-Landing screen - sunflower field
+Landing screen - sunflower field, with your lasy ship landed.
 
 New game button
 
