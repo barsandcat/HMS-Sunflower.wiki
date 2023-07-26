@@ -30,12 +30,17 @@ Ship name, ship stats, ship image, test results, and buttons:
  - Run tests
  - Approve
 
+Actually ship name conflicts with game title! HMS "Sunflower"!
+
 Flash back structure actually makes crew pick - separate process... This does help with next part:
 
 Flash back end, mission briefing \ crew selection:
 
+If how unlocked crew works with this? Are the present as if they always were there? We can do it, reason (read - you) for their appearance among crew can be specified later via flashbacks. 
 
 Ok, that is actually a question. Designing ship is half of game. You always design a ship - test iterate, than start a game. That is actually not great for first time player - because he has no idea what to design for.
+
+Another problem: is it same briefing as on each selection point? If so, then they all should happen not on the ship? Or it does not really matter? Well using ship only would be cheaper.
 
 I do not like an idea of totally separate tutorial.
 
