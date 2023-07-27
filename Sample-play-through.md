@@ -25,22 +25,32 @@ Flying ship or start near, board, get to the bridge and then fly it? We will nee
 
 Test conclusion:
 We need design summary screen:
-Ship name, ship stats, ship image, test results, and buttons:
+Ship model name, ship stats, ship image, test results, and buttons:
  - Edit ship design
  - Run tests
  - Approve
 
-Actually ship name conflicts with game title! HMS "Sunflower"!
+Flash back structure actually makes crew pick - separate process.
 
-Flash back structure actually makes crew pick - separate process... This does help with next part:
+Flash back end, mission briefing \ crew selection, thats may be same place as world exposition:
+Your character declares mission objective. Here is a random part? Yea here is a random part.
+Then you have options to call for volunteers - auto crew selection, or do it manually.
 
-Flash back end, mission briefing \ crew selection:
+We do need preview \ stats of each candidate, ho to do it? We can have separate screen with profile selection, the declaration of selection.
+Do we have posts to assign people to? Does it matter who is where?
 
 If how unlocked crew works with this? Are the present as if they always were there? We can do it, reason (read - you) for their appearance among crew can be specified later via flashbacks. 
 
-Ok, that is actually a question. Designing ship is half of game. You always design a ship - test iterate, than start a game. That is actually not great for first time player - because he has no idea what to design for.
+End of briefing - you depart to first node, take off screen.
 
-Another problem: is it same briefing as on each selection point? If so, then they all should happen not on the ship? Or it does not really matter? Well using ship only would be cheaper.
+Next you are on the flight mode. You can go to sleep or talk to crew, explore ship.
+
+Next first encounter - landing or fight
+
+Next new info dump, and first choice option.
+
+Select next objective, take off screen and so on.
+
 
 I do not like an idea of totally separate tutorial.
 
