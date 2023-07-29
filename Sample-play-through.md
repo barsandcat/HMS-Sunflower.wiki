@@ -56,4 +56,10 @@ I do not like an idea of totally separate tutorial.
 
 What if use design ship step, but start with ready one for new players and start from testing. That allow to iterate. Well! Actually we can use this approach always. We just need ship selection menu.
 
-Can we avoid monologues? Wold be nice. Black screen with shit ton of text is not the best expirience, leaving player in control as close to actual game mechanics is better.
+Can we avoid monologues? Wold be nice. Black screen with shitton of text is not the best expirience, leaving player in control as close to actual game mechanics is better.
+
+Well we need story.
+
+What can we reveal.
+- Enemy positions
+- Enemy plans
