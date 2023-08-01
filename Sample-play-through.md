@@ -63,3 +63,7 @@ Well we need story.
 What can we reveal.
 - Enemy positions
 - Enemy plans
+
+What is important that all moving parts are predictable. I.e. player should be able to predict what his choice will change in general outcome of other events.
+
+Another approach - from characters. We have to have enemy characters as well.
