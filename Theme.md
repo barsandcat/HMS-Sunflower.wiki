@@ -38,3 +38,11 @@ Protagonist: He is NOT thinking that situation is unwinnable. That's player need
 Date on hud - just like in persona.
 
 So we need to bring player down. By showing him that it is unwinnable, with continuous escalation. You are hit painfully - you adjust, you are hit again, into new pain point. And paint point is there - you just did not expect them to do it. Their actions do not make sens, they just being dicks for sake of it.
+ - Downing communication with EW
+ - Using massive ammouts of artillery 
+ - Exploiting air superiority
+ - Targeting hospitals
+ - Using civilians as pain point - preventing their evacuation
+ - Blowing up dam
+
+So, each step should be a reaction to our previous actions.
