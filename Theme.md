@@ -46,3 +46,11 @@ So we need to bring player down. By showing him that it is unwinnable, with cont
  - Blowing up dam
 
 So, each step should be a reaction to our previous actions.
+
+Another angle - state & turns, almost like board game. You do your turn, all actors do their turns, you advance to new state.
+What should be part of the state?
+ - "Players"
+  - Resources
+  - Knowledge
+ - "Board"
+  - Positions. Space is a graph: nodes are cities, bases, power plants. Edges are transport links, which can be destroyed or created. Bridges, rail roads, ports, airfields? Do we have regular planes?
