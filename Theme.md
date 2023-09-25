@@ -49,19 +49,21 @@ So, each step should be a reaction to our previous actions.
 
 Another angle - state & turns, almost like board game. You do your turn, all actors do their turns, you advance to new state.
 What should be part of the state?
- - "Players"
-  - Resources
-  - Knowledge
- - "Board"
-  - Positions. Space is a graph: nodes are cities, bases, power plants. Edges are transport links, which can be destroyed or created. Bridges, rail roads, ports, airfields? Do we have regular planes?
-
-What can we reveal.
-- Enemy positions
-- Enemy plans
+ * "Players"
+   * Resources
+   * Knowledge
+ * "Board"
+   * Positions. Space is a graph: nodes are cities, bases, power plants. Edges are transport links, which can be destroyed or created. Bridges, rail roads, ports, airfields? Do we have regular planes?
 
 What is important that all moving parts are predictable. I.e. player should be able to predict what his choice will change in general outcome of other events.
 
 Another approach - from characters. We have to have enemy characters as well.
+
+Characters - protagonists are function of theme - this pain of unfairness have to be easily demonstrable using them.
+
+ * He is expecting way better behaviour out of invader. Well if he is, then why does he agrees to this suicidal mission? Whell he does not think it is a suicidal mission!
+    * But I was told that we are brothers!
+    * But I grew up there, they are not like that!
 
 Seeding characters: mix and match tv tropes
  - https://tvtropes.org/pmwiki/pmwiki.php/Main/CharacterFlawIndex
