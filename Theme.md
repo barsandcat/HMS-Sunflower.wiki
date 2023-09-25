@@ -54,3 +54,17 @@ What should be part of the state?
   - Knowledge
  - "Board"
   - Positions. Space is a graph: nodes are cities, bases, power plants. Edges are transport links, which can be destroyed or created. Bridges, rail roads, ports, airfields? Do we have regular planes?
+
+What can we reveal.
+- Enemy positions
+- Enemy plans
+
+What is important that all moving parts are predictable. I.e. player should be able to predict what his choice will change in general outcome of other events.
+
+Another approach - from characters. We have to have enemy characters as well.
+
+Seeding characters: mix and match tv tropes
+ - https://tvtropes.org/pmwiki/pmwiki.php/Main/CharacterFlawIndex
+ - https://tvtropes.org/pmwiki/pmwiki.php/Main/PersonalAppearanceTropes
+ - https://tvtropes.org/pmwiki/pmwiki.php/Main/StockCharacters
+ - https://tvtropes.org/pmwiki/pmwiki.php/Main/CharacterizationTropes
