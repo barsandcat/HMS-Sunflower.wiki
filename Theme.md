@@ -65,6 +65,18 @@ Characters - protagonists are function of theme - this pain of unfairness have t
     * But I was told that we are brothers!
     * But I grew up there, they are not like that!
 
+To fix problem of "Why do you build ship, if you do not believe that they will attack?" we can separate protagonist in two - captain and scientist.
+Scientist will be originally from invader, captain is local.
+Scientist old, captain is young.
+
+Obviously false accusation of some generic evil - cult that sacrifices kids. Accusation is directly at Queen, to eliminate her, as she is dangerous, can threaten vile status quo in invaders country.
+
+Gaining upgrades - 
+ * physical search and acquisition - random you do not know what will you find
+ * gaining experience - deterministic progression
+   * Experience is perk based = i.e. do something specific, gain something specific
+   * Perks are  tied to crew members and have different requirements
+
 Seeding characters: mix and match tv tropes
  - https://tvtropes.org/pmwiki/pmwiki.php/Main/CharacterFlawIndex
  - https://tvtropes.org/pmwiki/pmwiki.php/Main/PersonalAppearanceTropes
