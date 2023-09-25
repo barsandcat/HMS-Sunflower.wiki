@@ -60,16 +60,4 @@ Can we avoid monologues? Wold be nice. Black screen with shitton of text is not 
 
 Well we need story.
 
-What can we reveal.
-- Enemy positions
-- Enemy plans
 
-What is important that all moving parts are predictable. I.e. player should be able to predict what his choice will change in general outcome of other events.
-
-Another approach - from characters. We have to have enemy characters as well.
-
-Seeding characters: mix and match tv tropes
- - https://tvtropes.org/pmwiki/pmwiki.php/Main/CharacterFlawIndex
- - https://tvtropes.org/pmwiki/pmwiki.php/Main/PersonalAppearanceTropes
- - https://tvtropes.org/pmwiki/pmwiki.php/Main/StockCharacters
- - https://tvtropes.org/pmwiki/pmwiki.php/Main/CharacterizationTropes
