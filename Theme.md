@@ -69,6 +69,11 @@ To fix problem of "Why do you build ship, if you do not believe that they will a
 Scientist will be originally from invader, captain is local.
 Scientist old, captain is young.
 
+Scientist knows well what is to expect from empire, captain is naive.
+
+Depressing feeling of loosing is not main objective, it is necessary to make hope of victory sweet.
+Question is: just showing our strength and that victory is inevitable, is kind of enough. But, bitch slap would be really nice. Its not like some kind of sneaky mission to capture tyrant, no its direct demonstration of force.
+
 Obviously false accusation of some generic evil - cult that sacrifices kids. Accusation is directly at Queen, to eliminate her, as she is dangerous, can threaten vile status quo in invaders country.
 
 Gaining upgrades - 
