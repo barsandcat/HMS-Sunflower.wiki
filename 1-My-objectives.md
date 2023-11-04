@@ -1,4 +1,4 @@
-Wish fulfillment. 
+# Wish fulfillment 
 
 HMS Sunflower.
 
@@ -81,9 +81,3 @@ Gaining upgrades -
  * gaining experience - deterministic progression
    * Experience is perk based = i.e. do something specific, gain something specific
    * Perks are  tied to crew members and have different requirements
-
-Seeding characters: mix and match tv tropes
- - https://tvtropes.org/pmwiki/pmwiki.php/Main/CharacterFlawIndex
- - https://tvtropes.org/pmwiki/pmwiki.php/Main/PersonalAppearanceTropes
- - https://tvtropes.org/pmwiki/pmwiki.php/Main/StockCharacters
- - https://tvtropes.org/pmwiki/pmwiki.php/Main/CharacterizationTropes
