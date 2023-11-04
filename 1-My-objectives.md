@@ -1,3 +1,5 @@
+# Shipbuilding optimization puzzle
+
 # Explosions!
 Gritty fill of battle from highfleet
 
