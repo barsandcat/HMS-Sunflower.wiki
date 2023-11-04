@@ -1,7 +1,16 @@
+# Explosions!
+Gritty fill of battle from highfleet
+
 # You and your ship
+Having wide range of interaction with the ship is like playing with a toy.
+It's necessary to have non gameplay interactions - so you can just admire your creation.
+  - Flying and shooting, landing
+  - Repairs, upgrading
+  - Interacting with modules: doors, guns, engines
+  - Emergencies: putting out fire
+  - Relaxing: washing, painting, photomode
 
 # Wish fulfillment 
-
 HMS Sunflower.
 
 One ship fleet makes impossible: defeats many times stronger enemy that takes what it can just because it can.
