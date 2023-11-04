@@ -1,3 +1,6 @@
+# Exiting search for something new
+This feeling from genesis alpha one loading screen. Like it is some deep unusual world that you about to explore.
+
 # Shipbuilding optimization puzzle
 
 # Explosions!
