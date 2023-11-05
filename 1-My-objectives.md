@@ -1,10 +1,12 @@
 # Exiting search for something new
 This feeling from genesis alpha one loading screen. Like it is some deep unusual world that you about to explore.
 
-# Shipbuilding optimization puzzle
+# Shipbuilding
+Inspirations: Highfleet, Genesis Alpha one, Kerbal space program. This is not a feeling but a state - where you tweak your creation, test, tweak again. Then when you finish, you admire it.
 
 # Explosions!
-Gritty fill of battle from highfleet
+Gritty fill of battle from highfleet.
+Power of sound, contrasting light from explosions. Debris falling from the sky. Satisfying feeling of shot and impact.
 
 # You and your ship
 Having wide range of interaction with the ship is like playing with a toy.
