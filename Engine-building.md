@@ -6,3 +6,5 @@ This choices should not be simple - take this it's an S tier reward.
 - "Builds" Power up synergies, just not "numerical bonuses". Logical stuff - like increased fire rate improves effectiveness of incendiary (chance based effect) ammo. 
 
 For synergies to work you need some degree of control by player. More specifically a safe net - so you can find missing puzzle piece for your build. Something like a shop - where you know it's location and it's content.
+
+Knowing what to find where basically says that no, there is nothing new out there, and kills my objective of expecting new discoveries! Well shops do exist in genesis alpha one. But they are just another random reward, because there is no guaranteed content there.
