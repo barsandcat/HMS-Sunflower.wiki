@@ -5,10 +5,8 @@ Inspirations: Highfleet, Genesis Alpha one, Kerbal space program. This is not a 
 # [[1.2 Expectation of discovery and growth]] 
 This feeling from genesis alpha one loading screen. Like it is some deep unusual world that you about to explore.
 
-Having space really helps with that feeling. Having static map, like in our case kind of kills it.
-
 Another satisfying stuff from Genesis Alpha one is growing new crew, especially of new type, upgrading clones. Because you can easily see path for progression. 
-We can have same! With military ranks instead of clone levels!
+
 
 # [[1.3 Explosions!]]
 Gritty fill of battle from highfleet.
