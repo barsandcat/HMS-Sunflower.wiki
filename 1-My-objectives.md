@@ -12,6 +12,7 @@ We can have same! With military ranks instead of clone levels!
 
 # [[1.3 Explosions!]]
 Gritty fill of battle from highfleet.
+
 Power of sound, contrasting light from explosions. Debris falling from the sky. Satisfying feeling of shot and impact.
 
 # [[1.4 You and your ship]]
@@ -25,6 +26,8 @@ It's necessary to have non gameplay interactions - so you can just admire your c
 
 # [[1.5 Wish fulfillment]]
 HMS Sunflower.
+
 Arrogant and vile invader gets his ass beaten and humiliated.
+
 Basically underdog revenge.
 
