@@ -6,8 +6,9 @@ Having space really helps with that feeling. Having static map, like in our case
 Another satisfying stuff from Genesis Alpha one is growing new crew, especially of new type, upgrading clones. Because you can easily see path for progression. 
 We can have same! With military ranks instead of clone levels!
 
-# Shipbuilding
+# [[1.1 Shipbuilding puzzle]]
 Inspirations: Highfleet, Genesis Alpha one, Kerbal space program. This is not a feeling but a state - where you tweak your creation, test, tweak again. Then when you finish, you admire it.
+
 
 # Explosions!
 Gritty fill of battle from highfleet.
