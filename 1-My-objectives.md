@@ -24,8 +24,8 @@ It's necessary to have non gameplay interactions - so you can just admire your c
 
 # Wish fulfillment 
 HMS Sunflower.
-
-One ship fleet makes impossible: defeats many times stronger enemy that takes what it can just because it can.
+Arrogant and vile invader gets his ass beaten and humiliated.
+Basically underdog revenge.
 
 Most important part is that this aggression is not fair.
 
