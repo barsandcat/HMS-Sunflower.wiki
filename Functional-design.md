@@ -10,35 +10,16 @@
 
 # What kind of metagame do we have next to battle?
 Meta features
-
 1. Profile support
 1. Statistics
-   - Including leaderboard, including leaderboard for player created challenges 
-1. Ship editor
-1. Challenge editor
-   - Environment, enemy ships, drops
+   - Including cyclic leaderboard, including leaderboard for player created challenges 
+1. Ship editor quick lunch
 1. Game start\restart, no multiple saves, auto save system, no save load menus
 1. Built in wiki
 1. No tutorial, controls directly labeled in game
 1. Controller support
-1. Challenge sharing support,
 
-UI features
-1. Game start - 
-    1. choose challenge - enemy ships inspection
-    2. choose ship - ship statistics and inspection
-2. Active pause = full inspection capability
-
-Battle features
-
-
-
+# Battle features
 1. Doge assist - enemy ships show shooting trajectory and ammo type
-2. Easy control - you control direction of thrust, it centers automatically so ship is level
-3. External view switch to internal view
-4. Desant via jetpack
-5. Gun magazine  and reloading UI
-6. Your teammate control - order to focus on fight or damage control
-7. Boarding tools - plasma cutter - to cut through locked doors, and to damage equipment. Repair tools - to fix damaged equipment and to salvage it
-8. Fixed stages health system -  \
-clean -> dirty -> damaged -> unfixable -> destroyed
+1. Easy control - you control direction of thrust, it centers automatically so ship is level
+1. Gun magazine and reloading UI near cross hair
