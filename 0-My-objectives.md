@@ -29,7 +29,7 @@ Arrogant and vile invader gets his ass beaten and humiliated.
 
 Basically underdog revenge.
 
-# Game overview:
+# Game overview
 Single player.
 Design a ship then play a session with it.
 Rougelike, physics based side view arcade shoutemup and platformer shooter.
