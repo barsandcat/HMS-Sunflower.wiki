@@ -31,9 +31,14 @@ Basically underdog revenge.
 
 # Game overview
 Single player.
+
 Design a ship then play a session with it.
+
 Rougelike, physics based side view arcade shoutemup and platformer shooter.
+
 Power up and exploit your design to beat the challenge.
+
 Unlock new content - story and parts for ship designer.
+
 War based story with multiple endings.
 
