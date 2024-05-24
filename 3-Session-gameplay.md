@@ -25,3 +25,10 @@ Performance.
     People killed?
 
 Optional restrictions - transistor like?
+
+
+# Game mechanics of story
+Just like in Persona, our time is limited resource. 
+Date on hud - just like in persona.
+Player should look at the game state as puzzle - you can not change every thing every were, but results of your actions should be transparent and logical.
+
