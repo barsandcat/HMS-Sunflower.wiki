@@ -75,10 +75,6 @@ Services
 
 Jocko Willink, a retired Navy SEAL and author: “You can’t truly call yourself “peaceful” unless you’re capable of great violence, if you’re not capable of violence you’re not peaceful, you’re harmless.”
 
-# Game mechanics of story
-Just like in Persona, our time is limited resource. 
-Date on hud - just like in persona.
-Player should look at the game state as puzzle - you can not change every thing every were, but results of your actions should be transparent and logical.
 
 # [[1.5.1 War game]]
 Player choices vs protagonist arc.
