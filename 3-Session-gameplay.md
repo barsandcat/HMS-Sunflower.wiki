@@ -1,12 +1,18 @@
- * "Build" Power grow strategy
- * Unlocking new content for next run
- * Exploration of generated content
+
+# Story exploration
+* Story is a tree with player choices at nodes. Leaf nodes - end of game
+* Knowledge unlocks (like in Stories) reach particular leaf branch in story to get a card\perk that unlocks you new option in the story tree.
+* Randomize starting conditions of story tree - i.e. only some subtree is available
 
 
-Not only branches can lead to new story points - meta progression, they should offer different current run rewards.
+There is no point in doing knowledge unlocks on middle of the game nodes - it just regular branching.
 
+# Powering up
+ * Engine building is out of question - we design ship upfront
+ * NPC Perks, new better ammo, module upgrades
+
+##Need power up choice
 This choices should not be simple - take this it's an S tier reward.
-
 - "Risk now, reward later" Some rewards can grant immediately power up, other "engine poverup". For example something that helps you develop your crew, or unlocks new power up options
 - "Builds" Power up synergies, just not "numerical bonuses". Logical stuff - like increased fire rate improves effectiveness of incendiary (chance based effect) ammo. 
 
