@@ -11,7 +11,7 @@ There is no point in doing knowledge unlocks on middle of the game nodes - it ju
  * Engine building is out of question - we design ship upfront
  * NPC Perks, new better ammo, module upgrades
 
-##Need power up choice
+## Need power up choice
 This choices should not be simple - take this it's an S tier reward.
 - "Risk now, reward later" Some rewards can grant immediately power up, other "engine poverup". For example something that helps you develop your crew, or unlocks new power up options
 - "Builds" Power up synergies, just not "numerical bonuses". Logical stuff - like increased fire rate improves effectiveness of incendiary (chance based effect) ammo. 
