@@ -1,5 +1,7 @@
 Keeping ship designer\story\battle separated - unreal engine modules - dlls. They have each own executable to run independently.
+
 This will ensure proper interfaces between each other.
+
 And I will need designer as tool to build AI ships, battle to test them.
 
 Major parts:
