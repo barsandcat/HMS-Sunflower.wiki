@@ -4,6 +4,8 @@ This will ensure proper interfaces between each other.
 
 And I will need designer as tool to build AI ships, battle to test them.
 
+But, what actually more important is separation between game concepts.
+
 Major parts:
 * Profile and session management
 * Meta game & story
