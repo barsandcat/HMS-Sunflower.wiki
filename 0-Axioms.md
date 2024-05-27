@@ -38,6 +38,15 @@ So now we have some kind of power progression that is checked on each choice.
 
 I like it.
 
+Question is: does it clashes with ship design part? No, the better your ship design the less you have to grind.
+
+Does it clashes with "rouge like" - hmm like if your choices are limited by future unlocks - then yes. But getting new ship modules is actually not a problem. Randomization is kind of difficult in such conditions, because you need to balance difficulty of each stage, and you need to decalre difficulty of a choice. Basically you need:
+0. Farming
+1. Easy
+2. Normal
+3. Locked
+Choices at each branch point. And you need a lot of branch points! Having more than 2 choices is dangerous...
+
 Experience -> Unlock new 
 
 Maybe that will be enough?
