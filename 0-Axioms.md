@@ -1,17 +1,31 @@
+# Game overview
+* Single player.
+* Design a ship then play a session with it.
+* Rougelike, physics based side view arcade shoutemup and platformer shooter.
+* Power up and exploit your design to beat the challenge.
+* Unlock new content - story and parts for ship designer.
+* War based story with multiple endings.
 
-# 1 Shipbuilding puzzle
+# Axioms
+
+### Shipbuilding puzzle
 Inspirations: Highfleet, Genesis Alpha one, Kerbal space program. This is not a feeling but a state - where you tweak your creation, test, tweak again. Then when you finish, you admire it.
 
-# 2 Punchy Explosions!
+### Punchy Explosions!
 Gritty fill of battle from highfleet.
 Power of sound, contrasting light from explosions. Debris falling from the sky. Satisfying feeling of shot and impact.
 
-# 3 Unreal engine
+### Expectation of power growth
+Just like with Genesis Alpha one - where you slowly getting your ship and crew from bare bones to killing machine.
+Just like in Final fantasy 8 - you try to grab all the power ups you can before going into next segment of story.
 
-# 4 Story about war
+### Unreal engine
 
-# 5 Expectation of discovery and growth, more than Hades level, Genesis Alpha one level.  
-Basically if you design a ship and proud of it, you can not have it "grow".
+### Unobtrusive story with real human interactions and with believable punchline.
+Like MGS3. 
+
+
+Well ship is predesigne
 Yea, we can have ammo, fuel and crew improvement.
 We can have down grade - i.e. you start with partially assembled ship, for example.
 And then we can have quality upgrade stuff - just like with ammo, we can have better parts for engines and guns.
@@ -60,17 +74,4 @@ It's necessary to have non gameplay interactions - so you can just admire your c
   - Interacting with modules: doors, guns, engines
   - Emergencies: putting out fire
   - Relaxing: washing, painting, photomode
-
-# Game overview
-Single player.
-
-Design a ship then play a session with it.
-
-Rougelike, physics based side view arcade shoutemup and platformer shooter.
-
-Power up and exploit your design to beat the challenge.
-
-Unlock new content - story and parts for ship designer.
-
-War based story with multiple endings.
 
