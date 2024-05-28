@@ -16,31 +16,38 @@ Branching mechanics:
  * Space based story branching - as soon you choose where to go, your choice is locked in and you can not go back - map based - destination to fly our ship. Can you have some free destinations? I.e. that you can move forward and backward between each other? Probably yes, if flight is short, or more specifically you do not take your ship with you! That is even better!
  - I.e you can approach transportation device and it will open map - if you use ship - it is a branch selection, but if you use like car on public transport - you open same map but it is not a branching point. 
 
-Score combos can be used here as well - if you do branching quickly enough. Use real time - something "crew is focused bonus".
+Score combos can be used here as well - if you do not go int farming branches - you get "crew is focused bonus".
 
-So you basically trade transparency for fluff?
-Having mix of them all is the best? Like you need to discover some branches your self, especially if you need unlock for it. And if you were paying attention - you will know exactly what is that option for you.
+Having mix of them all is the best. Like you need to discover some branches your self, especially if you need unlock for it. And if you were paying attention - you will know exactly what is that option for you.
+
+But like - 3 choices per node 5 choices - it gives us what? 243 leafs? That's not fucking feasible!
+
+Ok, some branches may be shortened so its maybe half of that, 120? Still not feasible! 
+But 2 choices 5 times with shortening is like 16 ending which is great!
+
+But what about secrete choices? Well if they all form a line - in a sense its own sub tree only - merging back into the tree other wise, than its ok - sort of true ending route.
+
+Do we actually want true ending?
+
 
 # Powering up
-
-You do not change your ship during game.
+No "builds", no power up choices to have!
 
 Power up is discreet - no levels and 2% bonuses and grounded in reality - i.e. no magic \ energies or shields.
 
+You do not change your ship during game.
 But we can have original ship design to be "nerfed" on game start - damage or sanctions.
 
-Yea, we can have ammo, fuel and crew improvement.
-We can have down grade - i.e. you start with partially assembled ship, for example.
-And then we can have quality upgrade stuff - just like with ammo, we can have better parts for engines and guns.
-What do may help - is to have them chained.
-Leveling up engineer -> Upgrading you ship sensors -> Leveling up your navigator -> Upgrading you ship engines
+We can power up via:
+ * Acquiring better ammo and better fuel
+ * Promotion of officers
+ * Upgrading weapons and other modules of the ship
 
-What are the chains in the Genesis Alpha one?
-Resources -> Tools to gather resources -> Higher level resources
-Key element here actually is growing danger of collecting better resources - i.e. it requires you to have an option to try to get higher level resources. Which words perfectly in open world.
+Upgrades are unlocked by other upgrades - powering up helps you power up.
+
 To make it work in story world we need:
-1 Choices of different difficulty
-2 Presence of unlimited number of encounters (or other kind of unlimited sources) so people can actually choose between going into hard choices or farming and growing their strength before doing so 
+1. Choices of different difficulty
+1. Presence of unlimited number of encounters (or other kind of unlimited sources) so people can actually choose between going into hard choices or farming and growing their strength before doing so 
 
 We can actually copy Final fantasy 8 - in this regard! Marry it to presona style choices!
 
@@ -51,24 +58,14 @@ Well you can not have infinite number of enemies do you?
  4. Hunting
  5. Salvaging
 
-So now we have some kind of power progression that is checked on each choice. 
-
-I like it.
-
 Question is: does it clashes with ship design part? No, the better your ship design the less you have to grind.
 
-Does it clashes with "rouge like" - hmm like if your choices are limited by future unlocks - then yes. But getting new ship modules is actually not a problem. Randomization is kind of difficult in such conditions, because you need to balance difficulty of each stage, and you need to decalre difficulty of a choice. Basically you need:
-0. Farming
-1. Easy
-2. Normal
-3. Locked
-Choices at each branch point. And you need a lot of branch points! Having more than 2 choices is dangerous...
-
-Experience -> Unlock new 
-
-Maybe that will be enough?
-
-No "builds", no power up choices to have!
+Does it clashes with "rouge like" session to session power growth?
+ * Unlokcking new modules does not as well as unloking new npcs.
+ * Unlocking new path sort of does - you need like 3 options on choice node, wich blows up the story tree:
+   * Easy
+   * Difficult
+   * Secret
 
 # Performance.
 
@@ -91,4 +88,3 @@ It's necessary to have non gameplay interactions - so you can just admire your c
   - Interacting with modules: doors, guns, engines
   - Emergencies: putting out fire
   - Relaxing: washing, painting, photomode
-
