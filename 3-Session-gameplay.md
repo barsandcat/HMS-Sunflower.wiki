@@ -22,22 +22,53 @@ So you basically trade transparency for fluff?
 Having mix of them all is the best? Like you need to discover some branches your self, especially if you need unlock for it. And if you were paying attention - you will know exactly what is that option for you.
 
 # Powering up
- * Engine building is out of question - we design ship upfront
- * NPC Perks, new better ammo, module upgrades
 
-## Need power up choice
-This choices should not be simple - take this it's an S tier reward.
-- "Risk now, reward later" Some rewards can grant immediately power up, other "engine power up". For example something that helps you develop your crew, or unlocks new power up options
-- "Builds" Power up synergies, just not "numerical bonuses". Logical stuff - like increased fire rate improves effectiveness of incendiary (chance based effect) ammo. 
+You do not change your ship during game.
 
-For synergies to work you need some degree of control by player. More specifically a safe net - so you can find missing puzzle piece for your build. Something like a shop - where you know it's location and it's content.
+Power up is discreet - no levels and 2% bonuses and grounded in reality - i.e. no magic \ energies or shields.
 
-Knowing what to find where basically says that no, there is nothing new out there, and kills my objective of expecting new discoveries! Well shops do exist in genesis alpha one. But they are just another random reward, because there is no guaranteed content there.
+But we can have original ship design to be "nerfed" on game start - damage or sanctions.
 
-So you are offered power ups "Hades" style - you do not know what to expect, but has some random options?
+Yea, we can have ammo, fuel and crew improvement.
+We can have down grade - i.e. you start with partially assembled ship, for example.
+And then we can have quality upgrade stuff - just like with ammo, we can have better parts for engines and guns.
+What do may help - is to have them chained.
+Leveling up engineer -> Upgrading you ship sensors -> Leveling up your navigator -> Upgrading you ship engines
 
-Power up choice is a pause - it does not affect scoring.
+What are the chains in the Genesis Alpha one?
+Resources -> Tools to gather resources -> Higher level resources
+Key element here actually is growing danger of collecting better resources - i.e. it requires you to have an option to try to get higher level resources. Which words perfectly in open world.
+To make it work in story world we need:
+1 Choices of different difficulty
+2 Presence of unlimited number of encounters (or other kind of unlimited sources) so people can actually choose between going into hard choices or farming and growing their strength before doing so 
 
+We can actually copy Final fantasy 8 - in this regard! Marry it to presona style choices!
+
+Well you can not have infinite number of enemies do you?
+ 1. Training
+ 2. Raiding
+ 3. "Card mini-game" - "Education mini-game" Obviously it is training. May be we can have physical exercise mini-game! 
+ 4. Hunting
+ 5. Salvaging
+
+So now we have some kind of power progression that is checked on each choice. 
+
+I like it.
+
+Question is: does it clashes with ship design part? No, the better your ship design the less you have to grind.
+
+Does it clashes with "rouge like" - hmm like if your choices are limited by future unlocks - then yes. But getting new ship modules is actually not a problem. Randomization is kind of difficult in such conditions, because you need to balance difficulty of each stage, and you need to decalre difficulty of a choice. Basically you need:
+0. Farming
+1. Easy
+2. Normal
+3. Locked
+Choices at each branch point. And you need a lot of branch points! Having more than 2 choices is dangerous...
+
+Experience -> Unlock new 
+
+Maybe that will be enough?
+
+No "builds", no power up choices to have!
 
 # Performance.
 
@@ -52,4 +83,12 @@ Do we really need to focus people on score?
 
 Combos will help the game. High fleet has score actually! But it is limited to round only, not entire game.
 
+# You and your ship
+Having wide range of interaction with the ship is like playing with a toy.
+It's necessary to have non gameplay interactions - so you can just admire your creation.
+  - Flying and shooting, landing
+  - Repairs, upgrading
+  - Interacting with modules: doors, guns, engines
+  - Emergencies: putting out fire
+  - Relaxing: washing, painting, photomode
 
