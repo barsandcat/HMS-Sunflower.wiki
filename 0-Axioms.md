@@ -21,7 +21,7 @@ Just like in Final fantasy 8 - you try to grab all the power ups you can before 
 
 ### Unreal engine
 
-### Unobtrusive story with real human interactions and with believable punchline.
+### Unobtrusive sci-fy story with real human interactions and with believable punchline.
 Like MGS3. 
 
 
