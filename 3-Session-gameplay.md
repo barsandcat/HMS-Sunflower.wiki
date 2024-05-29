@@ -2,7 +2,7 @@
 # Story exploration
 * Story is a tree with player choices at nodes. Leaf nodes - end of game
 * Knowledge unlocks (like in Stories) reach particular leaf branch in story to get a card\perk that unlocks you new option in the story tree.
-* Randomize starting conditions of story tree - i.e. some sub trees are unavailable
+* Randomize starting conditions of story tree - i.e. some sub trees are unavailable. One branching point - further down - is done for you - and you know it and one - unknown - closer.
 * Its a tree - there is no point in making it loop or merge anywhere
 * Starting at different root - there is no sense in just starting higher or lover on the tree, or to the side. Entire new tree. Or if you wish first branch is random
 * Story can be released by sub trees, you just need all branching points to be there, but with one option only
@@ -29,6 +29,8 @@ But what about secrete choices? Well if they all form a line - in a sense its ow
 
 Do we actually want true ending?
 
+If we have 2 branching points not controlled by player - then you need all knowledge unlocks and true ending be in each case - i.e. duplicated 4 times.
+
 
 # Powering up
 No "builds", no power up choices to have!
@@ -52,20 +54,27 @@ To make it work in story world we need:
 We can actually copy Final fantasy 8 - in this regard! Marry it to presona style choices!
 
 Well you can not have infinite number of enemies do you?
- 1. Training
- 2. Raiding
- 3. "Card mini-game" - "Education mini-game" Obviously it is training. May be we can have physical exercise mini-game! 
- 4. Hunting
- 5. Salvaging
+* Training
+* Raiding
+* Physical exercise mini-game
+* Studying mini-game
+* Hunting
+* Salvaging
 
 Question is: does it clashes with ship design part? No, the better your ship design the less you have to grind.
 
 Does it clashes with "rouge like" session to session power growth?
- * Unlokcking new modules does not as well as unloking new npcs.
- * Unlocking new path sort of does - you need like 3 options on choice node, wich blows up the story tree:
+ * Unlocking new modules does not as well as unlocking new npcs.
+ * Unlocking new path sort of does - you need like 3 options on choice node, which blows up the story tree:
    * Easy
    * Difficult
    * Secret
+
+# Ship design objective randomization
+Right at the start, before designing your ship you are presented with environment in which you will go through the game
+ * Enemy type: i.e. what set of ships we will be fighting against. Ideally we should have at least 3
+ * Climate (time of the year)? Cold? Hot? I.e you need to add cooling or heating, or both to some extent. Cooling is working with engines. So you may need no cooling for fast ship, if its cold or way to much cooling if the weather is hot. Heat seekers in hot weather can be bad, and tracking may be worse in cold weather.
+ * We can have random penalties + boosts - like high cost of some thing - do not like it.
 
 # Performance.
 
@@ -82,9 +91,9 @@ Combos will help the game. High fleet has score actually! But it is limited to r
 
 # You and your ship
 Having wide range of interaction with the ship is like playing with a toy.
-It's necessary to have non gameplay interactions - so you can just admire your creation.
+It's necessary to have non game play interactions - so you can just admire your creation.
   - Flying and shooting, landing
   - Repairs, upgrading
   - Interacting with modules: doors, guns, engines
   - Emergencies: putting out fire
-  - Relaxing: washing, painting, photomode
+  - Relaxing: washing, painting, photo mode
