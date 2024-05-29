@@ -75,7 +75,6 @@ Does it clashes with "rouge like" session to session power growth?
 Right at the start, before designing your ship you are presented with environment in which you will go through the game
  * Enemy type: i.e. what set of ships we will be fighting against. Ideally we should have at least 3
  * Climate (time of the year)? Cold? Hot? I.e you need to add cooling or heating, or both to some extent. Cooling is working with engines. So you may need no cooling for fast ship, if its cold or way to much cooling if the weather is hot. Heat seekers in hot weather can be bad, and tracking may be worse in cold weather.
- * We can have random penalties + boosts - like high cost of some thing - do not like it.
 
 # Performance.
 
