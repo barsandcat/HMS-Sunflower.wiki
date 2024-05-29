@@ -31,6 +31,8 @@ Do we actually want true ending?
 
 If we have 2 branching points not controlled by player - then you need all knowledge unlocks and true ending be in each case - i.e. duplicated 4 times.
 
+This randomization of tree can be - decision made by your command cery first node, next node may be your choice, but after that id enemies choice.
+
 
 # Powering up
 No "builds", no power up choices to have!
