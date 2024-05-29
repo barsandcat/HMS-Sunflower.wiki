@@ -33,6 +33,8 @@ If we have 2 branching points not controlled by player - then you need all knowl
 
 This randomization of tree can be - decision made by your command cery first node, next node may be your choice, but after that id enemies choice.
 
+Battle is a node, with 2 edges - win and loose. Loose edge once a leads you back with "it was a dream" trope.
+
 
 # Powering up
 No "builds", no power up choices to have!
