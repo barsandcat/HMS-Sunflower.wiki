@@ -12,7 +12,7 @@
 Inspirations: Highfleet, Genesis Alpha one, Kerbal space program. This is not a feeling but a state - where you tweak your creation, test, tweak again. Then when you finish, you admire it.
 
 ### Punchy Explosions!
-Gritty fill of battle from highfleet.
+Gritty feel of battle from Highfleet.
 Power of sound, contrasting light from explosions. Debris falling from the sky. Satisfying feeling of shot and impact.
 
 ### Expectation of power growth
