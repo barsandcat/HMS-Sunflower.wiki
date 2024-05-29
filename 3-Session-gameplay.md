@@ -44,6 +44,7 @@ We can power up via:
  * Acquiring better ammo and better fuel
  * Promotion of officers
  * Upgrading weapons and other modules of the ship
+ * Acquiring personal armor and gear 
 
 Upgrades are unlocked by other upgrades - powering up helps you power up.
 
