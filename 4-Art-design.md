@@ -23,4 +23,4 @@ Possible more like early computing age look: still bulky, straight forward - eas
 
 Desaturated colors for battle, colors of see wite and blue. Lots of smoke.
 
-wite for canons and engines, and hits. Black for fires. Smoke light - from inside and reflection on it.
+wite for canons and engines, and hits. Black for fires. Smoke light - from inside and reflection on it. Like lightning in the clouds.
