@@ -22,3 +22,5 @@ Sepia - is coloring technique for black&white photos - to the yellow and brown -
 Possible more like early computing age look: still bulky, straight forward - ease of manufacturing first. Monotone white\black\orange plastics. Small CRTS, on diodes, gauges, light bulbs in buttons. Look of early computers.
 
 Desaturated colors for battle, colors of see wite and blue. Lots of smoke.
+
+wite for canons and engines, and hits. Black for fires. Smoke light - from inside and reflection on it.
