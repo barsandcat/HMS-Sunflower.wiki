@@ -11,7 +11,7 @@ Ships function in same way as they are in our world - to cross impassable terrai
 But in this case it is not sea, but mountains.
 
 We should assume that gravitation is lower, but pressure of air is higher.
-We can have previous models of ships with sails, more like air ship
+We can have previous models of ships with sails, more like air ship. Boyancy sphere's is an option. We can have them in blocked parts of the module, and in z dimensions as well.
 
 So most of the planet is snow and mountains, and only in craters people live.
 
