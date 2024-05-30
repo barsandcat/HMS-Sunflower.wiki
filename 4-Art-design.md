@@ -1,3 +1,14 @@
+Plan:
+ * Develop world lore that covers all aspects of civilization: Culture, History, Government, Religion, Military, Language, Biology, Technology, Economy, Energy source, Education, Cuisine, Sports, Music, Literature, Cinema.
+ * Collect references
+ * Explore - generate visuals
+ * Define key words of design
+
+
+What is color scheme?
+ 
+
+
 https://www.artstation.com/artwork/b1rOn
 
 https://en.m.wikipedia.org/wiki/File:The_New_York_Grand_Central_Terminal.jpg
