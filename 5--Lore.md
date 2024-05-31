@@ -1,5 +1,3 @@
-# HMS Sunflower
-
 Jocko Willink, a retired Navy SEAL and author: “You can’t truly call yourself “peaceful” unless you’re capable of great violence, if you’re not capable of violence you’re not peaceful, you’re harmless.”
 
 # Setting
