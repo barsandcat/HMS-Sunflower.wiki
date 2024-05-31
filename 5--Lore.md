@@ -37,7 +37,7 @@ Central island may be good place to mine meteorite ore.
 
 Lakes can have deposits of hydrocarbons underneath them.
 
-Religion is one - monotheism. God found people on original planet "Hell". And he decided that there are some good people, so he created this planter "Earth" as shelter on the way to planet "Heaven". One day god will retrun and those who sin will be returned back to "hell". Good guys will go to "heaven".
+Religion is one - monotheism. God created people on original planet, an instructed then to live peacefully. But they started a war an destroyed their planet. God said that he doesn't need to punish them they made its own "Hell". But he is loving, and he decided that there are some good people, so he created this planter "Earth" as shelter on the way to planet "Heaven". One day god will retrun and those who sin will be returned back to "hell". Good guys will go to "heaven".
 
 ## Sunflower
 There is this plant called sunflower. I has unique seeds - they as light as air. Plat grows very tall with and releases black seeds when they are ripe. 
