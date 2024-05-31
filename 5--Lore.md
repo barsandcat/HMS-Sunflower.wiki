@@ -46,6 +46,6 @@ There is this plant called sunflower. I has unique seeds - they as light as air.
 
 Around 200 years ago new material was discovered in this seeds - biological aerogel. Agricultural domestication of plant began to produce light and extraordinarily insulating winter cloth for people to cross mountains.
 
-Later was discovered process that allowed to make this material lighter than air - to make large airships that can cross mountain ranges.
+Later was discovered process that allowed to make this material lighter than air - to make large airships that can cross mountain ranges. Old stories say that when such ship crashes, from its carcass sunflowers grow, because some seeds manage to survive process. That is just a story.
 
 Finally recently with advance of chemistry even better purification process was invented - now you can get aerogel than you can pour it on steel frame to form load bearing structure of ship that is lighter that air - material named "Aerolithe".
