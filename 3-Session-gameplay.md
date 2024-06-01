@@ -36,7 +36,7 @@ This randomization of tree can be - decision made by your command very first nod
 Battle is a node, with 2 edges - win and loose. Loose edge once a leads you back with "it was a dream" trope.
 
 We need to actually decide on minimal amounts of battles we want.
- * How many does high fleet has?
+ * How many does high fleet has? > 100
  * How many does FTL has?
  * How many into the breach has?
  * How many Hades has? 25 - 29
