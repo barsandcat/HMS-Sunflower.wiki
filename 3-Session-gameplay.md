@@ -1,8 +1,8 @@
 
 # Story exploration
-* Story is a tree with player choices at nodes. Leaf nodes - end of game
+* Story is a tree with player choices at nodes. Leaf nodes - end of game.
 * Knowledge unlocks (like in Stories) reach particular leaf branch in story to get a card\perk that unlocks you new option in the story tree.
-* Randomize starting conditions of story tree - i.e. some sub trees are unavailable. One branching point - further down - is done for you - and you know it and one - unknown - closer.
+* Randomize starting conditions of story tree - i.e. some sub trees are unavailable. One branching point is your country decision, and another one for enemy.
 * Its a tree - there is no point in making it loop or merge anywhere
 * Starting at different root - there is no sense in just starting higher or lover on the tree, or to the side. Entire new tree. Or if you wish first branch is random
 * Story can be released by sub trees, you just need all branching points to be there, but with one option only
@@ -16,7 +16,7 @@ Branching mechanics:
  * Space based story branching - as soon you choose where to go, your choice is locked in and you can not go back - map based - destination to fly our ship. Can you have some free destinations? I.e. that you can move forward and backward between each other? Probably yes, if flight is short, or more specifically you do not take your ship with you! That is even better!
  - I.e you can approach transportation device and it will open map - if you use ship - it is a branch selection, but if you use like car on public transport - you open same map but it is not a branching point. 
 
-Score combos can be used here as well - if you do not go int farming branches - you get "crew is focused bonus".
+Score combos can be used here as well - if you do revisit farming activities - you get "crew is focused bonus".
 
 Having mix of them all is the best. Like you need to discover some branches your self, especially if you need unlock for it. And if you were paying attention - you will know exactly what is that option for you.
 
@@ -27,14 +27,19 @@ But 2 choices 5 times with shortening is like 16 ending which is great!
 
 But what about secrete choices? Well if they all form a line - in a sense its own sub tree only - merging back into the tree other wise, than its ok - sort of true ending route.
 
-Do we actually want true ending?
+Do we actually want true ending? Yea sort of. For sure locked endings should be better for your protagonist. They can be longer as well. 
 
-If we have 2 branching points not controlled by player - then you need all knowledge unlocks and true ending be in each case - i.e. duplicated 4 times.
+If we have 2 branching points not controlled by player - then you need all knowledge unlocks and true ending be in each case - i.e. 4 copies of each.
 
-This randomization of tree can be - decision made by your command cery first node, next node may be your choice, but after that id enemies choice.
+This randomization of tree can be - decision made by your command very first node, next node may be your choice, but after that id enemies choice.
 
 Battle is a node, with 2 edges - win and loose. Loose edge once a leads you back with "it was a dream" trope.
 
+We need to actually decide on minimal amounts of battles we want.
+ * How many does high fleet has?
+ * How many does FTL has?
+ * How many into the breach has?
+ * How many Hades has? 25 - 29
 
 # Powering up
 No "builds", no power up choices to have!
