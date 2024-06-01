@@ -3,6 +3,7 @@ Technology
 * Single player
 * Unreal engine
 * Steam
+
 Game
 * Design a ship from parts that will fit your play style and current run challenges
 * Physics based side view arcade shootemup with switching into platformer shooter and back
