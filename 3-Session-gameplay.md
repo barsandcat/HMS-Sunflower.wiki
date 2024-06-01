@@ -37,7 +37,7 @@ Battle is a node, with 2 edges - win and loose. Loose edge once a leads you back
 
 We need to actually decide on minimal amounts of battles we want.
  * How many does high fleet has? > 100
- * How many does FTL has?
+ * How many does FTL has? ~60
  * How many into the breach has?
  * How many Hades has? 25 - 29
 
