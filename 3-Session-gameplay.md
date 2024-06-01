@@ -40,6 +40,9 @@ We need to actually decide on minimal amounts of battles we want.
  * How many does FTL has? ~60
  * How many into the breach has?
  * How many Hades has? 25 - 29
+ * Colony wars: 25 - 27
+
+5 branch points may be not enough. 
 
 # Powering up
 No "builds", no power up choices to have!
