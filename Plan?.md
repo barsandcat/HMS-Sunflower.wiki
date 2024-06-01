@@ -14,6 +14,10 @@ Game systems
 * Score 
 * AI - for ship battle and platformer fighting
 
+Systems need to polish game:
+* Statistics collection to detect game balance issues
+* Testing support
+
 # Content
 Unique to the game
 * Ship parts
@@ -30,3 +34,10 @@ Dependent content, but distinct enough:
 * Music
 * Particle effects
 * Sound effects
+* Localization
+
+# Community
+* Pitch 
+* Website
+* Social account
+* Discord server
