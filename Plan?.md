@@ -19,6 +19,8 @@ Systems need to polish game:
 * Testing support
 
 # Content
+Art bible
+
 Unique to the game
 * Ship parts
 * Ship designs
