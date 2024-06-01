@@ -23,6 +23,7 @@ First order content
 * Art bible
 * Concepts
 * Lore
+* Story and characters overview
 
 Unique to the game
 * Ship parts
