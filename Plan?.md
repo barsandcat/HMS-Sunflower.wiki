@@ -41,6 +41,7 @@ Dependent content, but distinct enough:
 * Particle effects
 * Sound effects
 * Localization
+* Char animations
 
 # Community
 * Pitch 
