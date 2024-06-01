@@ -19,7 +19,10 @@ Systems need to polish game:
 * Testing support
 
 # Content
-Art bible
+First order content
+* Art bible
+* Concepts
+* Lore
 
 Unique to the game
 * Ship parts
