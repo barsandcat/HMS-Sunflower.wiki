@@ -1,10 +1,15 @@
 # Game overview
-* Single player.
-* Design a ship then play a session with it.
-* Rougelike, physics based side view arcade shoutemup and platformer shooter.
-* Power up and exploit your design to beat the challenge.
-* Unlock new content - story and parts for ship designer.
-* War based story with multiple endings.
+Technology
+* Single player
+* Unreal engine
+* Steam
+Game
+* Design a ship from parts that will fit your play style and current run challenges
+* Physics based side view arcade shootemup with switching into platformer shooter and back
+* Advanced VFX: lightning, smoke and explosions
+* Rank up your crew, upgrade your ship and acquire new items to challenge tough choices wile progressing through story
+* Explore story with multiple endings
+* Unlock new endings and new modules for the ship
 
 # Axioms
 
