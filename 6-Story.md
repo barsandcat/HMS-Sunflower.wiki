@@ -1,6 +1,6 @@
 From game play perspective story requires only:
-* Be branchable
-* Have some unlockable branches
+* Be branch-able
+* Have some unlock-able branches
 
 I.e. any story will do. But I do what story to have some thing - punch line or focus.
 
