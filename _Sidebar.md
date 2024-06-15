@@ -1,5 +1,5 @@
-* [Home](https://github.com/barsnadcat/HMS-Sunflower/wiki)
-* [Game Pitch](Pitch)
+* [[Home]]
+* [[Game-pitch]]
 * [0 Axioms](https://github.com/barsnadcat/HMS-Sunflower/wiki/0-Axioms)
 
 Concept documents
@@ -12,10 +12,8 @@ Concept documents
 * [Damage system](https://github.com/barsnadcat/HMS-Sunflower/wiki/2.1-Damage-system)
 
 Game design documents
-* [Ship parts design](Ship-parts-design)
-* [Code structure](Code-structure)
-* [[Code structure|Code-structure]]
+* [[Ship-parts-design]]
 * [[Code-structure]]
 
 Development documents
-* [Plan?](https://github.com/barsnadcat/HMS-Sunflower/wiki/Plan%3F)
+* [[Plan]]
