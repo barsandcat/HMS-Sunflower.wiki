@@ -13,3 +13,7 @@ Instead of you died - ship destroyed.
 Ship is always on screen.
 
 Ship will be boarded to catch Capitan. He will blow him self up, to kill hig level officer with him. And game continues with you now beeing piloted by anemies.
+
+Story revolves around war.
+
+Your country - Niland kingdom was attacked by Khalistan empire.
