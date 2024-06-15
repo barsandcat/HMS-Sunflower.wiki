@@ -1,5 +1,5 @@
 * [Home](https://github.com/barsnadcat/HMS-Sunflower/wiki)
-* [Pitch]
+* [Pitch](Pitch)
 * [0 Axioms](https://github.com/barsnadcat/HMS-Sunflower/wiki/0-Axioms)
 * [1 Shipbuilding puzzle](https://github.com/barsnadcat/HMS-Sunflower/wiki/1-Shipbuilding-puzzle)
 * [1.1 Pices design](https://github.com/barsnadcat/HMS-Sunflower/wiki/1.1-Pices-design)
