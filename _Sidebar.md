@@ -1,6 +1,5 @@
 * [[Home]]
 * [[Game-pitch]]
-* [0 Axioms](https://github.com/barsnadcat/HMS-Sunflower/wiki/0-Axioms)
 
 Concept documents
 * [Art bible](https://github.com/barsnadcat/HMS-Sunflower/wiki/4-Art-design)
