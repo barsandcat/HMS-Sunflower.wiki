@@ -6,13 +6,13 @@ Concept documents
 * [Art bible](https://github.com/barsnadcat/HMS-Sunflower/wiki/4-Art-design)
 * [Lore](https://github.com/barsnadcat/HMS-Sunflower/wiki/5--Lore)
 * [Shipbuilding puzzle concept](Shipbuilding-puzzle-concept)
-
-Game design documents
 * [Story](https://github.com/barsnadcat/HMS-Sunflower/wiki/6-Story)
-* [Ship parts design](Ship-parts-design)
-* [Damage system](https://github.com/barsnadcat/HMS-Sunflower/wiki/2.1-Damage-system)
 * [2 Battle gameplay](https://github.com/barsnadcat/HMS-Sunflower/wiki/2-Battle-gameplay)
 * [3 Session gameplay](https://github.com/barsnadcat/HMS-Sunflower/wiki/3-Session-gameplay)
+* [Damage system](https://github.com/barsnadcat/HMS-Sunflower/wiki/2.1-Damage-system)
+
+Game design documents
+* [Ship parts design](Ship-parts-design)
 * [9 Techical design](https://github.com/barsnadcat/HMS-Sunflower/wiki/9-Techical-design)
 
 Development documents
