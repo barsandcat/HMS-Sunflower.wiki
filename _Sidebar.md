@@ -9,7 +9,7 @@ Concept documents
 
 Game design documents
 * [Story](https://github.com/barsnadcat/HMS-Sunflower/wiki/6-Story)
-* [1.1 Pices design](https://github.com/barsnadcat/HMS-Sunflower/wiki/1.1-Pices-design)
+* [Ship parts design](Ship-parts-design)
 * [2.1 Damage system](https://github.com/barsnadcat/HMS-Sunflower/wiki/2.1-Damage-system)
 * [2 Battle gameplay](https://github.com/barsnadcat/HMS-Sunflower/wiki/2-Battle-gameplay)
 * [3 Session gameplay](https://github.com/barsnadcat/HMS-Sunflower/wiki/3-Session-gameplay)
