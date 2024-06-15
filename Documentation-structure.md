@@ -1,8 +1,8 @@
 Separation and distinct formats for design documents:
 * xxx case - describes how game behaves
 * xxx design - describes game mechanic or game system structure. Contains decision logs: why and why nots.
-Use cases can be hierarchical, while system and game mechanics designs can not be?
 
+Use cases can be hierarchical, while system and game mechanics designs can not be?
 
 Design rationale. Decision log. Why and why not.
 
