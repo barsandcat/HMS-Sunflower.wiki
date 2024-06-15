@@ -11,4 +11,6 @@ It is clear that documenting decisions is important! Especially for designs, not
 What other type of documentation can we have?
 
 * Art bible - describes intended look and feel of game
+* Actual implementation documentation - for QA to differentiate between bugs and functionality
+* Manuals for testing and tools - for QA and other devs
 
