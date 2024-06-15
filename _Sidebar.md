@@ -13,7 +13,9 @@ Concept documents
 
 Game design documents
 * [Ship parts design](Ship-parts-design)
-* [9 Techical design](https://github.com/barsnadcat/HMS-Sunflower/wiki/9-Techical-design)
+* [Code structure](Code-structure)
+* [[Code structure|Code-structure]]
+* [[Code-structure]]
 
 Development documents
 * [Plan?](https://github.com/barsnadcat/HMS-Sunflower/wiki/Plan%3F)
