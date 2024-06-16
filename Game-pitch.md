@@ -14,7 +14,7 @@ Will you be able to repel the invaders?
 
 
 ![Reference: Branching story in Stories game](https://github.com/barsnadcat/HMS-Sunflower/blob/main/Stories%20The%20Path%20of%20Destinies%20-%20ending%20and%20unlocks%20summary%20screen.jpg)
-**Reference (Stories: Path of Destinies): All possible ending screens with 4 "truth" on the right - 4 unlocks of new branch options.**
+**Reference (Stories: Path of Destinies): All possible endings screen with 4 "truth" on the right - 4 unlocks of new branch options.**
 
 
 ### Arcade Bullet Hell and Platformer Elements
