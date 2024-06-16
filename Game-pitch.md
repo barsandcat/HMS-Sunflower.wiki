@@ -4,8 +4,8 @@
 * Platformer
 * RPG
 
-Okistan militaristic empire attaks Niland Kingdom, known for its farmland. You, capitan of flying battleship HMS Sunflower, tasked with special mission.
-
+Okistan militaristic empire attaks Niland Kingdom, known for its farmland. Overvelming fleet of invaders flying battleshipd makes fast progress, significant part of your homeland is occupied. You, capitan of unique prototype flying battleship HMS Sunflower, tasked with special mission.
+Will you be able to repel invaders?
 
 
 
