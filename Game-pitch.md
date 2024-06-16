@@ -21,6 +21,9 @@ Will you be able to repel the invaders?
 * Side view shoot-'em-up: pilot your ship using physics-based thrusters, fighting against gravity and inertia to dodge, and aiming to hit critical parts of enemy ships.
 * Switch to your character: run around your ship to fix damaged modules or fight off boarding parties. Do not forget that the ship is still maneuvering and the battle is ongoing!
 
+![](https://github.com/barsnadcat/HMS-Sunflower/blob/main/Highfleet%20battle.gif)
+**Reference (HighFleet): Arcade battle with physics based thrusters and dodging**
+
 ## Art Style
 
 ### Environment 
@@ -30,9 +33,6 @@ Hard sci-fi, WW2, early 1900s aesthetic. De-saturated colors with primary colors
 Resembling naval battles.
 
 Lots of smoke - white from your guns blasting, black from ship fires. Lots of debris slowly falling from explosions. Bright gun blasts lighting up smoke and clouds. Low bass, loud guns. Rich and messy impact sounds. Deafening explosions.
-
-![](https://github.com/barsnadcat/HMS-Sunflower/blob/main/Highfleet%20battle.gif)
-**Reference (HighFleet): Arcade battle with physics based thrusters and dodging**
 
 ## Main Game Element - Ship Building Optimization Puzzle
 
