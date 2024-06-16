@@ -53,7 +53,7 @@ You build your toy and then play with it in as many ways as possible - including
 
 Focus on the ship is maintained in the story as well - the ship is the main character. 
 
-The war may end, but that is not necessary the end of the ships story. The captain may die, but the ships story will carry on. On other hand if the ship is destroyed - that is a game over.
+The war may end, but it is not an end of the ships story. The captain may die, but the ships story will carry on. On other hand if the ship is destroyed - the game is over.
 
 ## Technology
 * Single player
