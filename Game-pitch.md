@@ -12,6 +12,11 @@ Will you be able to repel the invaders?
 * Explore a branching story: some branches are decided randomly at the start of a new game, while others are locked until you reach a particular ending.
 * Power up: you can blitz through the story or explore to rank up your crew and unlock new perks, find new items for your character, upgrade your ship modules, or acquire better ammo and fuel for your ship.
 
+
+![Reference: Branching story in Stories game](https://github.com/barsnadcat/HMS-Sunflower/blob/main/Stories%20The%20Path%20of%20Destinies%20-%20ending%20and%20unlocks%20summary%20screen.jpg)
+**Reference (Stories: Path of Destinies): All possible ending screens with 4 "truth" on the right - 4 unlocks of new branch options.**
+
+
 ### Arcade Bullet Hell and Platformer Elements
 * Side view shoot-'em-up: pilot your ship using physics-based thrusters, fighting against gravity and inertia to dodge, and aiming to hit critical parts of enemy ships.
 * Switch to your character: run around your ship to fix damaged modules or fight off boarding parties. Do not forget that the ship is still maneuvering and the battle is ongoing!
