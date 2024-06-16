@@ -6,8 +6,12 @@ Okistan militaristic empire attaks Niland Kingdom, known for its farmland. Overv
 Will you be able to repel invaders?
 
 RPG elements.
-* Branching story: some branches decided randomly on the start of the new game. Some are locked untill you reach a particular ending.
-* Power progression: you can rank up your crew to unlock new perks, you can find new items for your character, you can upgrade your ship midules, acquire better ammo and fuel for your ship.
+* Explore branching story: some branches decided randomly on the start of the new game. Some are locked untill you reach a particular ending.
+* Power up: you can blitz through the story, or you can explore around to rank up your crew and unlock new perks, find new items for your character, upgrade your ship modules, or acquire better ammo and fuel for your ship.
+
+Arcade bullet hell and platformer elements.
+* Side view shootemup, fighting against gravity and inertia to doge, aiming to hit critical parts of enemy ships
+* Switch to your character, run around your ship to fix damaged modules, or fight of boarding party. Do not forget that ship is still maneuvering and battle is going on!
 
 
 
