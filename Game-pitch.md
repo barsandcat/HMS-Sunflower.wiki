@@ -1,17 +1,19 @@
-# Game overview
-
-
+# HMS Sunflower
+## Box text
 Okistan militaristic empire attaks Niland Kingdom, known for its farmland. Overvelming fleet of flying battleshipd makes fast progress, significant part of your homeland is occupied. You, capitan of unique prototype flying battleship HMS Sunflower, tasked with special mission.
 
 Will you be able to repel invaders?
+## Game overview
 
-RPG elements.
+### RPG elements.
 * Explore branching story: some branches decided randomly on the start of the new game. Some are locked untill you reach a particular ending.
 * Power up: you can blitz through the story, or you can explore around to rank up your crew and unlock new perks, find new items for your character, upgrade your ship modules, or acquire better ammo and fuel for your ship.
 
-Arcade bullet hell and platformer elements.
-* Side view shootemup, fighting against gravity and inertia to doge, aiming to hit critical parts of enemy ships
+### Arcade bullet hell and platformer elements.
+* Side view shootemup. Pilot your ship using physics based thrusters -fighting against gravity and inertia to doge, aiming to hit critical parts of enemy ships
 * Switch to your character, run around your ship to fix damaged modules, or fight of boarding party. Do not forget that ship is still maneuvering and battle is going on!
+
+## Art style
 
 
 
