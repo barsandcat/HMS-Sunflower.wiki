@@ -14,7 +14,7 @@ Will you be able to repel invaders?
 
 ## Art style
 ### Environment 
-Hard sci-fy, WW2, early 19xx aesthetic. Desaturated colors with  primary colors blue and white - blue skies and white clouds, brutal  flying armored battleships, painted light gray and white. Cities with skyscrapers in classic architecture style surrounded by grasslands and sunflower fields. No digital computers, electricity and radio, but no radars. Age of chemical and heavy manufacturing industry. Simple plastics.
+Hard sci-fy, WW2, early 19xx aesthetic. De-saturated colors with  primary colors blue and white - blue skies and white clouds, brutal  flying armored battleships, painted light gray and white. Cities with skyscrapers in classic architecture style surrounded by grasslands and sunflower fields. Age of chemical and heavy manufacturing industry. Simple plastics, radio but no digital computers yet or radars yet.
 
 ### Arcade battle
 Looking like naval battles.
@@ -23,9 +23,9 @@ Lots of smoke - white from your gun blasting, black from ship fires. Lots of deb
 
 ## Main game element - ship building optimization puzzle.
 
-Each run starts from ship design fase. 
+Each run starts from ship design phase. 
 
-You just drag and drop engines, guns, fuel tanks, crew quarters and connect them to the bridge. Try out ship in mock test, iterate untill you are happy.
+You just drag and drop engines, guns, fuel tanks, crew quarters and connect them to the bridge. Try out ship in mock test, iterate until you are happy.
 
 It is an optimization puzzle.
 
