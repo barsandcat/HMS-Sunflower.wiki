@@ -40,22 +40,10 @@ You build your toy and then play with it. In as many ways as possible - includin
 
 Focus on the ship is maintained in the story as well - ship is the main character.
 
-
-
-
-
 ## Technology
 * Single player
 * Unreal engine
 * Steam
-
-# Axioms
-
-### Shipbuilding puzzle
-Inspirations: Highfleet, Genesis Alpha one, Kerbal space program. This is not a feeling but a state - where you tweak your creation, test, tweak again. Then when you finish, you admire it.
-
-### Punchy Explosions!
-Gritty feel of battle from Highfleet.
-Power of sound, contrasting light from explosions. Debris falling from the sky. Satisfying feeling of shot and impact.
+* GitHub
 
 
