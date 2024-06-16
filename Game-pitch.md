@@ -4,6 +4,10 @@
 * Platformer
 * RPG
 
+Okistan militaristic empire attaks Niland Kingdom, known for its farmland. You, capitan of flying battleship HMS Sunflower, tasked with special mission.
+
+
+
 
 
 Technology
