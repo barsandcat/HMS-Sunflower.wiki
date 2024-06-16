@@ -38,7 +38,7 @@ It is an optimization puzzle.
 ## Main project objective
 You build your toy and then play with it. In as many ways as possible - including power washing your ship. Designing your ship is the game. Rest is just demo of your creation.
 
-Focus on the ship is maintained in the story as well - ship is main character.
+Focus on the ship is maintained in the story as well - ship is the main character.
 
 
 
