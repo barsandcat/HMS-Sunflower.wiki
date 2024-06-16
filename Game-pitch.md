@@ -1,49 +1,52 @@
 # HMS Sunflower
-## Box text
-People live in giant craters surrounded by impassable mountains, on the planet without oceans. Okistan militaristic empire attaks Niland Kingdom, known for its farmland. Overwhelming fleet of flying battleships, crossed mountains between craters and makes fast progress. Significant part of your homeland crater is occupied. You, captain of unique prototype flying battleship HMS Sunflower, tasked with special mission.
 
-Will you be able to repel invaders?
-## Game play overview
-### RPG elements.
-* Explore branching story: some branches decided randomly on the start of the new game. Some are locked untill you reach a particular ending.
-* Power up: you can blitz through the story, or you can explore around to rank up your crew and unlock new perks, find new items for your character, upgrade your ship modules, or acquire better ammo and fuel for your ship.
+## Box Text
 
-### Arcade bullet hell and platformer elements.
-* Side view shoot-em-up. Pilot your ship using physics based thrusters -fighting against gravity and inertia to doge, aiming to hit critical parts of enemy ships
-* Switch to your character, run around your ship to fix damaged modules, or fight of boarding party. Do not forget that ship is still maneuvering and battle is going on!
+People live in giant craters surrounded by impassable mountains on a planet without oceans. The Okistan militaristic empire attacks the Niland Kingdom, known for its farmland. An overwhelming fleet of flying battleships crosses the mountains between craters and makes rapid progress. A significant part of your homeland crater is occupied. You, the captain of the unique prototype flying battleship HMS Sunflower, are tasked with a special mission.
 
-## Art style
+Will you be able to repel the invaders?
+
+## Gameplay Overview
+
+### RPG Elements
+* Explore a branching story: some branches are decided randomly at the start of a new game, while others are locked until you reach a particular ending.
+* Power up: you can blitz through the story or explore to rank up your crew and unlock new perks, find new items for your character, upgrade your ship modules, or acquire better ammo and fuel for your ship.
+
+### Arcade Bullet Hell and Platformer Elements
+* Side view shoot-'em-up: pilot your ship using physics-based thrusters, fighting against gravity and inertia to dodge, and aiming to hit critical parts of enemy ships.
+* Switch to your character: run around your ship to fix damaged modules or fight off boarding parties. Do not forget that the ship is still maneuvering and the battle is ongoing!
+
+## Art Style
+
 ### Environment 
-Hard sci-fi, WW2, early 19xx aesthetic. De-saturated colors with  primary colors blue and white - blue skies and white clouds, brutal  flying armored battleships, painted light gray and white. Cities with skyscrapers in classic architecture style surrounded by grasslands and sunflower fields. Age of chemical and heavy manufacturing industry. Simple plastics, radio but no digital computers yet or radars yet.
+Hard sci-fi, WW2, early 1900s aesthetic. De-saturated colors with primary colors blue and white - blue skies and white clouds, brutal flying armored battleships painted light gray and white. Cities with skyscrapers in classic architectural style surrounded by grasslands and sunflower fields. Age of chemical and heavy manufacturing industry. Simple plastics, radio, but no digital computers or radars yet.
 
-### Arcade battle
-Looking like naval battles.
+### Arcade Battle
+Resembling naval battles.
 
-Lots of smoke - white from your gun blasting, black from ship fires. Lots of debris slowly falling from hit explosion. Bright gun blasts lighting up smoke and clouds. Low bass, loud guns. Reach and messy impact sounds. Deafening explosions.
+Lots of smoke - white from your guns blasting, black from ship fires. Lots of debris slowly falling from explosions. Bright gun blasts lighting up smoke and clouds. Low bass, loud guns. Rich and messy impact sounds. Deafening explosions.
 
-## Main game element - ship building optimization puzzle.
+## Main Game Element - Ship Building Optimization Puzzle
 
-Each run starts from ship design phase. 
+Each run starts with the ship design phase. 
 
-You just drag and drop engines, guns, fuel tanks, crew quarters and connect them to the bridge. Try out ship in mock test, iterate until you are happy.
+You just drag and drop engines, guns, fuel tanks, crew quarters, and connect them to the bridge. Try out the ship in a mock test, and iterate until you are happy.
 
 It is an optimization puzzle.
 
-* You need to balance thrust vs mass and trust center vs center of mass.
-* Power consumption vs generation
-* Connect load bearing frame and utility corridors of modules.
+* You need to balance thrust vs. mass and thrust center vs. center of mass.
+* Power consumption vs. generation
+* Connect load-bearing frames and utility corridors of modules.
 * Fit the budget
-* Fit design to run challenges - opposing fleet composition and current run weather conditions.
+* Fit the design to run challenges - opposing fleet composition and current run weather conditions.
 
-## Main project objective
-You build your toy and then play with it. In as many ways as possible - including power washing your ship. Designing your ship is the game. Rest is just demo of your creation.
+## Main Project Objective
+You build your toy and then play with it in as many ways as possible - including power washing your ship. Designing your ship is the game. The rest is just a demo of your creation.
 
-Focus on the ship is maintained in the story as well - ship is the main character.
+Focus on the ship is maintained in the story as well - the ship is the main character.
 
 ## Technology
 * Single player
-* Unreal engine
+* Unreal Engine
 * Steam
 * GitHub
-
-
