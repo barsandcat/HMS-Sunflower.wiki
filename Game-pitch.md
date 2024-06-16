@@ -1,11 +1,13 @@
 # Game overview
 
-* Arcade bullet hell
-* Platformer
-* RPG
 
 Okistan militaristic empire attaks Niland Kingdom, known for its farmland. Overvelming fleet of flying battleshipd makes fast progress, significant part of your homeland is occupied. You, capitan of unique prototype flying battleship HMS Sunflower, tasked with special mission.
+
 Will you be able to repel invaders?
+
+RPG elements.
+* Branching story: some branches decided randomly on the start of the new game. Some are locked untill you reach a particular ending.
+* Power progression: you can rank up your crew to unlock new perks, you can find new items for your character, you can upgrade your ship midules, acquire better ammo and fuel for your ship.
 
 
 
