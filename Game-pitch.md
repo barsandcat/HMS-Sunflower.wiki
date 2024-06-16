@@ -31,6 +31,9 @@ Resembling naval battles.
 
 Lots of smoke - white from your guns blasting, black from ship fires. Lots of debris slowly falling from explosions. Bright gun blasts lighting up smoke and clouds. Low bass, loud guns. Rich and messy impact sounds. Deafening explosions.
 
+![](https://github.com/barsnadcat/HMS-Sunflower/blob/main/Highfleet%20battle.gif)
+**Reference (HighFleet): Arcade battle with physics based thrusters and dodging**
+
 ## Main Game Element - Ship Building Optimization Puzzle
 
 Each run starts with the ship design phase. 
