@@ -1,4 +1,11 @@
 # Game overview
+
+* Arcade bullet hell
+* Platformer
+* RPG
+
+
+
 Technology
 * Single player
 * Unreal engine
