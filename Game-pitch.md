@@ -43,7 +43,9 @@ It is an optimization puzzle.
 ## Main Project Objective
 You build your toy and then play with it in as many ways as possible - including power washing your ship. Designing your ship is the game. The rest is just a demo of your creation.
 
-Focus on the ship is maintained in the story as well - the ship is the main character.
+Focus on the ship is maintained in the story as well - the ship is the main character. 
+
+The war may end, but that is not necessary the end of the ships story. The captain may die, but the ships story will carry on. On other hand if the ship is destroyed - that is a game over.
 
 ## Technology
 * Single player
