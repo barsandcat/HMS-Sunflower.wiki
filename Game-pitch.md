@@ -21,7 +21,7 @@ Will you be able to repel the invaders?
 * Side view shoot-'em-up: pilot your ship using physics-based thrusters, fighting against gravity and inertia to dodge, and aiming to hit critical parts of enemy ships.
 * Switch to your character: run around your ship to fix damaged modules or fight off boarding parties. Do not forget that the ship is still maneuvering and the battle is ongoing!
 
-![](https://github.com/barsnadcat/HMS-Sunflower/blob/main/Highfleet%20battle.gif)
+![](https://github.com/barsandcat/HMS-Sunflower/blob/main/HighFleet-55.png)
 **Reference (HighFleet): Arcade battle with physics based thrusters and dodging**
 
 ## Art Style
