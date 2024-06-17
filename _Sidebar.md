@@ -8,6 +8,7 @@ Concept documents
 * [[Shipbuilding-puzzle-concept]]
 * [[Battle-gameplay]]
 * [[Session-gameplay]]
+* [[Ship-designer-UX]]
 
 Game design documents
 * [[Ship-parts-design]]
