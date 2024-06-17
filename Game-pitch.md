@@ -48,6 +48,9 @@ It is an optimization puzzle.
 * Fit the budget
 * Fit the design to run challenges - opposing fleet composition and current run weather conditions.
 
+![](https://github.com/barsandcat/HMS-Sunflower/blob/main/Kerbal%20space%20program%20VAB.png)
+**Reference (Kerbal Space Program): Iterating ship design and testing in KSP supported by direct launch from design interface, and dedicated button to return to designing from test failure screen.**
+
 ## Main Project Objective
 You build your toy and then play with it in as many ways as possible - including power washing your ship. Designing your ship is the game. The rest is just a demo of your creation.
 
