@@ -2,7 +2,11 @@
 
 ## Box Text
 
-People live in giant craters surrounded by impassable mountains on a planet without oceans. Civilization on this planet just approached our technology level of early 1900. The Okistan militaristic empire attacks the Niland Kingdom, known for its farmland. An overwhelming fleet of flying battleships crosses the mountains between craters and makes rapid progress. A significant part of your homeland crater is occupied. You, the captain of the unique prototype flying battleship HMS Sunflower, are tasked with a special mission.
+People live in giant craters surrounded by impassable mountains on a planet without oceans. Civilization on this planet just approached our technology level of early 1900. 
+
+The Okistan militaristic empire attacks the Niland Kingdom, known for its farmland. An overwhelming fleet of flying battleships crosses the mountains between craters and makes rapid progress. A significant part of your homeland crater is occupied. 
+
+You, the captain of the unique prototype flying battleship HMS Sunflower, are tasked with a special mission.
 
 Will you be able to repel the invaders?
 
@@ -27,9 +31,11 @@ For example enemy operating lots of small ships will be better dealt with small 
 **Reference (Kerbal Space Program): Iterating ship design and testing in KSP supported by direct launch from design interface, and dedicated button to return to designing from test failure screen.**
 
 ## Arcade Bullet Hell and Platformer Elements
-* Side view shoot-'em-up: pilot your ship using physics-based thrusters, fighting against gravity and inertia to dodge, and aiming to hit critical parts of enemy ships.
-* Switch to your character: run around your ship to fix damaged modules or fight off boarding parties. Do not forget that the ship is still maneuvering and the battle is ongoing!
+Primary use for HMS Sunflower, ship you built, is to fight other ships in side view shoot-'em-up. You pilot ship using thrust of your engines - if engines are not engaged ship will fall down under force of gravity. If ship trust is not balanced - ship will start tipping.
 
+Opponent ships just like yours are made from modules. Ships do not have health, damage is applied on them modules level, including ability to split ship in two parts. Destruction of bridge is instant kill though. Hitting ship with shell will not necessary kill it, but my start a fire.
+
+During battle you may switch to inside view of the ship and let your NPC officer pilot the ship. You can run around ship you have built to extignuish fire, fix damaged modules, or fight off boarding parties, wile ship is maneuvering and may tilt, or even flip upside down. Well designed ship might help you with such tasks.
 ![](https://github.com/barsandcat/HMS-Sunflower/blob/main/HighFleet-55.png)
 **Reference (HighFleet): Arcade battle with physics based thrusters and dodging**
 
