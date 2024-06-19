@@ -8,6 +8,18 @@ UX in other games:
 Notes:
 * HighFleet: dropped parts get in the way. Controls are not obvious at all
 * KSP and besiged node based editors not a grid one like I need.
+* You actually need to see statistics for targets you are optimizing for:
+  * Center of mass and center of trust
+  * TWR
+  * Alpha strike
+  * Sustained rate of fire
+  * Dead zones
+  * Power balance
+  * Ammo consumption and supply balance
+  * Remaining budget
+  * Utility connection groups
+  * Load bearing structure connections
+
 
 Use cases:
 * You can select part attached to the ship, drag it to detach and drop it to reattach at new place.
