@@ -109,3 +109,5 @@ It's necessary to have non game play interactions - so you can just admire your 
   - Interacting with modules: doors, guns, engines
   - Emergencies: putting out fire
   - Relaxing: washing, painting, photo mode
+
+# Cosmetics as rewards 
