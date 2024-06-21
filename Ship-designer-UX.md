@@ -5,6 +5,8 @@ UX in other games:
 * KSP: click to select part, click to attach part. You can drag and drop, including sub tree. Alt+click to copy subtree.
 * Miro: click to select tool, click to apply tool. Some tools are work like brushes. Select part - automatically context menu appears. You can drag and drop placed elements.
 
+* Hover over stats display both in menu and over placed parts
+
 Part browsing:
  * Select for placement
  * Researching part stats
@@ -25,6 +27,29 @@ Notes:
   * Load bearing structure connections
   * Running distance to the bridge
 
+Copy selected parts vs color pick selection - difference is in what happens when you click to place - return to normal mode or not. I think better to not, in this way copy functionality becomes color pick functionality.
+
+Hierarchical filtering
+ * Offensive
+   * Guns
+   * Missiles
+ * Utilities
+
+Perk filtering
+ * Height
+ * Size
+ * Turret
+ * Manned
+ * Ammo type/caliber
+
+Sorting by stats
+ * Tracking speed
+ * RPM
+ * Thrust
+ * Power generation
+ * Cost
+ * Mass
+
 
 Use cases:
 * You can select part attached to the ship, drag it to detach and drop it to reattach at new place.
@@ -34,3 +59,12 @@ Use cases:
 * There is context menu above selected parts with button for copy.
 * You can place parts and the snap to the grid, even if not attached to other parts. You can drop part between two separate parts and they will connect.
 * You can drop parts on top of other parts, the will be rendered as not attached.
+* You can browse parts by category, filter parts and sort parts by metrics
+* You can inspect parts both in shop and placed for their detailed stats
+* You can zoom out and pan
+* You can place parts even if you are out of budget
+
+How do you render your parts?
+ * You can render models to textrue and use textures in editor
+ * Highlighting edges shader: https://forums.unrealengine.com/t/is-it-possible-to-create-a-custom-wireframe-shader-material-in-unreal-5-that-only-mostly-renders-quads-and-not-triangles-like-in-this-unity-engine-shader-example/848990
+ * You can have multiple textures per module - for each view mode if needed.
