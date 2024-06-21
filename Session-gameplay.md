@@ -101,6 +101,8 @@ Do we really need to focus people on score?
 
 Combos will help the game. High fleet has score actually! But it is limited to round only, not entire game.
 
+Scoring may be used to decide if you getting your reward in the failed run. Or may be even used directly to buy modules i.e. - at the end of the run you are presented with reward screen - where you have 3 random modules with their cost in scores. If you performed exceptionally well you can buy all 3, if you did ok, you for sure can buy one.
+
 # You and your ship
 Having wide range of interaction with the ship is like playing with a toy.
 It's necessary to have non game play interactions - so you can just admire your creation.
