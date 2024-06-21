@@ -63,8 +63,11 @@ Use cases:
 * You can inspect parts both in shop and placed for their detailed stats
 * You can zoom out and pan
 * You can place parts even if you are out of budget
+* You can simultaneously see how module is post-processed and see where valid for connections and what kind of connections edges are
+* You can see how module and neighboring modules will look after post processing just buy hovering module, and not needing to place it
 
 How do you render your parts?
  * You can render models to textrue and use textures in editor
  * Highlighting edges shader: https://forums.unrealengine.com/t/is-it-possible-to-create-a-custom-wireframe-shader-material-in-unreal-5-that-only-mostly-renders-quads-and-not-triangles-like-in-this-unity-engine-shader-example/848990
  * You can have multiple textures per module - for each view mode if needed.
+
