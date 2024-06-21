@@ -5,6 +5,10 @@ UX in other games:
 * KSP: click to select part, click to attach part. You can drag and drop, including sub tree. Alt+click to copy subtree.
 * Miro: click to select tool, click to apply tool. Some tools are work like brushes. Select part - automatically context menu appears. You can drag and drop placed elements.
 
+Part browsing:
+ * Select for placement
+ * Researching part stats
+
 Notes:
 * HighFleet: dropped parts get in the way. Controls are not obvious at all
 * KSP and besiged node based editors not a grid one like I need.
@@ -19,6 +23,7 @@ Notes:
   * Remaining budget
   * Utility connection groups
   * Load bearing structure connections
+  * Running distance to the bridge
 
 
 Use cases:
