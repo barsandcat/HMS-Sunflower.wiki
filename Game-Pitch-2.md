@@ -13,20 +13,15 @@ Will you be able to repel the invaders?
 
 ## Main Game Element - Ship Building Optimization Puzzle
 
-Each run starts with the ship design phase, where you create your own prototype of HMS Sunflower from a set of modules.
+Each run starts with the ship design phase, where you create your own prototype of HMS Sunflower from a set of modules. 
+The ship is designed in 2D, viewed from the side, by snapping modules to each other. A single bridge must be present, and the ship must not exceed the budget. 
 
-The ship is designed in 2D, viewed from the side, by snapping modules to each other. A single bridge must be present, and the ship must not exceed the budget.
-
-All modules have a cost, different sizes, mass, and power consumption.
-
+All modules have a cost, different sizes, mass, and power consumption. 
 At a minimum, you need to add some engines that will generate thrust, which has to be balanced and powerful enough to accelerate the ship.
-
 Obviously, you will also need weapons - guns and/or missiles. Bigger caliber guns are efficient at long range but either have limited travel, high cost, etc.
-
 There are no bad modules; it is an optimization puzzle - you choose what kind of ship you want.
 
 At the start of each run, you are provided with information about what kind of fleet you will fight against, and in what weather.
-
 For example, an enemy operating lots of small ships will be better dealt with by small caliber fast-tracking guns, and if the weather is rainy, homing missiles are less effective.
 
 After each run, you will unlock new modules, allowing you to build a better ship next time!
@@ -36,7 +31,7 @@ After each run, you will unlock new modules, allowing you to build a better ship
 
 ## Arcade Bullet Hell and Platformer Elements
 
-The primary use for HMS Sunflower, the ship you built, is to fight other ships in a side-view shoot-'em-up. You pilot the ship using the thrust of your engines - if engines are not engaged, the ship will fall under the force of gravity. If ship thrust is not balanced, the ship will start tipping.
+The primary use for HMS Sunflower, the ship you built, is to fight other ships in a side-view shoot-'em-up. You pilot the ship using the thrust of your engines - if engines are not engaged, the ship will fall under the force of gravity. If ship thrust is not balanced, the ship will start tipping. Guns slowly track your mouse cursor and fire in the direction they are facing on mouse click. Enemy ships provide feedback on their gun direction and reloading status, and they are subject to the same tracking limitations as you. Projectiles can be dodged if you are sufficiently far away and start maneuvering immediately.
 
 Opponent ships, just like yours, are made from modules. Ships do not have health; damage is applied on the module level, including the ability to split the ship into two parts. Destruction of the bridge is an instant kill. Hitting a ship with a shell will not necessarily kill it but may start a fire.
 
