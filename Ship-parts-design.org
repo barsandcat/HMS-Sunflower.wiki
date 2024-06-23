@@ -48,10 +48,30 @@ Algorithm for post processing connection of parts.
   - Glue together path that run closely
  - Replace non functional rooms of certain size in 3 dimensions with specific render.
  - Smoothing out:
-   - Cutting: if cube has 2 adjecent unconnected corners it can be cut into slope
-   - If cube: hase one unconnected corner it can be cut off
-   - Filling: Inserting slope and pyramid.
+   - Cutting: of corner of submodule, or cutting off halph diagonally
+   - Filling: inserting cutoff corner, or entire slope
 
+Smoothing algorithm:
+  - Mark edges as:
+    - outside - belongs to one cube
+    - flat - belongs to 2 cubes
+    - inner - belongs to 3 cubes or to 2 diagonal cubes
+    - invisible - belongs to 4 cubes
+
+Possible outputs:
+ - 6 sides connected - 0 outside edges
+ - 5 sides connected - 0 outside edges
+ - 4 sides connected - 1 outside edge
+ - 3 sides connected - 3 outside edges - corner cut
+ - 2 sides connected - 5 outside edges
+ - 1 side connected - 8 outside edges
+ 
+Fill inner edges, cut outside edges
+ - if you need to cut one edge - that is slope
+ - if you need to cut 3 - cutoff corner
+
+Ambiguous cases:
+   
 Problem with smoothing - when you have an entire edge of big cube - you will be able to cut off only corners. But it is preferable to cut an entire edge, is int it? And that is possible only if you are looking not at single cube, but at entire shape...
 
 
