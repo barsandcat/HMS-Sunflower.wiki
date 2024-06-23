@@ -1,4 +1,4 @@
-* Minimal list:
+## Minimal list:
 - Landing gear 2x2
 - Bridge 3x3
 - Static missile 2x4
@@ -10,23 +10,21 @@
 - Generator 3x4
 - Magazine 2x3
 
-* Part structure
+## Part structure
 
 Part is constructed of submodules: this is easy to grasp and helps with rotation of part.
 
 Since corridors have to be one tree, they have to be more common connection type.
 
-Module that has no load bearing walls can not have other modules attached to it. 
-
 Submodule type:
  - Impassable
- - Corridor
- - Corridor with utilities
+ - Corridor: Corridors have to be connected to bridge. Parts without corridor connections are not hermetic. Corridors are battle space and repair space.
+ - Corridor with utilities: Utilities form its own networks. Parts not connected to any utility network have no light. They connect power, fuel and ammo sources and users.
  - Functional room with specific type
 Edge between submodules:
  - Wall/floor/ceiling - must separate different room types
  - None
- - Load bearing wall/floor/ceiling
+ - Load bearing wall/floor/ceiling: You do not have to connect parts loadbearing walls - but then this module becomes a leaf. Nothing else can be connected to leaf module. 
  - External armor
 
 Interaction points:
@@ -39,6 +37,7 @@ Load bearing root node:
 
 I would like structure of the part to be defined once, not like 4 times for each of it possible orientations. This means that doors/hatches/ladders need to placed as post processing step.
 
+## Part post processings
 Algorithm for post processing connection of parts.
  - If unconnected loadbearing wall separates different room types, degrade it to wall, other wise remove it.
  - Merge same room types between parts - remove walls
@@ -77,48 +76,30 @@ Problem with smoothing - when you have an entire edge of big cube - you will be 
 
 But. We can have some variability, actually. We can have groups of submodules in certain shapes (and types) that can automatically replaced with special sub that span large volume. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
 
- * Z Dimensions of part
+## Z Dimensions of part
 
 Submodules are used for part z dimension as well. Submodules in Z dimension share same room type as in base layer.
 
-Minimal Z dimension of part is 0, and it will have central submodule - one we blueprint and run and calculate stuff with. Plus back and front submodules - for rounding off connections in 3d. When switching to inside view of the ship you see only central layer and back modules, front submodule is hidden - basically you cut ship. 
+Minimal Z dimension of part is 0, and it will have central submodule - one we blueprint and run and calculate stuff with. Plus back and front submodules - for rounding off connections in 3d. When switching to inside view of the ship you see only central layer and back submodules, front submodule is hidden - basically you cut ship. 
 
-Parts can have extra Z dimension - for turrets - minimal is 1. That means that in addition to 3 submodules of depth, they have 2 more in front and 2 more in background for total of 5. You need to layers for same reason - to smooth out transitions between modules.
+Parts can have extra Z dimension - for turrets - minimal is 1. That means that in addition to 3 submodules of depth, they have 2 more in front and 2 more in background for total of 5. You need to layers for same reason - to smooth out transitions between parts.
 
 Highest you can go is z dimension of 2, so your turrets can clear other turrets. With total maximum depths in submodules or 9
 
+## Oversized submodules
+* Static, impassable - like generator itself, fueltanks
+* Turrets - have special mesh - take a space need for module to rotate. Still we need at a base layer interaction point for repairs minimum.
+* Decorative - passable
 
-** Corridor function
-Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
-Corridors are battle space and repair space.
+Question is how do they take damage?
 
-** Utilities function
-Utilities form its own networks. Modules not connected to any utility network have no light.
-They connect power, fuel and ammo sources and users.
+Actually it is simple.
+ * Armor, load bearing wall, and walls take on damage
+ * Utility corridors take on damage of explosions
+ * Ladder take damage from explosions
+ * Functional cells take damage
+ * 
 
-*** Rail transport:
-Connecting guns to ammo depots.
-They do not have to form one network.
-Ammo depots have supply rate and guns have consumption rate and buffer, they basically never match 1 to 1.
-More like 2 to 3 or 3 to 5.
-
-*** Power:
-Connect generators to consumer modules.
-Lack of power in consumer modules does not prevent them from function, instead causes them to be manually manned.
-They do not have to form one network.
-Power has no buffers.
-Power generators do not match 1 to 1 with consumers.
-
-*** Fuel pipes:
-Each network has its own fuel capacity and fuel level.
-Can you move fuel between networks? Only on fuel stations? Only when landed.
-
-** Load bearing function
-Most modules have load bearing Beam connections. They form a tree with bridge as root.
-You can have only one tree, if damage splits it - ship splits. 
-You do not have to connect modules via welding - but then this module becomes a leaf. 
-Nothing else can be connected to leaf module. 
-Destroyed leaf modules can be restored when landed. Destroyed load bearing modules can be restored at ports.
 
 
 
