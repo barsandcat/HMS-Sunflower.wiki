@@ -47,6 +47,12 @@ Algorithm for post processing connection of parts.
   - Connect all doors and action points with shortest path
   - Glue together path that run closely
  - Replace non functional rooms of certain size in 3 dimensions with specific render.
+ - Smoothing out:
+   - Cutting: if cube has 2 adjecent unconnected corners it can be cut into slope
+   - If cube: hase one unconnected corner it can be cut off
+   - Filling: Inserting slope and pyramid.
+
+Problem with smoothing - when you have an entire edge of big cube - you will be able to cut off only corners. But it is preferable to cut an entire edge, is int it? And that is possible only if you are looking not at single cube, but at entire shape...
 
 
 But. We can have some variability, actually. We can have groups of submodules in certain shapes (and types) that can automatically replaced with special sub that span large volume. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
