@@ -1,50 +1,4 @@
-* Module function:
-- Gun
-  - 140
-    - Static
-    - Turret
-  - 30
-    - Turret
-- Missile
-  - Small
-    - Turret
-    - Static
-  - Large
-   - Turret
-   - Static
-- Engine
-  - Jet
-  - Turboprop
-    - Static
-    - Dynamic
-- Utilities
-  - Power generator
-  - Fuel tank
-  - Ammo storage
-  - Radiator
-- Crew
-  - Quarters
-  - Bridge
-  - Hatch
-- Search lights
-- Landing gear
-
-* Module sizes:
- - Multiples of 2
- - Multiples of 3
- - Basic tetris shapes: square/parallelogram, L shape, T shape, Z shape, X shape
-
- - 2x2
- - 2x3
- - 2x4
- - 3x3
- - 3x5
-
-No x1.
-
-
-Minimal list:
-
+* Minimal list:
 - Landing gear 2x2
 - Bridge 3x3
 - Static missile 2x4
@@ -56,16 +10,9 @@ Minimal list:
 - Generator 3x4
 - Magazine 2x3
 
+* Part structure
 
-* Z Dimensions of module
- - 0
- - 1
- - 2 Max
-Actually, we can have one module with multiple levels!
-
-* Module structure
-
-Module is constructed of submodules: this is easy to grasp and helps with rotation of module.
+Part is constructed of submodules: this is easy to grasp and helps with rotation of part.
 
 Since corridors have to be one tree, they have to be more common connection type.
 
@@ -90,22 +37,30 @@ Interaction points:
 Load bearing root node:
  - Node in the module that if lost connection to loadbearing walls will cause module to snap off
 
-I would like structure of the module to be defined once, not like 4 times for each of it possible orientations. This means that doors/hatches/ladders need to placed as post processing step.
+I would like structure of the part to be defined once, not like 4 times for each of it possible orientations. This means that doors/hatches/ladders need to placed as post processing step.
 
-Algorithm for post processing connection of modules.
+Algorithm for post processing connection of parts.
  - If unconnected loadbearing wall separates different room types, degrade it to wall, other wise remove it.
- - Merge same room types between modules - remove walls
- - Walls are placed only between different room types
- - Each room (not modules) has to have 1 door connection with each neighboring room
+ - Merge same room types between parts - remove walls
+ - Each room (not part) has to have 1 door connection with each neighboring room
  - Build navigation in each room
   - Connect all doors and action points with shortest path
   - Glue together path that run closely
- - Add multi-submodule spanning sections for beautification
+ - Replace non functional rooms of certain size in 3 dimensions with specific render.
 
 
-But. We can have some variability, actually. We can have groups of submodules in certain shapes (and types) that can automatically replaced with special modules that span large volume. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
+But. We can have some variability, actually. We can have groups of submodules in certain shapes (and types) that can automatically replaced with special sub that span large volume. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
 
- 
+ * Z Dimensions of part
+
+Submodules are used for part z dimension as well. Submodules in Z dimension share same room type as in base layer.
+
+Minimal Z dimension of part is 0, and it will have central submodule - one we blueprint and run and calculate stuff with. Plus back and front submodules - for rounding off connections in 3d. When switching to inside view of the ship you see only central layer and back modules, front submodule is hidden - basically you cut ship. 
+
+Parts can have extra Z dimension - for turrets - minimal is 1. That means that in addition to 3 submodules of depth, they have 2 more in front and 2 more in background for total of 5. You need to layers for same reason - to smooth out transitions between modules.
+
+Highest you can go is z dimension of 2, so your turrets can clear other turrets. With total maximum depths in submodules or 9
+
 
 ** Corridor function
 Corridors have to be connected to bridge. Modules without corridor connections are not hermetic.
