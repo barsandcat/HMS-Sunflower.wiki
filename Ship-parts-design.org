@@ -151,20 +151,5 @@ You do not have to connect modules via welding - but then this module becomes a 
 Nothing else can be connected to leaf module. 
 Destroyed leaf modules can be restored when landed. Destroyed load bearing modules can be restored at ports.
 
-* Cargo hold?
 
-What other resource, beside fuel do we need?
- - Repair parts, in types:
-   - Construction steel
-   - Armor steel
-   - Power components
-   - Electronics
- - Upgrades: - this interesting... 
-
-Power growth is common in rogue likes. On other hand, ship modification did not work in HighFleet.
- - Upgrades is nice, specifically countering some enemies: fire suppression, better armor piercing, better guiding for missiles.
- - Upgrades should as well go for crew - progression, skills, quests.
-
-We do not need player to design around size of cargo hold. Like at all.
-May be as Salvage module? Well if salvage module is necessary to get repairs and upgrades, the it is a must have module, that has to be one - i.e. putting more than one does nothing... Which is bad.
 
