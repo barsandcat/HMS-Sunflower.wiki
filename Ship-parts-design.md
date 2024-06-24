@@ -124,5 +124,5 @@ Arrays [] preserver order.
 }
 `
 
-What to do with oversized parts?
+What to do with oversized cells?
 
