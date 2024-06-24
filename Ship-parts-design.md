@@ -103,5 +103,7 @@ Can we put this many geom collections into cluster union?
 
 Can we put only load bearing walls into cluster union, and attach rest of elements to them?
 
+We still can process damage per part. Resolution per submodule is probably overkill. Only issue is - destroyed part leaves nothing behind!
+
 
 
