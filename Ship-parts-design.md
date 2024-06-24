@@ -12,19 +12,19 @@
 
 ## Part structure
 
-Part is constructed of submodules: this is easy to grasp and helps with rotation of part.
+Part is constructed of cells: this is easy to grasp and helps with rotation of part.
 
 Since corridors have to be one tree, they have to be more common connection type.
 
-Submodule type:
+Cell type:
  - Impassable
  - Corridor: Corridors have to be connected to bridge. Parts without corridor connections are not hermetic. Corridors are battle space and repair space.
  - Corridor with utilities: Utilities form its own networks. Parts not connected to any utility network have no light. They connect power, fuel and ammo sources and users.
  - Functional room with specific type
-Edge between submodules:
+Edge between cells:
  - Wall/floor/ceiling - must separate different room types
  - None
- - Load bearing wall/floor/ceiling: You do not have to connect parts loadbearing walls - but then this module becomes a leaf. Nothing else can be connected to leaf module. 
+ - Load bearing wall/floor/ceiling: You do not have to connect parts load bearing walls - but then this module becomes a leaf. Nothing else can be connected to leaf module. 
  - External armor
 
 Interaction points:
@@ -33,13 +33,14 @@ Interaction points:
  - Equipment
 
 Load bearing root node:
- - Node in the module that if lost connection to loadbearing walls will cause module to snap off
+ - Node in the module that if lost connection to load bearing walls will cause module to snap off
 
 I would like structure of the part to be defined once, not like 4 times for each of it possible orientations. This means that doors/hatches/ladders need to placed as post processing step.
 
-## Part post processings
+## Part post processing
+
 Algorithm for post processing connection of parts.
- - If unconnected loadbearing wall separates different room types, degrade it to wall, other wise remove it.
+ - If unconnected load bearing wall separates different room types, degrade it to wall, other wise remove it.
  - Merge same room types between parts - remove walls
  - Each room (not part) has to have 1 door connection with each neighboring room
  - Build navigation in each room
@@ -47,10 +48,10 @@ Algorithm for post processing connection of parts.
   - Glue together path that run closely
  - Replace non functional rooms of certain size in 3 dimensions with specific render.
  - Smoothing out:
-   - Cutting: of corner of submodule, or cutting off halph diagonally
+   - Cutting: of corner of cell, or cutting off half diagonally
    - Filling: inserting cutoff corner, or entire slope
 
-Smoothing algorithm:
+### Smoothing algorithm:
   - Mark edges as:
     - outside - belongs to one cube
     - flat - belongs to 2 cubes
@@ -74,20 +75,20 @@ Ambiguous cases:
 Problem with smoothing - when you have an entire edge of big cube - you will be able to cut off only corners. But it is preferable to cut an entire edge, is int it? And that is possible only if you are looking not at single cube, but at entire shape...
 
 
-But. We can have some variability, actually. We can have groups of submodules in certain shapes (and types) that can automatically replaced with special sub that span large volume. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
+But. We can have some variability, actually. We can have groups of cells in certain shapes (and types) that can automatically replaced with special render. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
 
 ## Z Dimensions of part
 
-Submodules are used for part z dimension as well. Submodules in Z dimension share same room type as in base layer.
+Cells are used for part z dimension as well. Cells in Z dimension share same room type as in base layer.
 
-Minimal Z dimension of part is 0, and it will have central submodule - one we blueprint and run and calculate stuff with. Plus back and front submodules - for rounding off connections in 3d. When switching to inside view of the ship you see only central layer and back submodules, front submodule is hidden - basically you cut ship. 
+Minimal Z dimension of part is 0, and it will have central cell - one we blueprint and run and calculate stuff with. Plus back and front cells - for rounding off connections in 3d. When switching to inside view of the ship you see only central layer and back cells, front cell is hidden - basically you cut ship. 
 
-Parts can have extra Z dimension - for turrets - minimal is 1. That means that in addition to 3 submodules of depth, they have 2 more in front and 2 more in background for total of 5. You need to layers for same reason - to smooth out transitions between parts.
+Parts can have extra Z dimension - for turrets - minimal is 1. That means that in addition to 3 cells of depth, they have 2 more in front and 2 more in background for total of 5. You need to layers for same reason - to smooth out transitions between parts.
 
-Highest you can go is z dimension of 2, so your turrets can clear other turrets. With total maximum depths in submodules or 9
+Highest you can go is z dimension of 2, so your turrets can clear other turrets. With total maximum depths in cells or 9
 
-## Oversized submodules
-* Static, impassable - like generator itself, fueltanks
+## Oversized cells
+* Static, impassable - like generator itself, fuel tanks
 * Turrets - have special mesh - take a space need for module to rotate. Still we need at a base layer interaction point for repairs minimum.
 * Decorative - passable
 
@@ -103,7 +104,25 @@ Can we put this many geom collections into cluster union?
 
 Can we put only load bearing walls into cluster union, and attach rest of elements to them?
 
-We still can process damage per part. Resolution per submodule is probably overkill. Only issue is - destroyed part leaves nothing behind!
+We still can process damage per part. Resolution per cell is probably overkill. Only issue is - destroyed part leaves nothing behind!
+
+# Ship part format
+
+JSON - best support in the engine.
+
+Arrays [] preserver order.
+
+
+`
+{
+  "cells":
+  [
+    [ {}, {"type": "LB"}, {"type": "Corridor" } ],
+    [ {}, {"type": "Root"}, {"type": "LB"} ],
+    [ {}, {}, { "type": "} ]
+  ]
+}
+`
 
 
 
