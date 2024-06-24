@@ -98,8 +98,10 @@ Actually it is simple.
  * Utility corridors take on damage of explosions
  * Ladder take damage from explosions
  * Functional cells take damage
- * 
 
+Can we put this many geom collections into cluster union?
+
+Can we put only load bearing walls into cluster union, and attach rest of elements to them?
 
 
 
