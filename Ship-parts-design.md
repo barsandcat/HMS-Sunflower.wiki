@@ -112,29 +112,29 @@ JSON - best support in the engine.
 Arrays [] preserver order.
 
 
-`
-{
-  "type": "gun",
-  "gun":
-  {
-  }
-  "specs":
-  {
-     "mass": 100,
-     "cost": 100,
-     "turret": 
-  }
-  "model":
-  {
-  }
-  "cells":
-  [
-    [ {}, {"type": "LB"}, {"type": "Corridor" } ],
-    [ {}, {"type": "Root"}, {"type": "LB"} ],
-    [ {}, {}, { "type": "} ]
-  ]
-}
-`
+
+   {
+      "type": "gun",
+      "gun":
+      {
+      }
+      "specs":
+      {
+         "mass": 100,
+         "cost": 100,
+         "turret": 
+      }
+      "model":
+      {
+      }
+      "cells":
+      [
+        [ {}, {"type": "LB"}, {"type": "Corridor" } ],
+        [ {}, {"type": "Root"}, {"type": "LB"} ],
+        [ {}, {}, { "type": "} ]
+      ]
+    }
+
 
 What to do with oversized cells?
 
