@@ -74,8 +74,7 @@ Ambiguous cases:
    
 Problem with smoothing - when you have an entire edge of big cube - you will be able to cut off only corners. But it is preferable to cut an entire edge, is int it? And that is possible only if you are looking not at single cube, but at entire shape...
 
-
-But. We can have some variability, actually. We can have groups of cells in certain shapes (and types) that can automatically replaced with special render. They do not have to be functional, they may affect navigation in some way, but most importantly should be visually different.
+We can not merge stuff between parts - this will make destruction per part impossible.
 
 ## Z Dimensions of part
 
@@ -115,6 +114,19 @@ Arrays [] preserver order.
 
 `
 {
+  "type": "gun",
+  "gun":
+  {
+  }
+  "specs":
+  {
+     "mass": 100,
+     "cost": 100,
+     "turret": 
+  }
+  "model":
+  {
+  }
   "cells":
   [
     [ {}, {"type": "LB"}, {"type": "Corridor" } ],
@@ -125,4 +137,17 @@ Arrays [] preserver order.
 `
 
 What to do with oversized cells?
+
+You can have only one special render per part - so you do not need to reference it.
+
+For static you need 2 renders - inside and outside part.
+
+For turret you need 2 inside, outside + turret itself.
+
+For turret you need some kind of handle to show center of rotation.
+
+You actually need specs block!
+
+
+
 
