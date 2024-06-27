@@ -113,7 +113,7 @@ Arrays [] preserver order.
 
 
 
-   {
+    {
       "type": "gun",
       "gun":
       {
