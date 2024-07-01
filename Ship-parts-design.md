@@ -158,6 +158,14 @@ How do we define format that enforces this requirements?
 We have subset of cells that are special - they are subject only to partial post-processing - navigation and wall placement\degradation. 
 They have to define root of the module for loadbearing walls.
 
+Since we need to layout cells inside oversized cell - there is no point in specifying size as separate field.
+
+So cells have to be marked as part of oversized cell.
+
+So if we need to postprocess and navigate inside oversized cell - we can actually say that special geometry does not touch inside layer, only outside layers. 
+
+I.e. interaction point is actually like a door into player facing wall - that is part of special geometry render.
+
 
 
 
