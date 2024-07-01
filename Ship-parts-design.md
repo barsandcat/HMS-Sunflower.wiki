@@ -148,6 +148,16 @@ For turret you need some kind of handle to show center of rotation.
 
 You actually need specs block!
 
+Oversized cells better be squareish - this will make post-processing and damage calculations simpler.
+
+Oversized cells have to traversable.
+
+This means that oversized cells are subject to post-processing - adding floors and ladders.
+
+How do we define format that enforces this requirements? 
+We have subset of cells that are special - they are subject only to partial post-processing - navigation and wall placement\degradation. 
+They have to define root of the module for loadbearing walls.
+
 
 
 
