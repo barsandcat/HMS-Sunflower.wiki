@@ -166,6 +166,23 @@ So if we need to postprocess and navigate inside oversized cell - we can actuall
 
 I.e. interaction point is actually like a door into player facing wall - that is part of special geometry render.
 
+How do we define root for loadbearing walls?
+
+Answer actually in the way we will store such data in memory!
+
+How would you go about it?
+
+Well we would need full graph for walls! Including capability to go diagonally!
+
+We will need format for fully processed ship as well. Should it be different?
+
+* Probably yes. They server different purposes. Like for example processed ship will have all modules linked up - it does not need rarity info for rewards screens, or stats summary for editor, or lore description.
+
+* Well each part is actually like mini-ship in it own right - you can derive all the stats from it
+
+* No we do not need diagonals in our parts - we need to focus on part functionality - on it core. 
+
+What about format for saved ship in editor? That one should only save part references and their positions - i.e. only stuff that player have decided to do. We need that info - because editor will operate on parts and their boundaries. 
 
 
 
