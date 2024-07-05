@@ -182,7 +182,17 @@ We will need format for fully processed ship as well. Should it be different?
 
 * No we do not need diagonals in our parts - we need to focus on part functionality - on it core. 
 
-What about format for saved ship in editor? That one should only save part references and their positions - i.e. only stuff that player have decided to do. We need that info - because editor will operate on parts and their boundaries. 
+What about format for saved ship in editor? That one should only save part references and their positions - i.e. only stuff that player have decided to do. We need that info - because editor will operate on parts and their boundaries.
+
+Finally we need ship format for saves - with current damage status. Damage status can be as extra field on fully intact ship. With all subsystems statuses as well. With module statuses as well - direction of turret orientations, inertial, thrust etc. If we allow saves mid fight that it, which we porbably should not.
+
+So ship part format  should be some thing that editor panel works with, reward screen works with, and finally ship layout to work with.
+
+Editor does not save ship in its post processed form, it saves it just in form of parts with their transforms. Post processing is separates step, that does have cache. That means that ship save should have a some kind of crc\hash attached to it to detect when ship needs new post process, or local cache can be used.
+
+
+
+
 
 
 
