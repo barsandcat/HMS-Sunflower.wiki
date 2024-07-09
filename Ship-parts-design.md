@@ -190,8 +190,10 @@ So ship part format  should be some thing that editor panel works with, reward s
 
 Editor does not save ship in its post processed form, it saves it just in form of parts with their transforms. Post processing is separates step, that does have cache. That means that ship save should have a some kind of crc\hash attached to it to detect when ship needs new post process, or local cache can be used.
 
-Finally - ship processing is happening in 3d as well. But for the rest of the game it does not matter. Well may be for destruction id does matter, but for gameplay - it does not.
+Finally - ship processing is happening in 3d as well. But for the rest of the game it does not matter. Well may be for destruction, and for projectiles and animations and vfx id does matter, but for game play - it should not.
+
 Would be nice if after post processing all 3d structure would have been removed.
+
 
 
 
