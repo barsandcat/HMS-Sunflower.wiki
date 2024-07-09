@@ -86,31 +86,26 @@ Parts can have extra Z dimension - for turrets - minimal is 1. That means that i
 
 Highest you can go is z dimension of 2, so your turrets can clear other turrets. With total maximum depths in cells or 9
 
-## Oversized cells
-* Static, impassable - like generator itself, fuel tanks
-* Turrets - have special mesh - take a space need for module to rotate. Still we need at a base layer interaction point for repairs minimum.
-* Decorative - passable
+## Part core
+Geometry that represents function of part - one per part only - we do not need to confuse players. They should look at part first and foremost from function perspective - i.e. part core is what they care about, part layout is just afterthought. 
 
-Question is how do they take damage?
+Can occupy multiple cells.
 
-Actually it is simple.
- * Armor, load bearing wall, and walls take on damage
- * Utility corridors take on damage of explosions
- * Ladder take damage from explosions
- * Functional cells take damage
+Cells occupied by parts core still get post processed as all other cells for purpose of floors\walls and ladders\doors - because can not afford just to make impassable.
 
-Can we put this many geom collections into cluster union?
-
-Can we put only load bearing walls into cluster union, and attach rest of elements to them?
-
-We still can process damage per part. Resolution per cell is probably overkill. Only issue is - destroyed part leaves nothing behind!
+Have special geometry to render, that can be static or contain animations - like turrets. Geometry is mirrored - i.e. central cell layer is made from config, as all other cells.
 
 # Ship part format
 
+Purpose:
+ * For in editor and ingame look/sound/animation/sfx
+ * For editor\reward ui
+ * For editor assembly of ship
+ * For ingame performance parameters
+ 
 JSON - best support in the engine.
 
-Arrays [] preserver order.
-
+Arrays [] preserver order - using it for cells
 
 
     {
@@ -129,70 +124,23 @@ Arrays [] preserver order.
       }
       "cells":
       [
-        [ {}, {"type": "LB"}, {"type": "Corridor" } ],
-        [ {}, {"type": "Root"}, {"type": "LB"} ],
-        [ {}, {}, { "type": "} ]
+        "+ + +",
+        " A   ",
+        "+ + +",
+        "     ",
+        "+ + +"
       ]
     }
 
-
-What to do with oversized cells?
-
-You can have only one special render per part - so you do not need to reference it.
-
-For static you need 2 renders - inside and outside part.
-
-For turret you need 2 inside, outside + turret itself.
-
-For turret you need some kind of handle to show center of rotation.
-
-You actually need specs block!
-
-Oversized cells better be squareish - this will make post-processing and damage calculations simpler.
-
-Oversized cells have to traversable.
-
-This means that oversized cells are subject to post-processing - adding floors and ladders.
-
-How do we define format that enforces this requirements? 
-We have subset of cells that are special - they are subject only to partial post-processing - navigation and wall placement\degradation. 
-They have to define root of the module for loadbearing walls.
-
-Since we need to layout cells inside oversized cell - there is no point in specifying size as separate field.
-
-So cells have to be marked as part of oversized cell.
-
-So if we need to postprocess and navigate inside oversized cell - we can actually say that special geometry does not touch inside layer, only outside layers. 
+Cells have to be marked as belonging of parts core.
 
 I.e. interaction point is actually like a door into player facing wall - that is part of special geometry render.
 
-How do we define root for loadbearing walls?
-
-Answer actually in the way we will store such data in memory!
-
-How would you go about it?
-
-Well we would need full graph for walls! Including capability to go diagonally!
-
-We will need format for fully processed ship as well. Should it be different?
-
-* Probably yes. They server different purposes. Like for example processed ship will have all modules linked up - it does not need rarity info for rewards screens, or stats summary for editor, or lore description.
-
-* Well each part is actually like mini-ship in it own right - you can derive all the stats from it
-
-* No we do not need diagonals in our parts - we need to focus on part functionality - on it core. 
-
-What about format for saved ship in editor? That one should only save part references and their positions - i.e. only stuff that player have decided to do. We need that info - because editor will operate on parts and their boundaries.
-
-Finally we need ship format for saves - with current damage status. Damage status can be as extra field on fully intact ship. With all subsystems statuses as well. With module statuses as well - direction of turret orientations, inertial, thrust etc. If we allow saves mid fight that it, which we porbably should not.
-
-So ship part format  should be some thing that editor panel works with, reward screen works with, and finally ship layout to work with.
-
-Editor does not save ship in its post processed form, it saves it just in form of parts with their transforms. Post processing is separates step, that does have cache. That means that ship save should have a some kind of crc\hash attached to it to detect when ship needs new post process, or local cache can be used.
-
 Finally - ship processing is happening in 3d as well. But for the rest of the game it does not matter. Well may be for destruction, and for projectiles and animations and vfx id does matter, but for game play - it should not.
-
 Would be nice if after post processing all 3d structure would have been removed.
+
+Hmm why I should not use just acii art to represent part layout?
+
 
 
 
