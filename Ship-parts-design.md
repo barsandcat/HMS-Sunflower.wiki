@@ -153,6 +153,8 @@ Save \ load
 
 How to make menu for save load, and panel with buttons?
 
+Is edit area UI or models? What are other options?
+
 
 
 
