@@ -139,7 +139,19 @@ I.e. interaction point is actually like a door into player facing wall - that is
 Finally - ship processing is happening in 3d as well. But for the rest of the game it does not matter. Well may be for destruction, and for projectiles and animations and vfx id does matter, but for game play - it should not.
 Would be nice if after post processing all 3d structure would have been removed.
 
-Hmm why I should not use just acii art to represent part layout?
+Hmm why I should not use just acii art to represent part layout? For later - now it is not important.
+
+What will be my MVP?
+
+Start game stright into editor interface.
+
+Some part on paletter.
+
+Select and paint it on the grid.
+
+Save \ load
+
+How to make menu for save load, and panel with buttons?
 
 
 
