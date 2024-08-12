@@ -22,4 +22,4 @@ Ship editor:
 * You can drop parts on top of other parts, the will be rendered as not attached.
 * You can place parts even if you are out of budget
 * Zoom in, zoom out and pan both with mouse wheel and right mouse, or keys, but no edge-scrolling. Keys for panning shown at the edges of ship editor. 
-* When dragging or painting parts you can see status of all edges of placed modules - if it will connect, what kind of connections are there. 
+* When dragging or painting parts you can see status of all edges of placed modules - if it will connect, what kind of connections are there.
