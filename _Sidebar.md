@@ -16,4 +16,4 @@ Game design documents
 
 Development documents
 * [[Plan]]
-* [[Test]]
+* [[[Test]]](https://github.com/barsandcat/HMS-Sunflower/wiki/Test)
