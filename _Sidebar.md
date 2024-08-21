@@ -16,4 +16,4 @@ Game design documents
 
 Development documents
 * [[Plan]]
-[[Test]]
+* [[Test]]
