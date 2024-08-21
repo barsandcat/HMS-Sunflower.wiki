@@ -15,4 +15,6 @@ Game design documentation. Primary documentation. Describes goals. Includes tech
 Development documentation.
 * Manuals. Describe how tools for development works.
 * Feature documentation. Describe how game systems and game mechanics currently work - for QA to differentiate between bugs and functionality
+
+Project documentation
 * Planning and tracking

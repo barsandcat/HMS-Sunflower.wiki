@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Story-bible.md",
+                "file": "Concepts/Story-bible.md",
                 "mode": "source",
                 "source": false
               }
@@ -25,14 +25,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Test/Test.md",
+                "file": "Concepts/Art-bible.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "132223dd16c21ce2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -98,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Test/Test.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Test/Test.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Test/Test.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -159,23 +171,29 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "ab8400bc2253a6e9",
+  "active": "132223dd16c21ce2",
   "lastOpenFiles": [
-    "_Sidebar.md",
-    "Test/Test.md",
-    "Story-bible.md",
-    "Test",
-    "Shipbuilding-puzzle-concept.md",
-    "Ship-parts-design.md",
-    "Session-gameplay.md",
-    "Plan.md",
-    "Lore.md",
+    "Game-Pitch.md",
     "Home.md",
     "Game-pitch-old.md",
-    "Game-Pitch.md",
     "Documentation-structure.md",
-    "Code-structure.md",
-    "Battle-gameplay.md",
-    "Art-bible.md"
+    "_Sidebar.md",
+    "Concepts/Battle-gameplay.md",
+    "Planing/Plan.md",
+    "Game-Designs/Code-structure.md",
+    "Concepts/Shipbuilding-puzzle-concept.md",
+    "Concepts/Lore.md",
+    "Concepts/Art-bible.md",
+    "Untitled.md",
+    "Planing",
+    "QA&Tools",
+    "Game-Designs",
+    "Concepts",
+    "Test/Test.md",
+    "Concepts/Story-bible.md",
+    "Game-Designs/Ship-parts-design.md",
+    "Concepts/Ship-designer-UX-requirements.md",
+    "Concepts/Session-gameplay.md",
+    "Test"
   ]
 }
