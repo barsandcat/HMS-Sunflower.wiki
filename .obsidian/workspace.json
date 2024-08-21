@@ -1,0 +1,180 @@
+{
+  "main": {
+    "id": "7b6aadee4289b559",
+    "type": "split",
+    "children": [
+      {
+        "id": "2922137d57cf80a1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5f0308ffb62069fe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Story-bible.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "ab8400bc2253a6e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Test/Test.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "533293b42ee6601a",
+    "type": "split",
+    "children": [
+      {
+        "id": "b36db44cf4c756bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b205f0ea968bc118",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "781f5ad0670fcad1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "e239fe807ecec055",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6f0d4981b5572d0c",
+    "type": "split",
+    "children": [
+      {
+        "id": "75978eeb69010b14",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f907cb4bc3ddcc36",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Test/Test.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "5b6ca1ccefe5cd29",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Test/Test.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "d19e969fae2496e7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "e1bc377a560ad096",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Test/Test.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "ab8400bc2253a6e9",
+  "lastOpenFiles": [
+    "Story-bible.md",
+    "Test/Test.md",
+    "Test",
+    "Shipbuilding-puzzle-concept.md",
+    "Ship-parts-design.md",
+    "Session-gameplay.md",
+    "Plan.md",
+    "Lore.md",
+    "Home.md",
+    "Game-pitch-old.md",
+    "Game-Pitch.md",
+    "Documentation-structure.md",
+    "Code-structure.md",
+    "Battle-gameplay.md",
+    "Art-bible.md"
+  ]
+}
