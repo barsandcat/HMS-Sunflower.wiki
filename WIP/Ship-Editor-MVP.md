@@ -116,4 +116,15 @@ Who then manages and creates lyras like stack?
 
 How it is done in lyra?
 
+Thats CommonGame code:
 
+- UGameUIManagerSubsystem
+	- CurrentPolicy UGameUIPolicy
+	    - LayoutClass UPrimaryGameLayout
+	    - RootViewportLayouts FRootViewportLayoutInfo
+		    - LocalPlayer
+		    - RootLayout UPrimaryGameLayout
+
+I.e. for local player new layout created by policy, witch in turn created by manager, which is a subsystem.
+
+Try to use it in my game.
