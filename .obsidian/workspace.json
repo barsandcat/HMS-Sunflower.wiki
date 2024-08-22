@@ -148,9 +148,18 @@
   },
   "active": "ab8400bc2253a6e9",
   "lastOpenFiles": [
+    "Notes&References/Unreal/Unreal-UI.md",
+    "WIP/Ship-Editor-MVP.md",
+    "Notes&References/UI-design.md",
+    "Notes&References/Unreal/Lyra/Lyra-UI.md",
+    "Notes&References/Unreal/Lyra/Lyra-plugins.md",
+    "Notes&References",
+    "Game-Designs/Unreal/Lyra/Lyra plugins",
+    "Notes&References/Unreal/CommonUI",
+    "Notes&References/Unreal/Lyra",
+    "Notes&References/Unreal",
     "Concepts/Art-bible.md",
     "_Sidebar.md",
-    "WIP/Ship-Editor-MVP.md",
     "Concepts/Story-bible.md",
     "WIP",
     "Game-Pitch.md",
@@ -170,7 +179,6 @@
     "Test/Test.md",
     "Game-Designs/Ship-parts-design.md",
     "Concepts/Ship-designer-UX-requirements.md",
-    "Concepts/Session-gameplay.md",
-    "Test"
+    "Concepts/Session-gameplay.md"
   ]
 }
