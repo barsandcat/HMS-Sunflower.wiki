@@ -13,13 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
+                "file": "Notes&References/UI-design.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "927359acc422a01c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes&References/Unreal/Game structure.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -85,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
+                "file": "Notes&References/Unreal/Game structure.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
+                "file": "Notes&References/Unreal/Game structure.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md"
+                "file": "Notes&References/Unreal/Game structure.md"
               }
             }
           }
@@ -146,11 +159,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "ab8400bc2253a6e9",
+  "active": "927359acc422a01c",
   "lastOpenFiles": [
-    "Notes&References/Unreal/Unreal-UI.md",
-    "WIP/Ship-Editor-MVP.md",
     "Notes&References/UI-design.md",
+    "Notes&References/Unreal/Game structure.md",
+    "WIP/Ship-Editor-MVP.md",
+    "Notes&References/Unreal/Unreal-UI.md",
     "Notes&References/Unreal/Lyra/Lyra-UI.md",
     "Notes&References/Unreal/Lyra/Lyra-plugins.md",
     "Notes&References",
@@ -171,7 +185,6 @@
     "Game-Designs/Code-structure.md",
     "Concepts/Shipbuilding-puzzle-concept.md",
     "Concepts/Lore.md",
-    "Untitled.md",
     "Planing",
     "QA&Tools",
     "Game-Designs",

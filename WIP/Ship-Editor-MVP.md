@@ -116,8 +116,9 @@ Who then manages and creates lyras like stack?
 
 How it is done in lyra?
 
-Thats CommonGame code:
+Thats CommonGame code
 
+- UCommonGameInstance: UGameInstance
 - UGameUIManagerSubsystem
 	- CurrentPolicy UGameUIPolicy
 	    - LayoutClass UPrimaryGameLayout
