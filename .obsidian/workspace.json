@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes&References/Unreal/Game structure.md",
+                "file": "Notes&References/Unreal/UI/Materials in UI.md",
                 "mode": "source",
                 "source": false
               }
@@ -98,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Notes&References/Unreal/Game structure.md",
+                "file": "Notes&References/Unreal/UI/Materials in UI.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Notes&References/Unreal/Game structure.md",
+                "file": "Notes&References/Unreal/UI/Materials in UI.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes&References/Unreal/Game structure.md"
+                "file": "Notes&References/Unreal/UI/Materials in UI.md"
               }
             }
           }
@@ -161,10 +161,12 @@
   },
   "active": "927359acc422a01c",
   "lastOpenFiles": [
-    "Notes&References/UI-design.md",
+    "Notes&References/Unreal/UI/Unreal-UI.md",
+    "Notes&References/Unreal/UI/Materials in UI.md",
     "Notes&References/Unreal/Game structure.md",
+    "Notes&References/UI-design.md",
+    "Notes&References/Unreal/UI",
     "WIP/Ship-Editor-MVP.md",
-    "Notes&References/Unreal/Unreal-UI.md",
     "Notes&References/Unreal/Lyra/Lyra-UI.md",
     "Notes&References/Unreal/Lyra/Lyra-plugins.md",
     "Notes&References",
@@ -188,7 +190,6 @@
     "Planing",
     "QA&Tools",
     "Game-Designs",
-    "Concepts",
     "Test/Test.md",
     "Game-Designs/Ship-parts-design.md",
     "Concepts/Ship-designer-UX-requirements.md",
