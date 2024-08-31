@@ -14,3 +14,9 @@ What i have imported:
 - GameSettings
 - MoudularGameplayActors
 
+
+CommonGame setup:
+- CommonGameInstance -> in project setting/maps & modes
+- CommonLocalPlayer -> in engine/general settings
+- CommonGameViewportClient -> in engine/general settings
+
