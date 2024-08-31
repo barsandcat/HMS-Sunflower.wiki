@@ -133,4 +133,4 @@ Objective try to show popup as in https://youtu.be/p_biHD6QZvA?si=qiWgZFcx_Dzj_V
 Well looks like UCommonMessagingSubsystem is stub. How it looks in lyra?
 Just references to widgets and code that pushes them to stacks.
 Where are actual widgets? Are they in plugin?
-Wait, how do you setup blueprint properties of subsystem??
+Wait, how do you setup blueprint properties of subsystem?? In ini file.
