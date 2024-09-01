@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
+                "file": "WIP/Lyra rebuild.md",
                 "mode": "source",
                 "source": false
               }
@@ -98,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
+                "file": "WIP/Lyra rebuild.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
+                "file": "WIP/Lyra rebuild.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md"
+                "file": "WIP/Lyra rebuild.md"
               }
             }
           }
@@ -161,12 +161,12 @@
   },
   "active": "927359acc422a01c",
   "lastOpenFiles": [
-    "WIP/Lyra rebuild.md",
-    "WIP/Ship-Editor-MVP.md",
-    "Notes&References/UI-design.md",
+    "Notes&References/Unreal/Lyra/Lyra-UI.md",
     "Notes&References/Unreal/Game structure.md",
     "Notes&References/Unreal/Lyra/Lyra-plugins.md",
-    "Notes&References/Unreal/Lyra/Lyra-UI.md",
+    "Notes&References/UI-design.md",
+    "WIP/Lyra rebuild.md",
+    "WIP/Ship-Editor-MVP.md",
     "Notes&References/Unreal/Unreal-UI.md",
     "Notes&References",
     "Game-Designs/Unreal/Lyra/Lyra plugins",
