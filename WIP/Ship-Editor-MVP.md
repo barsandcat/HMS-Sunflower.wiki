@@ -7,7 +7,7 @@ We can store current state as variable in blueprint, pass events in blueprint to
 
 Well we need to separate mouse press mouse hold and mouse release as inputs. In case of selection mode, when we click on placed element we should not select it immideatly, instead we need to wait for - if user holds, than we grab it. If user moves mouse that we box select stuff... I.e. we actually select stuff on mouse release. That means that parts can be highlighted but not yet selected selected.
 
-What that means, is that we need to store if we had mouse pressed - to store intital coordinates for box selection and e.t.c.
+What that means, is that we need to store if we had mouse pressed - to store initial coordinates for box selection and e.t.c.
 
 Should we have a separate state instead? Selection - mouse clicked? Selection mouse clicked over part? What about case when user pans using keyboard while holding mouse?
 
@@ -60,8 +60,6 @@ So, undo and command patter are separate from edit state. But edit state finally
 
 
 ### MVP
-
-
 Keyboard, mouse and gamepad buttons icons
 https://thoseawesomeguys.com/prompts/ 
 
@@ -108,29 +106,99 @@ Game mode manages our ship editor - class that wraps ship editor format. You can
 Game mode creates ui for ship editor as well and binds them together. Editor ui widget stores current edit state. Game mode can actually be a middle man in all of communication between ui and editor. Its not even and editor per se it a ... Fuck blueprint is a bad name. ShipPlan. Here is the object we need.
 Then save load of ship plan is actually up to game mode.
 
-How does this ui widget interacts with lyras like stack?
+So we have lyras stack system.
+Editor UI should be pushed to some of those stacks, but how exactly do you do that?
+UAsyncAction_PushContentToLayerForPlayer
+Works, nice.
+But you can click throug blur... Thats not good? Fixed tab to close zone.
+Another issue - mouse state is kept in dialog window. 
+That is not good
 
-Well it should be below it.
+  But what about our mvp?
+  What else do we need?
+	  We need object placement by click.
 
-Who then manages and creates lyras like stack?
+What I am bothered is that I do not understand how to fit all of that in part browser:
 
-How it is done in lyra?
+* Category filter - checkbox list
+* Perk filter - checkbox list
+* Sorting
+	* cobmobx + direction button
+	* table with header sort... + filter?
+		* We have no space for that
 
-Thats CommonGame code
+And what is worst - it is not controller friendly at all.
+What if I can comeup with interface that is gamepad friendly? 
+Maybe I should build one, and only one version of module selection flow.
 
-- UCommonGameInstance: UGameInstance
-- UGameUIManagerSubsystem
-	- CurrentPolicy UGameUIPolicy
-	    - LayoutClass UPrimaryGameLayout
-	    - RootViewportLayouts FRootViewportLayoutInfo
-		    - LocalPlayer
-		    - RootLayout UPrimaryGameLayout
+Perfect mouse UX is just list of buttons. If they do not fit to screen, add scroll. All the filters may be unnecessary if you do not have that much parts.
 
-I.e. for local player new layout created by policy, witch in turn created by manager, which is a subsystem.
+Perfect gamepad UX?
+You do not need to do different ui element for it, you can just open panel by button press.
+Part selection is by one cardinal movement up and down in a list - left\right + x, circle - hide entire panel
+Part list if filtered simultaneously by two other filters
+	Category and perks both apply immediately on selections. Both support forward and backward movements - shoulder pads and up/down
+	You can pin categories and perks with 2 additional buttons (triggers)
+	Sorting is 2 another buttons - ~~cycle stats for sorting~~ open dialog box and use up/down to select sorting by, and another button to inverse direction of sort (square, triangle) 
 
-Try to use it in my game.
-Objective try to show popup as in https://youtu.be/p_biHD6QZvA?si=qiWgZFcx_Dzj_Vr6
-Well looks like UCommonMessagingSubsystem is stub. How it looks in lyra?
-Just references to widgets and code that pushes them to stacks.
-Where are actual widgets? Are they in plugin?
-Wait, how do you setup blueprint properties of subsystem?? In ini file.
+Since 2 cardinal directions are horizontal - part list has to be horizontal.
+Category list should be vertical, bottom left corner. Part list horizontal, bottom part of the screen, and perks filter and sorting panel about part list, horizontally as well.
+Part browser can be hidden\shown. 
+So, does common UI has some kind of grid, or list? Or selected state support? Lets look at the lyra
+
+So there is a widget, that can has selected index, in the list of options. Stupid me. It does not store index of selected item, why would it? They display options, it just iterates over all available options and highlights one selected.
+I.e. it is not a control - just  display.
+W_EnumOptionsExtension
+	W_EnumOptionDetails
+		Event Graph
+			SetupEntry(selected index)
+				UMaterialInstanceDynamic::SetScalarParameterValue(Hover_Animate 1) -> Is this for hover, or selction?
+
+Lets look at control for option changing: 
+W_SettingsListEntry_Discrete(UGameSettingListEntrySetting_Discrete) it is a compound component just like dialog is, with binding to sub widgets that to be defined in BP
+Well UGameSettingListEntrySetting_Discrete is tightly coupled to UGameSettingValue - I.e. it does not offer that much insight on how to do such ui controls.
+
+But now I have an idea:
+
+But first - question about focus:
+When I use a game pad to open ship part selector - I want other controls to hide - that we can do, and preferably dim - that I am not sure if possible.
+There is a second step - we can open sorting combobox - we can not hide anything here... And steam big picture does use dim in such case. Works nicely. We may be forced to do some highlighting.
+So, question is does common ui supports highlighting? Lets look at lyra?
+
+ShipPartPicker is a control that is specific and knows a lot about its context, but is uses generic controls, that do not know anything about ship parts:
+- Control for filter switch - x2
+- Control for part list - hopefully something stock entirely
+- Control for sort setting, and button for switching sort direction
+
+Another important question - how to make slide out ui elements?
+Wait wait, there is anchors! That is exactly what I need!
+So what do you do - anchor widget to the left bottom  corner, and set its alignment so its always at the corner. Hiding and showing can be done via built in animation tool of that alignment field. 
+
+So for part browser I decided to use list views.
+They spawn widgets - which is exactly what I want.
+But for some reason - list entries did not show up as option in list view.
+Looks like list entry has to do some work:
+https://forums.unrealengine.com/t/quick-start-guide-to-list-view-widget/738161
+
+What I do not know: why does hi creates "structure" and "object" in list view example? Are they necessary? Are they proper way to work with lists?
+Does lyra uses list view as well for options? They did not use any "object" and "structure" did they?
+
+SetListItems in c++ is how lyra populates the list. That's obviously what I have to use - there is no option to do it via BP, since there is only one by one element method. Which is dumb, since I will regenerate entire list by filters.
+That means that I need to create part browser class, so I can put that code there, same way as lyra did with UGameSettingsPanel.
+
+So question is - do you really need an  object to populate list view? Are options an objects? Obviously yes.
+
+So our plan is:
+- Create ShipPartPicker c++ base class
+	- Require list views for filters, categories and parts
+
+What should be base class for ShipPartBrowser?
+
+UserWidget
+	CommonUserWidget
+		adds ActionBindings
+
+
+
+
+

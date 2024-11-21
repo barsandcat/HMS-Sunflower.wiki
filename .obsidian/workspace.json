@@ -16,23 +16,53 @@
                 "file": "Notes&References/UI-design.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "UI-design"
             }
           },
           {
-            "id": "927359acc422a01c",
+            "id": "132747d268f8576b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WIP/Lyra rebuild.md",
+                "file": "WIP/Ship-Editor-MVP.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "Ship-Editor-MVP"
+            }
+          },
+          {
+            "id": "a5185d22404f9936",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes&References/Naming-convention.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Naming-convention"
+            }
+          },
+          {
+            "id": "e08c8b21c62bcd51",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.7.7"
+              },
+              "icon": "lucide-file",
+              "title": "Release Notes 1.7.7"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -52,7 +82,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical"
-              }
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
             }
           },
           {
@@ -67,7 +99,9 @@
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
-              }
+              },
+              "icon": "lucide-search",
+              "title": "Search"
             }
           },
           {
@@ -75,7 +109,9 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {}
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
             }
           }
         ]
@@ -98,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "WIP/Lyra rebuild.md",
+                "file": "WIP/Lyra-Rebuild.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +142,9 @@
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
-              }
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Lyra-Rebuild"
             }
           },
           {
@@ -115,10 +153,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "WIP/Lyra rebuild.md",
+                "file": "WIP/Lyra-Rebuild.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
-              }
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Lyra-Rebuild"
             }
           },
           {
@@ -129,7 +169,9 @@
               "state": {
                 "sortOrder": "frequency",
                 "useHierarchy": true
-              }
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
             }
           },
           {
@@ -138,8 +180,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "WIP/Lyra rebuild.md"
-              }
+                "file": "WIP/Lyra-Rebuild.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Lyra-Rebuild"
             }
           }
         ]
@@ -159,14 +203,27 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "927359acc422a01c",
+  "active": "e08c8b21c62bcd51",
   "lastOpenFiles": [
     "Notes&References/Unreal/Lyra/Lyra-UI.md",
-    "Notes&References/Unreal/Game structure.md",
-    "Notes&References/Unreal/Lyra/Lyra-plugins.md",
+    "Notes&References/Unreal/Game-Structure.md",
+    "Notes&References/Unreal/Unreal-assert.md",
+    "Notes&References/Naming-convention.md",
     "Notes&References/UI-design.md",
-    "WIP/Lyra rebuild.md",
+    "Notes&References/Unreal/Lyra/Lyra-Dialog-System.md",
+    "Notes&References/Unreal/Lyra/Lyra-plugins.md",
     "WIP/Ship-Editor-MVP.md",
+    "Concepts/Story-bible.md",
+    "Concepts/Shipbuilding-puzzle-concept.md",
+    "Concepts/Ship-designer-UX-requirements.md",
+    "Game-Pitch.md",
+    "Game-pitch-old.md",
+    "Documentation-structure.md",
+    "WIP/Untitled.canvas",
+    "Planing/Plan.md",
+    "Notes&References/Unreal/UI/Unreal-UI.md",
+    "Notes&References/Unreal/UI/Materials in UI.md",
+    "Untitled",
     "Notes&References/Unreal/Unreal-UI.md",
     "Notes&References",
     "Game-Designs/Unreal/Lyra/Lyra plugins",
@@ -175,23 +232,14 @@
     "Notes&References/Unreal",
     "Concepts/Art-bible.md",
     "_Sidebar.md",
-    "Concepts/Story-bible.md",
     "WIP",
-    "Game-Pitch.md",
     "Home.md",
-    "Game-pitch-old.md",
-    "Documentation-structure.md",
     "Concepts/Battle-gameplay.md",
-    "Planing/Plan.md",
     "Game-Designs/Code-structure.md",
-    "Concepts/Shipbuilding-puzzle-concept.md",
     "Concepts/Lore.md",
     "Planing",
     "QA&Tools",
     "Game-Designs",
-    "Test/Test.md",
-    "Game-Designs/Ship-parts-design.md",
-    "Concepts/Ship-designer-UX-requirements.md",
-    "Concepts/Session-gameplay.md"
+    "Test/Test.md"
   ]
 }
