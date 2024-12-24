@@ -138,7 +138,7 @@ You do not need to do different ui element for it, you can just open panel by bu
 Part selection is by one cardinal movement up and down in a list - left\right + x, circle - hide entire panel
 Part list if filtered simultaneously by two other filters
 	Category and perks both apply immediately on selections. Both support forward and backward movements - shoulder pads and up/down
-	You can pin categories and perks with 2 additional buttons (triggers)
+	You can pin categories and perks with 2 additional buttons (triggers). Each filter has 3 states minimum - off, include perk, exclude perk.
 	Sorting is 2 another buttons - ~~cycle stats for sorting~~ open dialog box and use up/down to select sorting by, and another button to inverse direction of sort (square, triangle) 
 
 Since 2 cardinal directions are horizontal - part list has to be horizontal.
@@ -188,15 +188,41 @@ That means that I need to create part browser class, so I can put that code ther
 
 So question is - do you really need an  object to populate list view? Are options an objects? Obviously yes.
 
-So our plan is:
-- Create ShipPartPicker c++ base class
-	- Require list views for filters, categories and parts
+I have my part browser, but it actually has no content.
+In need category list, filter list and part list to be actual objects. It is not required for MVP though.
+I can go simply with button I have and work on part placement...
+Lets add button handler. How it is done in Lyra settings?
+Ok, so list view has a set of objects to represent, then it decides how many exactly are visible on the screen, and creates for them corresponding entries. Then via IUserObjectListEntry interface it informs each entry widget what objects it has to display.
+So that is up to entry to display correct stuff.
+Well that means that you need to cast objects in the widget? Yes.
 
-What should be base class for ShipPartBrowser?
+Lets dig into button - why does it change its looks when you click it? Nothing makes sense here. I did not describe any handling of clik, but button obviously does some thing. And more importantly, how exactly did I handled click in bp?
+Well it continues to work, Its just this weird background disappears, which I do not understand  - where it comes from? Some strange style interaction thing.
+So here is the question, how do we exactly supposed to handle button click in a proper way?
+Why am I asking? Well there is this...
+Scratch that, input in the button settings is actually not something that happens when you press the button, but instead a action that can trigger this button = like  instead of pressing it with mouse, you press a gamepad button.
 
-UserWidget
-	CommonUserWidget
-		adds ActionBindings
+So then - I can write a BP script that handles button push, but even then, I need some event/interface to pass message through, because button should not know a shit about ship building process!
+What option do I have?
+- Literally a function in game mode - part selected. Good enough?
+- Some fancy ... what the name of it? [[Dlegates]]
+- Or, use interfaces...??
+Main question is, what is the cost of calling game mode function in blueprint?
+Game mode is always there, loaded, and loaded first? So no problem of any kind? Especially for gui? Because its loaded all the time to?
+This discussion kind of confirms my understanding: https://www.reddit.com/r/unrealengine/comments/1dtvk2i/comment/lbc8xce/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button, casing is hard references between assets, that makes them load together, which is especially bad if asset is not singleton.
+
+So, I actually have click, and have my edit state react to it.
+Do I really need an edit state?
+Lets go with the edit state, that adds a lot to the research.
+
+So now because I do have an edit state, I can treat click on the field as different types of interaction.
+
+Finally the question - how do we do our edit field?
+So question is - what is part - a widget or an actor?
+Answer is - on how to render blue print stuff?
+That is actually what I need to look into next!
+
+
 
 
 

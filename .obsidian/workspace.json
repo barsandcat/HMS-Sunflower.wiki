@@ -53,16 +53,32 @@
             "id": "e08c8b21c62bcd51",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.7.7"
+                "file": "WIP/Ship-Editor-MVP.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Release Notes 1.7.7"
+              "title": "Ship-Editor-MVP"
+            }
+          },
+          {
+            "id": "a2a6e02808e3638c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "WIP/Blueprint render.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Blueprint render"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -203,27 +219,31 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "e08c8b21c62bcd51",
+  "active": "a2a6e02808e3638c",
   "lastOpenFiles": [
+    "WIP/Blueprint render.md",
+    "WIP/Ship-Editor-MVP.md",
+    "Planing/Plan.md",
+    "Untitled",
+    "Dlegates.md",
+    "Notes&References/Unreal/Delegates.md",
+    "Notes&References/UI-design.md",
+    "Concepts/Ship-designer-UX-requirements.md",
+    "Game-Designs/Ship-parts-design.md",
+    "Notes&References/Unreal/UI/Unreal-UI.md",
+    "Notes&References/Unreal/UI/Materials in UI.md",
+    "Notes&References/Unreal/Lyra/Lyra-plugins.md",
+    "Notes&References/Unreal/Lyra/Lyra-Dialog-System.md",
     "Notes&References/Unreal/Lyra/Lyra-UI.md",
     "Notes&References/Unreal/Game-Structure.md",
     "Notes&References/Unreal/Unreal-assert.md",
     "Notes&References/Naming-convention.md",
-    "Notes&References/UI-design.md",
-    "Notes&References/Unreal/Lyra/Lyra-Dialog-System.md",
-    "Notes&References/Unreal/Lyra/Lyra-plugins.md",
-    "WIP/Ship-Editor-MVP.md",
     "Concepts/Story-bible.md",
     "Concepts/Shipbuilding-puzzle-concept.md",
-    "Concepts/Ship-designer-UX-requirements.md",
     "Game-Pitch.md",
     "Game-pitch-old.md",
     "Documentation-structure.md",
     "WIP/Untitled.canvas",
-    "Planing/Plan.md",
-    "Notes&References/Unreal/UI/Unreal-UI.md",
-    "Notes&References/Unreal/UI/Materials in UI.md",
-    "Untitled",
     "Notes&References/Unreal/Unreal-UI.md",
     "Notes&References",
     "Game-Designs/Unreal/Lyra/Lyra plugins",
@@ -235,11 +255,8 @@
     "WIP",
     "Home.md",
     "Concepts/Battle-gameplay.md",
-    "Game-Designs/Code-structure.md",
-    "Concepts/Lore.md",
     "Planing",
     "QA&Tools",
-    "Game-Designs",
-    "Test/Test.md"
+    "Game-Designs"
   ]
 }
