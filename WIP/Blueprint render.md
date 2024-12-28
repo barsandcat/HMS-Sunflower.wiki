@@ -52,8 +52,34 @@ Sketch like look has one another benefit - I want to see full ship blueprint - I
 And here is holy grail of wire frame rendering - https://forums.unrealengine.com/t/wireframe-material-part1-the-not-so-manly-way/105122
 I can do some basic tutorial for that.
 But most importantly - I know that I can use meshes.
-Well, I will need to generate meshes by merging them...
+Well, I will need to generate meshes by merging them... but not really. When I render ship, made of cells, I need to update each cell separately.
+I cell Is the mesh we merge, then there is no point of merging them in editor!
+So our render mode should work specifically on unmerged meshes - which means, as plan B we can have just special meshes for that mode, if we really want to!
 
+# Lets do tutorial!
+What it is actually trying to do?
+Using a wireframe texture. 
+We would render out UV layout in our content creation package and use it as a texture in UE4 material.
 
+Using a wieframe texture with dedicated unwrap for wireframe rendering. 
+We would need to create a dedicated UV unwrap, where all faces would be stacked on top of each other in a such way, that they would form a single triangle that occupies exactly half of the zero to one UV coordinate space. We would render UV layout into a texture. But this time, we can use only 1 texture for all out meshes. 
+One particular downside is that it requires some additional work on the meshes and space to store extra UV channel. 
+Luckily, almost all content creation package have an ability to unwrap each face into 0-1 UV range automatically.
 
+Using dedicated unwrap for wireframe rendering and procedural mask. Essentially, this approach is the same as above, but instead of using a texture, we would generate our mask procedurally, eliminating issues caused by texture resolution from previous method
+
+## What is UV layout?
+More specifically what U and V coordinates means exactly?
+Do I understand it correctly? UV is coordinates of the pixel in the texture. On the mesh itself, we store for each vertex UV coordinates as well, so then each pixel in triangle can be mapped to a texture? Seems about right
+## render UV layout into a texture
+Wtf is that?  UV is stored in the mesh isn't it? -> it requires some additional work on the meshes and space (WHERE?) to store extra UV channel. 
+
+Still do not understand a shit. But maybe going through tutorial will help?
+Step 1: In 3d modelling software create mesh and unwrap texture, where all triangles are mapped to same space in 0-1 coordiantes.
+Step b: find tutorial for blender on how to unwrap
+- Creating UV map in bleder is not difficult
+- Using UV map in blender requires "shading" tab and some node programming for each pixel - input from uv -> texture -> color
+
+But what is most important, is why do I need this all? I can go with just translucent material, or basically any different color material.
+I think this needs to be put aside - creating actual ship is more important
 

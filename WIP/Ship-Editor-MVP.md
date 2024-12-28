@@ -1,55 +1,3 @@
-### Edit state
-Since mouse has to have several states: selection mode, area selection mode, paint mode, pan mode, drag and drop mode - this looks like FSM.
-
-We can use UINTERFACE for that base state class.
-
-We can store current state as variable in blueprint, pass events in blueprint to  current state, and have a return value of new state.
-
-Well we need to separate mouse press mouse hold and mouse release as inputs. In case of selection mode, when we click on placed element we should not select it immideatly, instead we need to wait for - if user holds, than we grab it. If user moves mouse that we box select stuff... I.e. we actually select stuff on mouse release. That means that parts can be highlighted but not yet selected selected.
-
-What that means, is that we need to store if we had mouse pressed - to store initial coordinates for box selection and e.t.c.
-
-Should we have a separate state instead? Selection - mouse clicked? Selection mouse clicked over part? What about case when user pans using keyboard while holding mouse?
-
-If go down full - then we need states: mouse selection -> mouse selection hold -> mouse grab | mouse selection
-
-What should be state object, and what can be just a variable in that state? In prefect world state is constant.
-
-What is the state name we are talking about? User input context? Input state? Editor input state? Editor state? Edit state? State vs mode? State.
-
-Wait, we need to accommodate controller support, use enhanced input - i.e. in edit state input should not  be "mouse click" but some form of input action!
-
-May be some state can be left out - like hold? Or more specifically it should NOT, because just like "mouse" - "hold" is too specific!
-
-How would drag and drop would work with controller?
-
-Ha! Here it is - we need to focus on objective - it is not about drag and drop, it tweaking placed element position - instead of going full cycle - delete, select, paint, escape - we shorten it to drag and drop.
-
-If mouse click is not input, but action is an input, the select part should be an action? But select part is triggered by click on a button in ui, how come ti will be an action? Aren't actions in unreal limited in context to what you press?
-
-Well actually actions in UE have a trigger state, and can represent start, ongoing and finish events, i.e. directly map to specific inputs just under different name!
-
-How do we implement controller support in editor? If we just have cursor, and then panel to click on - that will just like mouse, but it is lame. Better will be some kind of popup menu to select stuff instead of moving your cursor to panel.
-
-I.e. cursor state is kind of separate from edit state.
-
-Can we wrap cursor state in UE input actions? Would be great.
-
-I.e. for controller only we will have input action to open up selection wheel.
-
-For mouse we will have click\hold\release actions, but their state will be processed by separate class that will server as input to edit state FSM?
-
-Should be this mouse state be encapsulated inside edit state? That will mean that edit state is aware of mouse, should we avoid that? On plus side, that state is relevant to selection mode only?
-
-So we have 3 options:
-Mouse hold state is
- * separate from edit state
- * encapsulated in the edit state
- * represented by multiple edit states
-
-Well only first one makes sense - because other wise it implies that you can mix inputs should handle that, which is not true.
-
-Right angle to look at this is not form FSM point of view but from state - point of view. Edit state is clearly separate - you should not mix it is mouse state.
 
 ### Undo
 Should we have and undo?? Does KSP has undo? Yeaaa it does. Start of drag  is recorded as state you can return to, which is kind of lame. And there is redo.
@@ -65,58 +13,21 @@ https://thoseawesomeguys.com/prompts/
 
 Still MVP needs to be done first.
 
-So, this edit state I have, does belongs to view or to the model? To the game or the ui?
-
-So pure ui vs pure game is simple. Game does not know about ui, ui does not know about the game, initialization just binds events together. Perfect.
-
-But what if we have some thing more complicated involving user input and ui - like drag and drop. Drag and drop sure knows about ui.
-Still does not know a shit about game actually.
-
-Well if our edit state is a ui - then it should live in the screen. Which ok, i suppose.
-
-Then we need actual blue print code that is not a ui. What its functions should be?
-
-* Saving and loading.
-* Structural post processing.
-* Undo
-* Rendering the ship
-* Calculating stats
-
-That shit can not live in the screen, so we need some kind of system for it.
 Here is the shit that bothers me.
 Do we need an instance of editor system in game?
-Yea.
-All the time?
-No.
-It needs special level.
-Yea.
-Almost like game mode. Or maybe a lyras "experience"?
-https://x157.github.io/UE5/LyraStarterGame/Experience/
 
 Yea... Kind of. Can we do away with game mode?
-
 Yea, game mode can be associated with level.
+Game mode has a lot of other responsibilities, better to let it be.
 
-Nice, now game part can be totaly in c++ - with no hints of blueprint support.
-
-Some intermediate layer that uses it and exposes to blue prints, that are used by widgets.
-
-Game mode manages our ship editor - class that wraps ship editor format. You can add modules to it at discrete coordiantes, it can undo\redo, you can delete modules etc.
-
-Game mode creates ui for ship editor as well and binds them together. Editor ui widget stores current edit state. Game mode can actually be a middle man in all of communication between ui and editor. Its not even and editor per se it a ... Fuck blueprint is a bad name. ShipPlan. Here is the object we need.
-Then save load of ship plan is actually up to game mode.
+Fuck blueprint is a bad name. ShipPlan.
 
 So we have lyras stack system.
 Editor UI should be pushed to some of those stacks, but how exactly do you do that?
-UAsyncAction_PushContentToLayerForPlayer
-Works, nice.
-But you can click throug blur... Thats not good? Fixed tab to close zone.
-Another issue - mouse state is kept in dialog window. 
-That is not good
 
-  But what about our mvp?
-  What else do we need?
-	  We need object placement by click.
+But what about our mvp?
+What else do we need?
+We need object placement by click.
 
 What I am bothered is that I do not understand how to fit all of that in part browser:
 
@@ -144,8 +55,8 @@ Part list if filtered simultaneously by two other filters
 Since 2 cardinal directions are horizontal - part list has to be horizontal.
 Category list should be vertical, bottom left corner. Part list horizontal, bottom part of the screen, and perks filter and sorting panel about part list, horizontally as well.
 Part browser can be hidden\shown. 
-So, does common UI has some kind of grid, or list? Or selected state support? Lets look at the lyra
 
+So, does common UI has some kind of grid, or list? Or selected state support? Lets look at the lyra
 So there is a widget, that can has selected index, in the list of options. Stupid me. It does not store index of selected item, why would it? They display options, it just iterates over all available options and highlights one selected.
 I.e. it is not a control - just  display.
 W_EnumOptionsExtension
@@ -172,7 +83,7 @@ ShipPartPicker is a control that is specific and knows a lot about its context, 
 
 Another important question - how to make slide out ui elements?
 Wait wait, there is anchors! That is exactly what I need!
-So what do you do - anchor widget to the left bottom  corner, and set its alignment so its always at the corner. Hiding and showing can be done via built in animation tool of that alignment field. 
+So what you do - anchor widget to the left bottom  corner, and set its alignment so its always at the corner. Hiding and showing can be done via built in animation tool of that alignment field. 
 
 So for part browser I decided to use list views.
 They spawn widgets - which is exactly what I want.
@@ -180,7 +91,7 @@ But for some reason - list entries did not show up as option in list view.
 Looks like list entry has to do some work:
 https://forums.unrealengine.com/t/quick-start-guide-to-list-view-widget/738161
 
-What I do not know: why does hi creates "structure" and "object" in list view example? Are they necessary? Are they proper way to work with lists?
+What I do not know: why does he creates "structure" and "object" in list view example? Are they necessary? Are they proper way to work with lists?
 Does lyra uses list view as well for options? They did not use any "object" and "structure" did they?
 
 SetListItems in c++ is how lyra populates the list. That's obviously what I have to use - there is no option to do it via BP, since there is only one by one element method. Which is dumb, since I will regenerate entire list by filters.
@@ -191,40 +102,86 @@ So question is - do you really need an  object to populate list view? Are option
 I have my part browser, but it actually has no content.
 In need category list, filter list and part list to be actual objects. It is not required for MVP though.
 I can go simply with button I have and work on part placement...
+
 Lets add button handler. How it is done in Lyra settings?
 Ok, so list view has a set of objects to represent, then it decides how many exactly are visible on the screen, and creates for them corresponding entries. Then via IUserObjectListEntry interface it informs each entry widget what objects it has to display.
 So that is up to entry to display correct stuff.
 Well that means that you need to cast objects in the widget? Yes.
 
-Lets dig into button - why does it change its looks when you click it? Nothing makes sense here. I did not describe any handling of clik, but button obviously does some thing. And more importantly, how exactly did I handled click in bp?
-Well it continues to work, Its just this weird background disappears, which I do not understand  - where it comes from? Some strange style interaction thing.
-So here is the question, how do we exactly supposed to handle button click in a proper way?
-Why am I asking? Well there is this...
-Scratch that, input in the button settings is actually not something that happens when you press the button, but instead a action that can trigger this button = like  instead of pressing it with mouse, you press a gamepad button.
+Lets dig into button
 
 So then - I can write a BP script that handles button push, but even then, I need some event/interface to pass message through, because button should not know a shit about ship building process!
-What option do I have?
-- Literally a function in game mode - part selected. Good enough?
-- Some fancy ... what the name of it? [[Dlegates]]
-- Or, use interfaces...??
-Main question is, what is the cost of calling game mode function in blueprint?
-Game mode is always there, loaded, and loaded first? So no problem of any kind? Especially for gui? Because its loaded all the time to?
-This discussion kind of confirms my understanding: https://www.reddit.com/r/unrealengine/comments/1dtvk2i/comment/lbc8xce/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button, casing is hard references between assets, that makes them load together, which is especially bad if asset is not singleton.
 
-So, I actually have click, and have my edit state react to it.
-Do I really need an edit state?
-Lets go with the edit state, that adds a lot to the research.
-
-So now because I do have an edit state, I can treat click on the field as different types of interaction.
-
-Finally the question - how do we do our edit field?
 So question is - what is part - a widget or an actor?
-Answer is - on how to render blue print stuff?
-That is actually what I need to look into next!
+Answer is: we will render each part as set of meshes - 1 mesh per wall, 1 mesh per core, etc. So we need to drop meshes not widgets.
+If we do drop meshes, the we need
+- To detect coordinates of the click as if it is on the plane. I did this in 2d prototype. 
+- Spawn the fucking cube )
+- Snap it to the grid
 
+About edit state:
+selection mode, area selection mode, paint mode, pan mode, drag and drop mode -> not all of that needs to be one state
 
+Edit state:
+- Selection state - regular mouse cursor, default state, part browser is visible
+- Painting state - preview of possible placement of part or group of parts, part browser is not visible
+Into painting state:
+- Select part in part browser
+- Hold mouse over selected placed part or group of parts
+- Copy input if selected part or group of parts
+Into selection state:
+- Escape, cancel or back input
+- Place input 
 
+Box selection is sub state available only in selection state.
+Paning should work in both states safely.
 
+Placing parts on top of each other:
+- Do not let
+- Allow to do it, but placed part is in invalid state - do not like it
+- Allow to do it, but original part is deleted - that is easy option for mouse hold
 
+Do you need a fsm if you have only 2 states?
 
+All the rotation/flipping stuff should go into "Brush" object, which will abstract away our rotation/flipping and placing code. So if you have brush you are in paint state, thats it, you do not need FSM.
 
+But I do need interface for UI - interface that will be like "Select brush", "Select part", "Rotate brush", "Can I place it?"
+That actually sounds like model view model - https://miltoncandelero.github.io/unreal-viewmodel
+
+And here is original documentation:
+https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-viewmodel-for-unreal-engine
+
+There is quite a lot of flexibility in how to abuse viewmodels.
+I do not want viewmodel to be extra layer for widget, no I want viewmodel to be an interface for UI in general not for specific widget.
+Thant means that viewmodels represent objects and systems in game.
+That means that widgets can not create viewmodels, viewmodels need to be created by corresponding object/system, and widget needs to find it.
+For the editor, which should be only one, we can use global viewmodel. 
+
+So for our shipyard we can use subsytem and global View model for ship yard created in c++
+
+MVP - subsystem with view model
+
+ui -> game: select brush
+game -> ui: part list? some test value
+
+How list view fits with view model?
+
+Back to you, Steeve.
+We need method SetBrush with parameter
+Can I make a class that will be accepted as viewmodel field?
+Well, what we need is brush id - something that UI will store internally and do not show?
+So this is directly related to question of how to fill listview via view model.
+
+We can skip this brush Id allthogeter for now? Or this is rather important? I can ask Misha for sure.
+
+Lets go with the SetBrush as is for now.
+Well we can actually just use susbsytem directly from UI, the old way...
+Actually, can you bind anything in viewmodel to the button click?
+Well, you actually can! I created a variable in button - brushId and bound it to the viewmodel brushId on click - works!
+
+Yes id does work, but underneath viewmodel is still a set of fields fundamentaly, and what direction data moves is not clear at all. They all have setters and getters, just in some setters you notify system you are interested in.
+
+I.e. currently I have to write extra field and extra function, instead of just making one function on subsystem exposed to the blueprint...
+Another option is to subscribe to that field notify? So you do not need to pass subsystem to view model, and that field is used as field. I like it more.
+Can you subscribe to field notify?
+Yes, you can subscribe. But you do not get field value, you need to get it. And then event is kind of very generic - some field in some model changed. Despite you are using delegates of specific model, and subscribe to specific field... 
