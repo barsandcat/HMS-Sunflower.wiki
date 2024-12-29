@@ -81,14 +81,17 @@
             "id": "415ca9e68e728bd4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
-                "mode": "source",
-                "source": false
+                "file": "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
+                "viewState": {
+                  "x": -140,
+                  "y": -390,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "Ship-Editor-MVP"
+              "icon": "lucide-layout-dashboard",
+              "title": "UMVVMViewList"
             }
           }
         ],
@@ -235,23 +238,25 @@
   },
   "active": "415ca9e68e728bd4",
   "lastOpenFiles": [
-    "Notes&References/Unreal/Delegates.md",
+    "Issues/UnrealBuildTool-error.md",
+    "WIP/Blueprint-render.md",
+    "Manuals/Code-formatter-setup.md",
+    "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
+    "Notes&References/Unreal/UI/Materials-in-UI.md",
     "WIP/Ship-Editor-MVP.md",
+    "Notes&References/Unreal/UI/MVVM",
+    "Notes&References/Unreal/Delegates.md",
     "Game-Designs/Code-structure.md",
-    "WIP/Blueprint render.md",
     "Notes&References/Unreal/Game-Structure.md",
     "Documentation-structure.md",
-    "Manuals/Code formatter setup.md",
     "Untitled",
     "Manuals",
-    "Issues/UnrealBuildTool error.md",
     "Issues",
     "Concepts/Ship-designer-UX-requirements.md",
     "Planing/Plan.md",
     "Notes&References/UI-design.md",
     "Game-Designs/Ship-parts-design.md",
     "Notes&References/Unreal/UI/Unreal-UI.md",
-    "Notes&References/Unreal/UI/Materials in UI.md",
     "Notes&References/Unreal/Lyra/Lyra-plugins.md",
     "Notes&References/Unreal/Lyra/Lyra-Dialog-System.md",
     "Notes&References/Unreal/Lyra/Lyra-UI.md",
@@ -269,7 +274,6 @@
     "Notes&References/Unreal/Lyra",
     "Notes&References/Unreal",
     "Concepts/Art-bible.md",
-    "WIP",
-    "Planing"
+    "WIP"
   ]
 }

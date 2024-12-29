@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"5f9dace9fedc4287","type":"text","text":"FMVVMListViewBaseExtensionCustomizationExtender","x":-500,"y":-720,"width":487,"height":66},
+		{"id":"063b8475567c3ed2","type":"text","text":"UMVVMViewListViewBaseExtension\n- OnSourcesInitialized\n- OnSourcesUninitialized","x":-540,"y":-220,"width":360,"height":160},
+		{"id":"a16111c64dcd8469","type":"text","text":"UMVVMViewBlueprintListViewBaseExtension\n- Precompile\n- Compile","x":-140,"y":-480,"width":400,"height":140}
+	],
+	"edges":[
+		{"id":"e969db56942af266","fromNode":"a16111c64dcd8469","fromSide":"bottom","toNode":"063b8475567c3ed2","toSide":"top","label":"IMVVMBlueprintViewCompile::CreateViewClassExtension"},
+		{"id":"663799fab99270a2","fromNode":"5f9dace9fedc4287","fromSide":"bottom","toNode":"a16111c64dcd8469","toSide":"top","label":"UMVVMWidgetBlueprintExtension_View::CreateBlueprintWidgetExtension"}
+	]
+}

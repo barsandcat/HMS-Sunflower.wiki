@@ -185,3 +185,49 @@ I.e. currently I have to write extra field and extra function, instead of just m
 Another option is to subscribe to that field notify? So you do not need to pass subsystem to view model, and that field is used as field. I like it more.
 Can you subscribe to field notify?
 Yes, you can subscribe. But you do not get field value, you need to get it. And then event is kind of very generic - some field in some model changed. Despite you are using delegates of specific model, and subscribe to specific field... 
+
+Question 1:
+How do you make an ui with variable lists using view model? Check unit tests?
+Question 2:
+Filters? Are they implemented in the UI or pushed down via viewmodel?
+
+Omg: UMVVMViewListViewBaseExtension 
+
+```
+/**
+ * A runtime extension class to define MVVM-related properties and behaviour. This information comes from the
+ * corresponding UMVVMBlueprintViewExtension class. This class provides a hook into the MVVM runtime initializations.
+ */
+UCLASS(MinimalAPI)
+class UMVVMViewClassExtension : public UObject
+```
+3 sentences, 0 understanding )
+
+Hook for initialization is the only shit I can understand.
+- Why "runtime"? What a other options?
+
+```
+/**
+ * An extension class to define MVVM-related properties and behaviour. When WBP compiled, this information is copied 
+ * into UMVVMViewClassExtension. This class provides a hook into the MVVM compiler and partially exposes it for injecting
+ * user-defined behaviour at compile-time.
+ */
+UCLASS(MinimalAPI)
+class UMVVMBlueprintViewExtension : public UObject
+{
+	GENERATED_BODY()
+
+public:
+	//~ Functions to be overriden in a user-defined UMVVMViewBlueprintMyWidgetExtension class
+	virtual void Precompile(UE::MVVM::Compiler::IMVVMBlueprintViewPrecompile* Compiler, UWidgetBlueprintGeneratedClass* Class) {}
+	virtual void Compile(UE::MVVM::Compiler::IMVVMBlueprintViewCompile* Compiler, UWidgetBlueprintGeneratedClass* Class, UMVVMViewClass* ViewExtension) {}
+	virtual void WidgetRenamed(FName OldName, FName NewName) {}
+};
+```
+
+Question is, what exactly do you do this for? What is "MVVM-related properties and behaviour"?
+
+So this two go together:
+- UMVVMViewListViewBaseExtension used by UMVVMViewBlueprintListViewBaseExtension
+- UMVVMViewBlueprintListViewBaseExtension used by FMVVMListViewBaseExtensionCustomizationExtender
+
