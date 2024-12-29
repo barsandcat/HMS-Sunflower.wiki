@@ -81,17 +81,14 @@
             "id": "415ca9e68e728bd4",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
-                "viewState": {
-                  "x": -140,
-                  "y": -390,
-                  "zoom": 0
-                }
+                "file": "WIP/Ship-Editor-MVP.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "UMVVMViewList"
+              "icon": "lucide-file",
+              "title": "Ship-Editor-MVP"
             }
           }
         ],
@@ -238,16 +235,19 @@
   },
   "active": "415ca9e68e728bd4",
   "lastOpenFiles": [
-    "Issues/UnrealBuildTool-error.md",
-    "WIP/Blueprint-render.md",
-    "Manuals/Code-formatter-setup.md",
+    "Notes&References/Unreal/Unreal-assert.md",
+    "Notes&References/Unreal/Game-Structure.md",
+    "Notes&References/Unreal/Delegates.md",
+    "Notes&References/Unreal/UI/Unreal-UI.md",
     "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
     "Notes&References/Unreal/UI/Materials-in-UI.md",
     "WIP/Ship-Editor-MVP.md",
-    "Notes&References/Unreal/UI/MVVM",
-    "Notes&References/Unreal/Delegates.md",
+    "Game-Designs/Ship-parts-design.md",
     "Game-Designs/Code-structure.md",
-    "Notes&References/Unreal/Game-Structure.md",
+    "Issues/UnrealBuildTool-error.md",
+    "WIP/Blueprint-render.md",
+    "Manuals/Code-formatter-setup.md",
+    "Notes&References/Unreal/UI/MVVM",
     "Documentation-structure.md",
     "Untitled",
     "Manuals",
@@ -255,12 +255,9 @@
     "Concepts/Ship-designer-UX-requirements.md",
     "Planing/Plan.md",
     "Notes&References/UI-design.md",
-    "Game-Designs/Ship-parts-design.md",
-    "Notes&References/Unreal/UI/Unreal-UI.md",
     "Notes&References/Unreal/Lyra/Lyra-plugins.md",
     "Notes&References/Unreal/Lyra/Lyra-Dialog-System.md",
     "Notes&References/Unreal/Lyra/Lyra-UI.md",
-    "Notes&References/Unreal/Unreal-assert.md",
     "Notes&References/Naming-convention.md",
     "Concepts/Story-bible.md",
     "Concepts/Shipbuilding-puzzle-concept.md",

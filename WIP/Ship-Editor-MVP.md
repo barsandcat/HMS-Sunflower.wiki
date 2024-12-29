@@ -6,7 +6,6 @@ Well, we can have wrap each change to the ship design as an command object that 
 
 So, undo and command patter are separate from edit state. But edit state finally creates those commands. 
 
-
 ### MVP
 Keyboard, mouse and gamepad buttons icons
 https://thoseawesomeguys.com/prompts/ 
@@ -231,3 +230,28 @@ So this two go together:
 - UMVVMViewListViewBaseExtension used by UMVVMViewBlueprintListViewBaseExtension
 - UMVVMViewBlueprintListViewBaseExtension used by FMVVMListViewBaseExtensionCustomizationExtender
 
+What is probably needs to be done first, is to cleanup old binding system first...
+Question is then, will our dialogs work without old binding system? I will, and it seems to be different shit from binding child widgets by c++ code!
+It would be nice to have dialog system working...
+
+So back to list view... 
+
+"The field path for list-type widget '{0}' is invalid, so viewmodels won't be bound to its entries."
+- Extension is for list view, extension binds viewmodels to the entries
+What that means, that you probably can allready feed viewmodel to list view, but what effect it will have - unkonwn.
+
+So plan is - lets add vector of objects to viewmodel and feed it to the list.
+Here is the kicker - we have ship part browser special class - will it become redundand? Probably? If it is any kind of visualization - then it may stay in blueprint fully?
+
+Well it was way to easy - you can add list to list view - out of the box it is working. What is interesting Is that I probably can make some viewmodels for each list entry manually?
+What if list view objects will be view models themselfs? They are UObjects?
+Well you can put viewmodels directly in list, but how do you bind them?
+Well, as expected, it was right threre: in list view, where you set the list entry class there is new checkbox and field for viewmodel!
+
+- Do listview entry object has to be viewmodel for this to work? Yes
+- In listview entry widget has to bind model manually? Yes, because of the top one.
+
+PS renaming viewmodel breaks bindings!
+
+Well, I have an issue, that I have no Idea what to do about:
+You need to compile part browser vidget for this part view model injection to work. If you just load and run - it does not find any view models for list elements!
