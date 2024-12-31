@@ -255,3 +255,14 @@ PS renaming viewmodel breaks bindings!
 
 Well, I have an issue, that I have no Idea what to do about:
 You need to compile part browser vidget for this part view model injection to work. If you just load and run - it does not find any view models for list elements!
+Maybe manual is not what you need. Path is property path relative to the widget. We should be able to get to the view model from list entry widget.
+
+UUserObjectListEntryLibrary::GetListItemObject - this actually makes me belive that there is no actually pointer to object in the list entry widget...
+Well, apparently when path for view model is resolved for list entry - it is not created yet, so there is no way to find its viewmodel
+Last option - manual, and initialization script - works.
+I do not know why build in support for list view fails on reload...
+Next step? Lets build as much of our mvp using viewmodels as possible.
+- Viewmodel for brush
+- Handle placement
+
+Sooo, can you actually attach viewmodel to mouse??
