@@ -8,76 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ab8400bc2253a6e9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes&References/UI-design.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "UI-design"
-            }
-          },
-          {
-            "id": "132747d268f8576b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ship-Editor-MVP"
-            }
-          },
-          {
-            "id": "a5185d22404f9936",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes&References/Naming-convention.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Naming-convention"
-            }
-          },
-          {
-            "id": "e08c8b21c62bcd51",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ship-Editor-MVP"
-            }
-          },
-          {
-            "id": "a2a6e02808e3638c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "WIP/Blueprint render.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Blueprint render"
-            }
-          },
-          {
             "id": "415ca9e68e728bd4",
             "type": "leaf",
             "state": {
@@ -90,9 +20,40 @@
               "icon": "lucide-file",
               "title": "Ship-Editor-MVP"
             }
+          },
+          {
+            "id": "98ad143a56e42611",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes&References/Unreal/Editor/Editor.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Editor"
+            }
+          },
+          {
+            "id": "77735e2ecbb66069",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
+                "viewState": {
+                  "x": -298,
+                  "y": -570,
+                  "zoom": -0.18495068615239524
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "UMVVMViewList"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -233,44 +194,46 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "415ca9e68e728bd4",
+  "active": "98ad143a56e42611",
   "lastOpenFiles": [
-    "Notes&References/Unreal/Delegates.md",
+    "Notes&References/Unreal/Editor/Materials.md",
+    "Notes&References/Unreal/Editor/Editor.md",
+    "Issues/Enhanced-Input-not-working-if-widget-pushed.md",
+    "Notes&References/Unreal/Editor",
+    "Issues/UnrealBuildTool-error.md",
+    "Manuals/Code-formatter-setup.md",
+    "Notes&References/Unreal/C++/Delegates.md",
+    "Notes&References/Unreal/Naming-convention.md",
+    "Notes&References/Unreal/C++/Unreal-assert.md",
+    "Notes&References/Unreal/C++",
     "Notes&References/Unreal/Game-Structure.md",
-    "Notes&References/Unreal/Unreal-assert.md",
+    "WIP/ViewModel-Editor-MVP.md",
+    "WIP/Blueprint-render.md",
     "WIP/Ship-Editor-MVP.md",
-    "Notes&References/Unreal/UI/Unreal-UI.md",
-    "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
+    "Notes&References/Unreal/UI/MVVM/ViewModel.md",
+    "Notes&References/Unreal/UI/Input stack.canvas",
     "Notes&References/Unreal/UI/Materials-in-UI.md",
+    "Notes&References/Unreal/UI/Input.md",
+    "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
+    "Notes&References/Unreal/UI/Unreal-UI.md",
+    "Notes&References/Unreal/Lyra/Lyra-Dialog-System.md",
+    "_Sidebar.md",
+    "Notes&References/Unreal/UI/Slate.md",
     "Game-Designs/Ship-parts-design.md",
     "Game-Designs/Code-structure.md",
-    "Issues/UnrealBuildTool-error.md",
-    "WIP/Blueprint-render.md",
-    "Manuals/Code-formatter-setup.md",
+    "Planing/Plan.md",
+    "Notes&References/UI-design.md",
+    "Notes&References/Unreal/Lyra/Lyra-plugins.md",
+    "Notes&References/Unreal/Lyra/Lyra-UI.md",
     "Notes&References/Unreal/UI/MVVM",
     "Documentation-structure.md",
     "Untitled",
     "Manuals",
     "Issues",
-    "Concepts/Ship-designer-UX-requirements.md",
-    "Planing/Plan.md",
-    "Notes&References/UI-design.md",
-    "Notes&References/Unreal/Lyra/Lyra-plugins.md",
-    "Notes&References/Unreal/Lyra/Lyra-Dialog-System.md",
-    "Notes&References/Unreal/Lyra/Lyra-UI.md",
-    "Notes&References/Naming-convention.md",
-    "Concepts/Story-bible.md",
-    "Concepts/Shipbuilding-puzzle-concept.md",
-    "Game-Pitch.md",
-    "Game-pitch-old.md",
     "WIP/Untitled.canvas",
-    "Notes&References/Unreal/Unreal-UI.md",
     "Notes&References",
     "Game-Designs/Unreal/Lyra/Lyra plugins",
     "Notes&References/Unreal/CommonUI",
-    "Notes&References/Unreal/Lyra",
-    "Notes&References/Unreal",
-    "Concepts/Art-bible.md",
-    "WIP"
+    "Notes&References/Unreal/Lyra"
   ]
 }

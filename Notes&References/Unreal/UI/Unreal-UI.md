@@ -21,7 +21,7 @@ Common UI elements have concept of being active - i.e. reviving input. So just l
 
 Common UI injects itself into input chain very high up - at CommonGameViewportClient - before enchanced input.
 
-Despite Common UI being higher that enchanced input, they do allow you to create IMC that is then used by common UI. Its fucking cumbersome, but may be usable enough (after all there is limited ammount of actions you need in game, so pain will be limited).
+Despite Common UI being higher that enhanced input, they do allow you to create IMC that is then used by common UI. Its fucking cumbersome, but may be usable enough (after all there is limited amount of actions you need in game, so pain will be limited).
 ### Layouts
 How work with UMG layouts 
 https://www.youtube.com/watch?v=kTg2Le6QwrQ
