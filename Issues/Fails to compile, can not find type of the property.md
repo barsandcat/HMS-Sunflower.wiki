@@ -1,0 +1,1 @@
+Apparently properties (and ufunctions?) macros does not work with typedefs!

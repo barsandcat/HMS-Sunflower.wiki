@@ -132,3 +132,46 @@ We need to have selection pointer - in shipyard, basically can be on the transit
 Here is good example of setting highlight via overlay material:
 https://forums.unrealengine.com/t/did-5-2-1-change-setoverlaymaterial-getting-error-since-update/1212990/9
 Still, not code no how that material is initialized thoug.
+
+
+Hold issue - well, there is hold support in the enchanced input, but like differentiate a key is held or cliked - is not trivial??
+Actually it is trivial - but behaviour is indeed complex...
+
+No we need brush preview!
+What if just dumb way - another actor in the shipyard?
+Well, I am not sure, maybe we should use preview instead of cursor...
+If this is the case - then we can not jump cursor to the existing ship part, can we? I.e. we need different behaviour?
+Well, yes, one is cursor other one is brush. They do behave differently, like you can not rotate cursor
+
+Another issue - set cursor should actually handle the case when there is no cursor position! 
+Is there std::optional in unreal? Yes TOptional!
+And, as always it is not as good as std::optional ) https://forums.unrealengine.com/t/toptional-get-may-return-dangling-reference/1729153
+
+I really want hold feedback on the cursor!
+
+Preview is brush, not a cursor, i.e. separate object, that is just like cursor is snapped to the grid.
+Here is the question - to make transparent material that works as overly - I do not know how.
+But there is an option - just assign a new material... This is brush actor - I do not care what original material it was, do I?
+
+Set material does include advanced functionality - it can remember its base material! No actually mesh has array of materials, and set material index is exactly that!
+
+- ~~Part differentiation~~
+	- We need some kind of mapping part id to the actor class?
+- Part selector categories and filters
+	- How do we pass back info about selected category from widget to the ship yard subsystem?
+		- We can use same trick as with part list, but only for single selection. But we need more - we need multi selection.
+			- Can each element handle its selection on its own?
+- Cleanup UShipPartBrowserActivatableWidget - viewmodels should replace it entirely
+- Part selector auto hide/show animations
+- Save/load menu and integration with dialog system
+- Info panel
+- Box selection - group brush
+
+
+Category selection problem:
+1. I can not catch event when view model selection field changes for some reason
+2. There is a boolean flag on the common button - what to do select before or after click, and it does not seems to be an issue
+3. For some reason, by default button is not selectable or hit testable, but never the less, if it is used as entry in the common list - it is clickable and changes style between selected/nonselected
+
+Some how issue gets resolved. No sure what was the issue.
+I did add getter/setter to the vm declarations, and had to make getters const. That may some how prevented events from triggering?
