@@ -1,32 +1,35 @@
+Format:
+* Ship is the main character
+
+Message:
+* War is stupid. You started war to keep status quo, but it is a local optimum. In the end, it you will fail even worse.
+
 From game play perspective story requires only:
 * Be branch-able
 * Have some unlock-able branches
 
-I.e. any story will do. But I do what story to have some thing - punch line or focus.
 
-Story is focused on the ship. It is not story of player on npcs. Ship is main player. To the extent that you do control different players!
+Since ship is the main character, we can subvert players expectations:
+- We can kill captain of the ship
+- We can have enemies become your new crew
+- Ending screen is ship converted to the memorial
+- Death screen: Instead of you died - ship destroyed.
 
-Finally ending screen is ship converted to the memorial.
+Since ship is main character, we may drop all together control of crew. I.e. crew, will be acting on its own.
+* This does makes concept of ship as main character very strong
+* We can drop running around ship during battle - this may not work very well at all
+If there is no control of characters, then what do we control not in the battle?
 
-Instead of you died - ship destroyed.
+What I do not want is the stupid cinematics, and menu with select next action type of shit.
 
-Ship is always on screen.
+Environment?
+Like you can quick tap to load cargo?
+Another idea - you are always in control, like officially - you there is no hidden skip button, there is obvious do button instead.
+We can have on screen buttons and actions available, and gay out stuff that is locked by the story.
+Some of them can be actual minigames - rhythm and dexterity games. 
 
-Ship will be boarded to catch Capitan. He will blow him self up, to kill hig level officer with him. And game continues with you now beeing piloted by anemies.
-
-Your crew is actually forms a queue - if you collapse, control switched to next officer in chain of command. Just like in genesis alpha one.
-
-Story revolves around war.
-
-Your country - Niland kingdom was attacked by Khalistan empire.
-
-Countries, society and cultures need more work.
-Well for sure - arrival, terraforming, living in restricted space should have some cultural side effects!
-Well well, living in the vertical cities literally gives you a stratification - high, mid and lower classes ) Not that great idea. We do have vertica building in huge cities, and they are not for the poor.
 
 Its actually other way around = I want current culture clash to be the focus. Cooperation vs Might makes right.
-
-Another idea - you are always in control, like officially - you there is no hidden skip button, there is obvious do button instead.
 
 So theme is might makes right vs cooperation cultures.
 Question is: what other cultures are there?
@@ -49,3 +52,9 @@ Culture of mistrust and beliefs in zero sum game go together.
 
 _"We are punished by our sins, not for them."_  
 ~ Elbert Hubbard
+
+Non zero sum game vs zero sum game can be intersected with "stupidity"
+Where did I heard about stupidity concept?
+
+Idea is, I can have characters that represent extremes on zero sum stupidity graph, and display their progression, including showing true colors.
+

@@ -53,3 +53,12 @@ Finally recently with advance of chemistry even better purification process was 
 This sunflower is not actually looks like sunflower, its an alien plant, part of alien flora. That means there is two ecosystems in parallel? Actually not really coexisting. One is quickly driving other one out - alien life forms are almost all extinct. Including sunflower - some of the other part of alien ecosystem is dying out, and this will collapse sunflowers eventually. 
 
 So we need two others animals - flying jelly fish one, that feeds on the seeds to actually fly, second one some form of ground worm/bacteria that is necessary for its growth.
+
+Collapsing sunflower yields is the reason for the war.
+
+
+
+TODO
+Countries, society and cultures need more work.
+Well for sure - arrival, terraforming, living in restricted space should have some cultural side effects!
+Well well, living in the vertical cities literally gives you a stratification - high, mid and lower classes ) Not that great idea. We do have vertica building in huge cities, and they are not for the poor.

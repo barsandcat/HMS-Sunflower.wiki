@@ -161,6 +161,7 @@ Set material does include advanced functionality - it can remember its base mate
 	- How do we pass back info about selected category from widget to the ship yard subsystem?
 		- We can use same trick as with part list, but only for single selection. But we need more - we need multi selection.
 			- Can each element handle its selection on its own?
+	- Filters
 - Cleanup UShipPartBrowserActivatableWidget - viewmodels should replace it entirely
 - Part selector auto hide/show animations
 - Save/load menu and integration with dialog system
@@ -175,3 +176,91 @@ Category selection problem:
 
 Some how issue gets resolved. No sure what was the issue.
 I did add getter/setter to the vm declarations, and had to make getters const. That may some how prevented events from triggering?
+
+Filters:
+* Dynamic/Static/Ignore
+* Loadbearing/Noloadbearing/Ignore
+* Low profile/Medium profile/High profile/Ignore
+
+There is Combobox.
+- `UComboBoxKey` - uses FName
+- `UComboBoxString` - uses FString
+Reference for good looking filter?
+Good reference: display number of affected entries by the filter
+So my objective is a combox with names:
+"All mounts"
+"Static mounts 1/2"
+"Turret mounts 1/8"
+
+Frist number is break down of current visible parts, second is break down of all available parts.
+Well, problem is for the "All/ignore" we probalby should not put any numbers at all? Because second one will be same = total number of parts visible and total number of parts in general.
+This numbers can be liked down to the viewmodel for calculations, so should be separated from the name of the category itself. 
+
+How do we represent filter state in the filter view model? Actual bidirectional field for once?
+Well we need entire list in the view model for sure, and corresponding counts as well.
+Should we go for a viewmodel for each option in the combobox?
+If it is not to problematic, than that would be nice, for stat numbers at least, especially if we create widgets for options, we can pass view model to them.
+
+So we need view model with items and selected item, bidirectional one.
+
+Well, its a fiasco. There is no options list to bind to, and there is no selected option to bind to as well!
+Should I write my own version of combobox that supports binding?
+Can I handle updates of view model in the blueprint?
+Well, probably correct approach is to create new view model, that outputs staff that is needed for me? This is wrong option - it exists to construct new data for user, not widget.
+
+Creating a list function to bind to was not a problem. But, getting selected option back to view model is.
+There is selected field in the combobox, but I can not bind to it - either because it is EditeAnywhere insteatd of BluprintReadAndWrite, or because it is private.
+There is an event on selection change, but I can not bind to it eiter - there is error "the function in node * cannot be overridden". Looks like not all events can be bound to in the viewmodel. 
+Does it returns too much? 
+Can a converter be created to fix that?
+Can we create a wrapper in the Blueprint?
+Can we create a wrapper for the option list in the blueprint?
+
+Copy of the field with ReadWriteAcces works, but copy of event - does not. 
+Why?
+
+```
+private:
+	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnSelectionChangedEvent, FName, SelectedItem, ESelectInfo::Type, SelectionType);
+public:
+	UPROPERTY(BlueprintAssignable, Category = Events)
+	FOnSelectionChangedEvent OnSelectionChanged;
+
+private:
+	DECLARE_DYNAMIC_MULTICAST_DELEGATE(FMySelectionChangedEvent);
+public:
+	UPROPERTY(BlueprintAssignable, Category = Events, meta = (AllowPrivateAccess = true))
+	FMySelectionChangedEvent OnMySelectionChanged;
+
+```
+
+Common button event on selection changed does work:
+```
+
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FCommonSelectedStateChangedBase, class UCommonButtonBase*, Button, bool, Selected);
+
+
+protected:
+	UPROPERTY(BlueprintAssignable, Category = "Events", meta = (AllowPrivateAccess = true, DisplayName = "On Selected Changed"))
+	FCommonSelectedStateChangedBase OnSelectedChangedBase;
+
+```
+
+Declared outside???
+Yea that is the reason.
+So how do we proceed now?
+Well, It would be nice if we could just rebroadcast the signal in one line?
+Well, first of all, even with event, we still need some how to pass on value, and we can not read from selected!
+Then its field Again.
+Wonder if you can change access level in the descendand?
+Not really. So I do have my own field version, and it should work.
+
+If we need to create wrapper around ComboKey, why not create it around actual widget we need - category entry?
+Would be nice, but I need bind functionality. I had it in the part browser widget. 
+
+Lets get it to the working state - so we can see content of the filters.
+Well, I do assign view model, still nothing in the view.
+- Do we put anything in the viewmodel? Yes we do.
+- We need widget creation code for the options of combobx!
+Works )
+Lets look up how to populate combobox 

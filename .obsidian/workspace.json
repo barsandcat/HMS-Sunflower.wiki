@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WIP/Ship-Editor-MVP.md",
+                "file": "WIP/ViewModel-Editor-MVP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ship-Editor-MVP"
+              "title": "ViewModel-Editor-MVP"
             }
           },
           {
@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WIP/ViewModel-Editor-MVP.md",
+                "file": "Concepts/Story-bible.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ViewModel-Editor-MVP"
+              "title": "Story-bible"
             }
           },
           {
@@ -80,8 +80,7 @@
               "title": "UMVVMViewList"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -223,35 +222,36 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "661b40e11ede07f4",
+  "active": "415ca9e68e728bd4",
   "lastOpenFiles": [
-    "Notes&References/Unreal/UI/Input.md",
-    "Notes&References/Unreal/UI/MVVM/ViewModel.md",
+    "WIP/Ship-Editor-MVP.md",
+    "WIP/Blueprint-render.md",
+    "Concepts/Story-bible.md",
+    "Concepts/Lore.md",
+    "Concepts/Shipbuilding-puzzle-concept.md",
+    "Game-Designs/Code-structure.md",
+    "Game-Designs/Ship-parts-design.md",
+    "Documentation-structure.md",
+    "Home.md",
+    "Game-Pitch.md",
+    "Concepts/Battle-gameplay.md",
+    "Concepts/Art-bible.md",
+    "Concepts/Ship-designer-UX-requirements.md",
+    "Concepts/Session-gameplay.md",
     "WIP/ViewModel-Editor-MVP.md",
-    "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
-    "Notes&References/Unreal/UI/Unreal-UI.md",
-    "Notes&References/Unreal/C++/Delegates.md",
+    "Notes&References/Unreal/UI/Binding.md",
     "Notes&References/Unreal/Events.md",
     "Notes&References/Unreal/Naming-convention.md",
     "Notes&References/Unreal/Game-Structure.md",
+    "Notes&References/Unreal/UI/Unreal-UI.md",
+    "Notes&References/Unreal/C++/Delegates.md",
+    "Test.md",
+    "Notes&References/Unreal/UI/Input.md",
+    "Notes&References/Unreal/UI/MVVM/ViewModel.md",
+    "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
     "Notes&References/Unreal/UI/UListView.md",
     "Notes&References/Unreal/UI/Input stack.canvas",
-    "Game-Designs/Ship-parts-design.md",
-    "Concepts/Shipbuilding-puzzle-concept.md",
-    "Concepts/Ship-designer-UX-requirements.md",
-    "WIP/Ship-Editor-MVP.md",
-    "WIP/Blueprint-render.md",
     "Planing/Plan.md",
-    "Notes&References/UI-design.md",
-    "Manuals/CPP-Code-Style.md",
-    "Manuals/editorconfig.md",
-    "Manuals/Code-formatter-setup.md",
-    "Issues/Fails to compile, can not find type of the property.md",
-    "Issues/Enhanced-Input-not-working-if-widget-pushed.md",
-    "Issues/UnrealBuildTool-error.md",
-    "Concepts/Story-bible.md",
-    "Concepts/Lore.md",
-    "Notes&References/Unreal/Editor/Editor.md",
     "Notes&References/Unreal/Editor",
     "Notes&References/Unreal/C++",
     "Notes&References/Unreal/UI/MVVM",
