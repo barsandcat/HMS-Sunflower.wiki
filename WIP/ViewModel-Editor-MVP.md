@@ -157,15 +157,18 @@ Set material does include advanced functionality - it can remember its base mate
 
 - ~~Part differentiation~~
 	- We need some kind of mapping part id to the actor class?
-- Part selector categories and filters
+- ~~Part selector categories and filters~~
 	- How do we pass back info about selected category from widget to the ship yard subsystem?
 		- We can use same trick as with part list, but only for single selection. But we need more - we need multi selection.
 			- Can each element handle its selection on its own?
-	- Filters
-- Cleanup UShipPartBrowserActivatableWidget - viewmodels should replace it entirely
-- Part selector auto hide/show animations
+	- ~~Filters~~
+	- ~~Numbers on the filters and categories - how many items in current subset match filter~~
+- ~~Cleanup UShipPartBrowserActivatableWidget - viewmodels should replace it entirely~~
+- Sort direction
+- ~~Part selector auto hide/show animations~~
 - Save/load menu and integration with dialog system
 - Info panel
+- Crashes on the null ptr/ dead ptr to the VM
 - Box selection - group brush
 
 
@@ -264,3 +267,135 @@ Well, I do assign view model, still nothing in the view.
 - We need widget creation code for the options of combobx!
 Works )
 Lets look up how to populate combobox 
+
+Well It does have two functions - for content and for item, I wonder why there is two different ones?
+Probably because it is indeed a different widgets? So you can better customize it?
+And why the first option is None? - Fixed
+We probably should set it up during set items!
+
+Still I need widget to actually filter shit.
+Hmm code in place, I do get event and setup field in the my widget, but it does not seems to get to the view mode.
+Maybe I need to call something on the field to notify view model?
+Where did we copy that field?
+Fixed: `BroadcastFieldValueChanged(FFieldNotificationClassDescriptor::SelectedOption);`
+Now we need actually to filter list by the filters!
+I had some ideas did not I?
+There is one place UpdatePart list
+We can just brut force through it - by checking each filter for each part.
+Or we can have intermediate data that can be quickly/conviniently checked against on each part.
+We need filter ids - so we can structure them. Or query a part if it has matching trait.
+This can be quite complicated. Why? Because filter may use different ways of checking traits.
+Dumb way to put match functions directly into view models, which is no go.
+Obvious solution have and Filter class that creates filter view model.
+Lets just put array of booleans on the ship part.
+No, elevation is already not boolean compatible. 
+So how do we go about it? So each filter will go over each part and as only the properties it cares about. There is no real work around - we need object per filter, that know what view model to create and how to interpete view models input.
+Then there is a question if this is a ui code, should it not be a part of ui?
+It is not a ui code. It is a filter functionality for the shop.
+
+Actually it is better to use events to trigger part list update than to subscribe to the vm changes.
+
+There is an issue with view models per option in the combobox:
+We store names not viewmodels in the combobox it self.
+We can convert view models, maybe via converter, or maybe in our custom vidget - ok.
+But how do we get correct view model for the entry in the combobox?
+It is almost like in am better off writing my own combobx.
+It there a way to assign some object to the option in the combobox?
+
+Wait, I can write converters in the viewmodel itself - I can have viewmodels property, and function that outpus item names. I can have selected name property and dynamic function that gets selected view model.
+
+Well I do need a function to get view model by the name. I do believe I should be able just drop it in the view model and be happy.
+
+```
+LogScript: Warning: Accessed None trying to read property VMShipPartFilter
+    WBP_PartFilterEntry_C /Engine/Transient.UnrealEdEngine_0:BP_MyCommonGameInstatnce_C_0.WBP_UILayout_C_0.WidgetTree_0.WBP_PartBrowser_C_0.WidgetTree_0.WBP_PartFilterEntry_C_0
+    Function /Game/UI/PartBrowser/WBP_PartFilterEntry.WBP_PartFilterEntry_C:On_Combobox_GenerateContentWidget:004D
+PIE: Error: Blueprint Runtime Error: "Accessed None trying to read property VMShipPartFilter". Node:  Set VMShip Part Filter Entry Graph:  On_Combobox_GenerateContentWidget Function:  On Combobox Generate Content Widget Blueprint:  WBP_PartFilterEntry
+```
+
+Problem happens once on initialization of combobox.
+Combobox creates a widget for the content - and can not find viewmodel yet.
+The stupid solution actually may be to pass viewmodel as construction parameter to our filter widget?
+Well then view model has to be a property on the c++ widget... This may not work
+Just added validity check to basically hide warning. I do not create any widget if there is no view model - does not seem to be creating any issues
+
+
+Crashes on the null ptr/ dead ptr to the VM
+Can I find crash log?
+Yes! In Saved/Logs folder:
+
+```
+[2025.04.13-09.23.44:349][374]LogWindows: Error: === Critical error: ===
+[2025.04.13-09.23.44:349][374]LogWindows: Error: 
+[2025.04.13-09.23.44:349][374]LogWindows: Error: Fatal error!
+[2025.04.13-09.23.44:349][374]LogWindows: Error: 
+[2025.04.13-09.23.44:349][374]LogWindows: Error: Unhandled Exception: EXCEPTION_ACCESS_VIOLATION 0x0000000f00000001
+[2025.04.13-09.23.44:349][374]LogWindows: Error: 
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x0000000f00000001 UnknownFunction []
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b410402 UnrealEditor-ShipEditor.dll!UVMShipPart::GetName() [D:\HMS Sunflower\HMS-Sunflower-ShipEditor\Source\ShipEditor\Private\UI\ViewModels\VMShipPart.cpp:12]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b3f2fc3 UnrealEditor-ShipEditor.dll!UVMShipPart::GetName_WrapperImpl() [D:\HMS Sunflower\HMS-Sunflower-ShipEditor\Intermediate\Build\Win64\UnrealEditor\Inc\ShipEditor\UHT\VMShipPart.gen.cpp:24]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b481997 UnrealEditor-ModelViewViewModel.dll!UE::MVVM::BindingHelper::ExecuteBinding_NoCheck() [D:\build\++UE5\Sync\Engine\Plugins\Runtime\ModelViewViewModel\Source\ModelViewViewModel\Private\Bindings\MVVMBindingHelper.cpp:659]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b485204 UnrealEditor-ModelViewViewModel.dll!FMVVMCompiledBindingLibrary::ExecuteImpl() [D:\build\++UE5\Sync\Engine\Plugins\Runtime\ModelViewViewModel\Source\ModelViewViewModel\Private\Bindings\MVVMCompiledBindingLibrary.cpp:312]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b485a63 UnrealEditor-ModelViewViewModel.dll!FMVVMCompiledBindingLibrary::ExecuteImpl() [D:\build\++UE5\Sync\Engine\Plugins\Runtime\ModelViewViewModel\Source\ModelViewViewModel\Private\Bindings\MVVMCompiledBindingLibrary.cpp:272]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b480a5b UnrealEditor-ModelViewViewModel.dll!UMVVMView::ExecuteBindingImmediately() [D:\build\++UE5\Sync\Engine\Plugins\Runtime\ModelViewViewModel\Source\ModelViewViewModel\Private\View\MVVMView.cpp:448]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b492637 UnrealEditor-ModelViewViewModel.dll!UMVVMView::InitializeSourceBindings() [D:\build\++UE5\Sync\Engine\Plugins\Runtime\ModelViewViewModel\Source\ModelViewViewModel\Private\View\MVVMView.cpp:371]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b49f60b UnrealEditor-ModelViewViewModel.dll!UMVVMView::SetSourceInternal() [D:\build\++UE5\Sync\Engine\Plugins\Runtime\ModelViewViewModel\Source\ModelViewViewModel\Private\View\MVVMView.cpp:860]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b49fb82 UnrealEditor-ModelViewViewModel.dll!UMVVMView::SetViewModel() [D:\build\++UE5\Sync\Engine\Plugins\Runtime\ModelViewViewModel\Source\ModelViewViewModel\Private\View\MVVMView.cpp:728]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffe9b4ad898 UnrealEditor-ModelViewViewModel.dll!UMVVMView::execSetViewModel() [D:\build\++UE5\Sync\Engine\Plugins\Runtime\ModelViewViewModel\Intermediate\Build\Win64\UnrealEditor\Inc\ModelViewViewModel\UHT\MVVMView.gen.cpp:513]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a4204c2 UnrealEditor-CoreUObject.dll!UFunction::Invoke() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\Class.cpp:6847]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a773244 UnrealEditor-CoreUObject.dll!UObject::CallFunction() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:1139]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a787f3e UnrealEditor-CoreUObject.dll!UObject::ProcessContextOpcode() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:3086]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a7bdfe0 UnrealEditor-CoreUObject.dll!UObject::execLetBool() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:2977]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a78c368 UnrealEditor-CoreUObject.dll!ProcessLocalScriptFunction() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:1206]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a75d65d UnrealEditor-CoreUObject.dll!ProcessScriptFunction<void (__cdecl*)(UObject *,FFrame &,void *)>() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:1039]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a78bdb4 UnrealEditor-CoreUObject.dll!ProcessLocalFunction() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:1276]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a787f3e UnrealEditor-CoreUObject.dll!UObject::ProcessContextOpcode() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:3086]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a78c368 UnrealEditor-CoreUObject.dll!ProcessLocalScriptFunction() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:1206]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a75d65d UnrealEditor-CoreUObject.dll!ProcessScriptFunction<void (__cdecl*)(UObject *,FFrame &,void *)>() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:1039]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a78bdb4 UnrealEditor-CoreUObject.dll!ProcessLocalFunction() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:1276]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a78c368 UnrealEditor-CoreUObject.dll!ProcessLocalScriptFunction() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:1206]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a78b2cf UnrealEditor-CoreUObject.dll!UObject::ProcessInternal() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:1304]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a4204c2 UnrealEditor-CoreUObject.dll!UFunction::Invoke() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\Class.cpp:6847]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff8a789a55 UnrealEditor-CoreUObject.dll!UObject::ProcessEvent() [D:\build\++UE5\Sync\Engine\Source\Runtime\CoreUObject\Private\UObject\ScriptCore.cpp:2144]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff85adab63 UnrealEditor-UMG.dll!TMulticastScriptDelegate<FNotThreadSafeDelegateMode>::ProcessMulticastDelegate<UObject>() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\UObject\ScriptDelegates.h:917]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff85c8e057 UnrealEditor-UMG.dll!UListViewBase::HandleAnnounceGeneratedEntries() [D:\build\++UE5\Sync\Engine\Source\Runtime\UMG\Private\Components\ListViewBase.cpp:254]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fff85c6faf4 UnrealEditor-UMG.dll!V::TBaseUObjectMethodDelegateInstance::Execute() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Delegates\DelegateInstancesImpl.h:650]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffeda3a19c7 UnrealEditor-Engine.dll!FTimerUnifiedDelegate::Execute() [D:\build\++UE5\Sync\Engine\Source\Runtime\Engine\Public\TimerManager.h:50]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffeda438553 UnrealEditor-Engine.dll!FTimerManager::Tick() [D:\build\++UE5\Sync\Engine\Source\Runtime\Engine\Private\TimerManager.cpp:940]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffed92cf4c0 UnrealEditor-Engine.dll!UWorld::Tick() [D:\build\++UE5\Sync\Engine\Source\Runtime\Engine\Private\LevelTick.cpp:1563]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffebb87cffd UnrealEditor-UnrealEd.dll!UEditorEngine::Tick() [D:\build\++UE5\Sync\Engine\Source\Editor\UnrealEd\Private\EditorEngine.cpp:2015]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ffebc4ff6b6 UnrealEditor-UnrealEd.dll!UUnrealEdEngine::Tick() [D:\build\++UE5\Sync\Engine\Source\Editor\UnrealEd\Private\UnrealEdEngine.cpp:550]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ff6bd698e0b UnrealEditor.exe!FEngineLoop::Tick() [D:\build\++UE5\Sync\Engine\Source\Runtime\Launch\Private\LaunchEngineLoop.cpp:5921]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ff6bd6be33c UnrealEditor.exe!GuardedMain() [D:\build\++UE5\Sync\Engine\Source\Runtime\Launch\Private\Launch.cpp:180]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ff6bd6be42a UnrealEditor.exe!GuardedMainWrapper() [D:\build\++UE5\Sync\Engine\Source\Runtime\Launch\Private\Windows\LaunchWindows.cpp:118]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ff6bd6c18a4 UnrealEditor.exe!LaunchWindowsStartup() [D:\build\++UE5\Sync\Engine\Source\Runtime\Launch\Private\Windows\LaunchWindows.cpp:258]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ff6bd6d70c4 UnrealEditor.exe!WinMain() [D:\build\++UE5\Sync\Engine\Source\Runtime\Launch\Private\Windows\LaunchWindows.cpp:298]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007ff6bd6da37a UnrealEditor.exe!__scrt_common_main_seh() [D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288]
+[2025.04.13-09.23.44:349][374]LogWindows: Error: [Callstack] 0x00007fffeba1e8d7 KERNEL32.DLL!UnknownFunction []
+```
+
+It is clear that null ptr set as viewmodel.
+That is done during list generating and element, but not directly, there is delegate in between.
+Lets add check in the cobobox widget creation graph.
+
+How do you animate?
+I have seen that easy tutorial on animating offset on the canvas.
+Can i do it my self?
+Well, it easy to do animation, but how do I play it?
+I can play it from blueprint.
+Can get an event based on the viewmodel?
+Well I can subscribe to the variable on the widget for sure, and bind that variable to the view model.
+But it is kind of lame!
+Omg, you can bind it to the function. This is actually neat!
+
+Save/load menu and integration with dialog system
+So we need another widget to be present on the scree. Question is, can I push it the same widget stack?
+What stack is for? So you can overlay them on each other. But I kind of need them to be there simultaneously?
+Not really, from controller perspective, only one is active?
+Well what are the name of the stacks?
+* Game -> Hud and shit
+* GameMenu -> Pause?
+* Menu
+* Modal
+
+Why does lira has separate Menu and Game menu stacks?

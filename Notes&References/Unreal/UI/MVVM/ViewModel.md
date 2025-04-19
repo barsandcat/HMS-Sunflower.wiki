@@ -9,4 +9,4 @@ Lets try to use events as controller.
 Player controller is our widget creator, he creates widget, pushes it to the screen, and initializes it.
 Initialization requires: passing in the view model, and binding events to the corresponding system.
 
-Can we use event dispatchers in the view model binding interface? Yes. 
+Can we use event dispatchers in the view model binding interface? Yes.
