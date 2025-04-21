@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WIP/ViewModel-Editor-MVP.md",
+                "file": "Notes&References/Unreal/UI/CommonUI/CommonActivatableWidgetStack.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ViewModel-Editor-MVP"
+              "title": "CommonActivatableWidgetStack"
             }
           },
           {
@@ -224,15 +224,19 @@
   },
   "active": "415ca9e68e728bd4",
   "lastOpenFiles": [
-    "Notes&References/Unreal/UI/MVVM/ViewModel.md",
-    "WIP/ViewModel-Editor-MVP.md",
-    "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
-    "WIP/Ship-Editor-MVP.md",
+    "Notes&References/Unreal/UI/CommonUI/CommonActivatableWidget.md",
+    "Notes&References/Unreal/UI/CommonUI/CommonActivatableWidgetStack.md",
+    "Notes&References/Unreal/UI/CommonUI/Input-stack.canvas",
     "Notes&References/Unreal/UI/Unreal-UI.md",
     "Notes&References/Unreal/UI/UListView.md",
     "Notes&References/Unreal/UI/Materials-in-UI.md",
     "Notes&References/Unreal/UI/Input.md",
     "Notes&References/Unreal/UI/Binding.md",
+    "Notes&References/Unreal/UI/CommonUI",
+    "WIP/ViewModel-Editor-MVP.md",
+    "Notes&References/Unreal/UI/MVVM/ViewModel.md",
+    "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
+    "WIP/Ship-Editor-MVP.md",
     "Notes&References/Unreal/C++/Unreal-assert.md",
     "WIP/Blueprint-render.md",
     "Concepts/Story-bible.md",
@@ -249,8 +253,6 @@
     "Concepts/Session-gameplay.md",
     "Notes&References/Unreal/Events.md",
     "Notes&References/Unreal/Naming-convention.md",
-    "Notes&References/Unreal/Game-Structure.md",
-    "Notes&References/Unreal/UI/Input stack.canvas",
     "Notes&References/Unreal/Editor",
     "Notes&References/Unreal/C++",
     "Notes&References/Unreal/UI/MVVM",
@@ -260,7 +262,6 @@
     "WIP/Untitled.canvas",
     "Notes&References",
     "Game-Designs/Unreal/Lyra/Lyra plugins",
-    "Notes&References/Unreal/CommonUI",
-    "Notes&References/Unreal/Lyra"
+    "Notes&References/Unreal/CommonUI"
   ]
 }

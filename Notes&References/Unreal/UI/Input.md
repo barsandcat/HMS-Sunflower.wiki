@@ -31,5 +31,5 @@ I can customize how widget handles input in common ui:
 - FUIInputConfig 
 
 
-[[Input stack.canvas|Input stack]]
+[[Input-stack.canvas|Input stack]]
 
