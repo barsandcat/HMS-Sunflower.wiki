@@ -399,3 +399,13 @@ Well what are the name of the stacks?
 * Modal
 
 Why does lira has separate Menu and Game menu stacks?
+
+```
+The layers are,
+Game - Things like the HUD.
+GameMenu - "Menus" specifically related to gameplay, like maybe an in game inventory UI.
+Menu - Things like the settings screen.
+Modal - Confirmation dialogs, error dialogs.
+```
+
+Can I redefine this layers?
