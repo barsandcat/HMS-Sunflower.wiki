@@ -9,3 +9,6 @@ Alt+click to unlink.
 | Bottom      | SHIFT + S       |
 | Center      | ALT + SHIFT + S |
 | Middle      | ALT + SHIFT + W |
+
+Open Asset Editors in Same window by default
+https://forums.unrealengine.com/t/open-asset-editors-in-same-window-by-default/153142

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WIP/ViewModel-Editor-MVP.md",
+                "file": "Issues/Lyra has_feature compilation error.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ViewModel-Editor-MVP"
+              "title": "Lyra has_feature compilation error"
             }
           },
           {
@@ -224,8 +224,13 @@
   },
   "active": "415ca9e68e728bd4",
   "lastOpenFiles": [
-    "Notes&References/Unreal/UI/MVVM/ViewModel.md",
+    "Issues/UnrealBuildTool-error.md",
+    "Issues/Lyra has_feature compilation error.md",
+    "Issues/Fails to compile, can not find type of the property.md",
     "WIP/ViewModel-Editor-MVP.md",
+    "Notes&References/Unreal/Editor/Editor.md",
+    "Notes&References/Unreal/Editor/Materials.md",
+    "Notes&References/Unreal/UI/MVVM/ViewModel.md",
     "Notes&References/Unreal/UI/MVVM/UMVVMViewList.canvas",
     "WIP/Ship-Editor-MVP.md",
     "Notes&References/Unreal/UI/Unreal-UI.md",
@@ -246,10 +251,6 @@
     "Concepts/Battle-gameplay.md",
     "Concepts/Art-bible.md",
     "Concepts/Ship-designer-UX-requirements.md",
-    "Concepts/Session-gameplay.md",
-    "Notes&References/Unreal/Events.md",
-    "Notes&References/Unreal/Naming-convention.md",
-    "Notes&References/Unreal/Game-Structure.md",
     "Notes&References/Unreal/UI/Input stack.canvas",
     "Notes&References/Unreal/Editor",
     "Notes&References/Unreal/C++",
