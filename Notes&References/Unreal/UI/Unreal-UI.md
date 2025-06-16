@@ -26,3 +26,9 @@ Despite Common UI being higher that enhanced input, they do allow you to create 
 How work with UMG layouts 
 https://www.youtube.com/watch?v=kTg2Le6QwrQ
 https://joyrok.com/UMG-Layouts-Tips-and-Tricks
+
+### Widgets
+You can connect widgets into the tree (as child of a parent) via AddChild.
+How it is different from adding child in the editor?
+
+This seems to be good video covers alot: https://www.youtube.com/watch?v=v9k-J2GeEKI

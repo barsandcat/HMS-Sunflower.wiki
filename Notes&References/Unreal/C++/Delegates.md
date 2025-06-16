@@ -15,7 +15,9 @@ Multicast is array of functors with no returns
 ### Dynamic/Single 
 `DECLARE_DYNAMIC_DELEGATE` ->`TBaseDynamicDelegate`
 Dynamic delegates are actually completely different breed, the need to be checked if bound before calling, they are slow, but support "serialization", and can be called by name?
+Finally, only dynamic delegates can be exposed to blueprints.
 ### Dynamic/Multicast 
 `DECLARE_DYNAMIC_MULTICAST_DELEGATE`  -> `TBaseDynamicMulticastDelegate`
+
 
 
