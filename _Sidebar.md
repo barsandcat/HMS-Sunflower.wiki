@@ -14,5 +14,8 @@ Game design documents
 * [[Ship-parts-design]]
 * [[Code-structure]]
 
+Notes and references
+* [[MVVM-Guide]]
+
 Development documents
 * [[Plan]]
